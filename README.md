@@ -4,6 +4,18 @@ A controlled study of text-mediated aesthetic preference: base versus post-train
 
 **Current state: full seven-section research draft, with verified analyses through packet 94.** Read the [PDF with seven figure plates and methods appendix](report.pdf), the [plain-text edition](report.txt), or the editable [report](report.md) and [methods](methods.md). The full draft is ready for Nastya’s reading and revision. Nothing in the default commands collects new responses or trains a model.
 
+## Local revision history
+
+The annotated tag `reading-draft-v1` preserves the original review edition before post-review revision: report and methods sources, the rendered PDF/HTML/text, figure assets, exported observations, numerical outputs and analysis code. Generated reading artifacts are intentionally versioned so the exact reviewed edition remains recoverable.
+
+`main` retains that baseline. Revision work proceeds on `revision/reading-draft-v2`, with changes recorded in separate commits. To inspect the original report without changing the working tree:
+
+```sh
+git show reading-draft-v1:report.md
+```
+
+This is local version history; remote backup and publication are separate steps. Credentials, local environments and caches are excluded by `.gitignore`.
+
 ## Reproduce the panel analyses
 
 Python 3.9 or later; standard library only. From this directory:
