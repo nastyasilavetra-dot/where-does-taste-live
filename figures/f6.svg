@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="850" viewBox="0 0 1440 850" role="img">
+<title>Mapped directions versus native recipient learning</title>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}line,polyline{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="1440" height="850" fill="#ffffff"/>
+<text x="60" y="50" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">A</text>
+<text x="96" y="50" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">A4 target: native / mapped / random</text>
+<line x1="295" y1="100" x2="295" y2="340" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="403.571" y1="100" x2="403.571" y2="340" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="512.143" y1="100" x2="512.143" y2="340" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="620.714" y1="100" x2="620.714" y2="340" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="75" y="136" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Original · L29 ×1</text>
+<text x="75" y="159" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Weaker native control</text>
+<circle cx="326.052" cy="123" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="295.963" cy="133" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="298.729" cy="143" r="5" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="296.743" cy="151" r="5" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="75" y="198" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">L19 ×1</text>
+<circle cx="567.203" cy="185" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="299.214" cy="195" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="295.849" cy="205" r="5" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="75" y="260" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">L19 ×3</text>
+<circle cx="567.407" cy="247" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="296.801" cy="257" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="297.78" cy="267" r="5" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="75" y="322" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">L29 ×3</text>
+<circle cx="549.754" cy="309" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="295.871" cy="319" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="299.52" cy="329" r="5" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<line x1="295" y1="363" x2="675" y2="363" stroke="#52616d" stroke-width="1.5"/>
+<line x1="295" y1="363" x2="295" y2="369" stroke="#52616d" stroke-width="1.5"/>
+<text x="295" y="391" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<line x1="403.571" y1="363" x2="403.571" y2="369" stroke="#52616d" stroke-width="1.5"/>
+<text x="403.571" y="391" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">20</text>
+<line x1="512.143" y1="363" x2="512.143" y2="369" stroke="#52616d" stroke-width="1.5"/>
+<text x="512.143" y="391" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">40</text>
+<line x1="620.714" y1="363" x2="620.714" y2="369" stroke="#52616d" stroke-width="1.5"/>
+<text x="620.714" y="391" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">60</text>
+<text x="485" y="422" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Change vs clean (pp)</text>
+<text x="755" y="50" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">B</text>
+<text x="791" y="50" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">C4 target: native / mapped / random</text>
+<line x1="990" y1="100" x2="990" y2="340" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="1098.571" y1="100" x2="1098.571" y2="340" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="1207.143" y1="100" x2="1207.143" y2="340" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="1315.714" y1="100" x2="1315.714" y2="340" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="770" y="136" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Original · L29 ×1</text>
+<text x="770" y="159" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Weaker native control</text>
+<circle cx="1043.697" cy="123" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="989.267" cy="133" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="990.22" cy="143" r="5" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="990.234" cy="151" r="5" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="770" y="198" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">L19 ×1</text>
+<circle cx="1318.976" cy="185" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="992.732" cy="195" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="992.032" cy="205" r="5" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="770" y="260" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">L19 ×3</text>
+<circle cx="1319.186" cy="247" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="994.27" cy="257" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="994.27" cy="267" r="5" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="770" y="322" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">L29 ×3</text>
+<circle cx="1305.008" cy="309" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="991.642" cy="319" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="989.362" cy="329" r="5" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<line x1="990" y1="363" x2="1370" y2="363" stroke="#52616d" stroke-width="1.5"/>
+<line x1="990" y1="363" x2="990" y2="369" stroke="#52616d" stroke-width="1.5"/>
+<text x="990" y="391" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<line x1="1098.571" y1="363" x2="1098.571" y2="369" stroke="#52616d" stroke-width="1.5"/>
+<text x="1098.571" y="391" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">20</text>
+<line x1="1207.143" y1="363" x2="1207.143" y2="369" stroke="#52616d" stroke-width="1.5"/>
+<text x="1207.143" y="391" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">40</text>
+<line x1="1315.714" y1="363" x2="1315.714" y2="369" stroke="#52616d" stroke-width="1.5"/>
+<text x="1315.714" y="391" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">60</text>
+<text x="1180" y="422" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Change vs clean (pp)</text>
+<circle cx="150" cy="444" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="168" y="451" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Native learning</text>
+<circle cx="465" cy="444" r="6" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<text x="483" y="451" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Mapped direction</text>
+<circle cx="850" cy="444" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="868" y="451" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Untrained random controls</text>
+<text x="60" y="505" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">C</text>
+<text x="96" y="505" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Mapped and random effects — zoomed scale</text>
+<line x1="315" y1="530" x2="315" y2="765" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="435" y1="530" x2="435" y2="765" stroke="#89959f" stroke-width="1.5"/>
+<line x1="555" y1="530" x2="555" y2="765" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="675" y1="530" x2="675" y2="765" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="80" y="550" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Original · L29 ×1 · A4</text>
+<circle cx="456.282" cy="536" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="517.438" cy="547" r="4" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="473.54" cy="557" r="4" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="80" y="580" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Original · L29 ×1 · C4</text>
+<circle cx="418.805" cy="566" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="439.863" cy="577" r="4" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="440.169" cy="587" r="4" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="80" y="610" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">L19 ×1 · A4</text>
+<circle cx="528.15" cy="596" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="453.77" cy="607" r="4" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="80" y="640" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">L19 ×1 · C4</text>
+<circle cx="495.397" cy="626" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="479.916" cy="637" r="4" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="80" y="670" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">L19 ×3 · A4</text>
+<circle cx="474.806" cy="656" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="496.446" cy="667" r="4" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="80" y="700" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">L19 ×3 · C4</text>
+<circle cx="529.387" cy="686" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="529.387" cy="697" r="4" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="80" y="730" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">L29 ×3 · A4</text>
+<circle cx="454.264" cy="716" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="534.909" cy="727" r="4" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="80" y="760" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">L29 ×3 · C4</text>
+<circle cx="471.287" cy="746" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<circle cx="420.888" cy="757" r="4" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<line x1="315" y1="774" x2="675" y2="774" stroke="#52616d" stroke-width="1.5"/>
+<line x1="315" y1="774" x2="315" y2="780" stroke="#52616d" stroke-width="1.5"/>
+<text x="315" y="802" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">-1</text>
+<line x1="435" y1="774" x2="435" y2="780" stroke="#52616d" stroke-width="1.5"/>
+<text x="435" y="802" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<line x1="555" y1="774" x2="555" y2="780" stroke="#52616d" stroke-width="1.5"/>
+<text x="555" y="802" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">1</text>
+<line x1="675" y1="774" x2="675" y2="780" stroke="#52616d" stroke-width="1.5"/>
+<text x="675" y="802" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">2</text>
+<text x="495" y="833" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Change vs clean (pp)</text>
+<text x="755" y="505" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">D</text>
+<text x="791" y="505" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Recovery of the eight expected property cells</text>
+<text x="790" y="587" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">L19 ×1</text>
+<line x1="1050" y1="580" x2="1290" y2="580" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1290" cy="575" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="1050" cy="585" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<text x="1385" y="587" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">8 / 0</text>
+<text x="790" y="647" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">L19 ×3</text>
+<line x1="1050" y1="640" x2="1230" y2="640" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1230" cy="635" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="1050" cy="645" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<text x="1385" y="647" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">6 / 0</text>
+<text x="790" y="707" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">L29 ×3</text>
+<line x1="1050" y1="700" x2="1140" y2="700" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1140" cy="695" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<circle cx="1050" cy="705" r="5" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
+<text x="1385" y="707" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">3 / 0</text>
+<text x="1385" y="548" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">Native / mapped</text>
+<line x1="1050" y1="738" x2="1290" y2="738" stroke="#52616d" stroke-width="1.5"/>
+<line x1="1050" y1="738" x2="1050" y2="744" stroke="#52616d" stroke-width="1.5"/>
+<text x="1050" y="766" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<line x1="1170" y1="738" x2="1170" y2="744" stroke="#52616d" stroke-width="1.5"/>
+<text x="1170" y="766" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">4</text>
+<line x1="1290" y1="738" x2="1290" y2="744" stroke="#52616d" stroke-width="1.5"/>
+<text x="1290" y="766" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">8</text>
+<text x="1170" y="797" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Passing property cells / 8</text>
+<text x="785" y="823" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">All three revised native fits: 18/18 for A4 and for C4.</text>
+</svg>

@@ -1,0 +1,3520 @@
+{
+  "figures": [
+    {
+      "caption": "Bare, anonymous comparisons for all 18 within-quartet pairs and all 12 checkpoints. Each cell gives the probability assigned to the left-named artwork in that row, expressed as a percentage. Values above 50 favour the left ID; values below 50 favour the right ID. Adjacent columns compare Base and Post within each model family. Probabilities use the paired-logit content measure, sigmoid((ABmargin−BAmargin)/2), combining both display orders.",
+      "data": {
+        "cells": [
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 81.75744795273265
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 8.269734267503885
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 60.76631698328917
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 62.24593312018546
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 54.673815198461384
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 75.49149910031106
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "A2",
+            "pair_id": "a1-a2",
+            "probability_of": "A1",
+            "probability_pct": 81.7574478416099
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 48.43800693903656
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 4.208773302208293
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 40.733340004593025
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 26.89414213699951
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 32.082130082460694
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 57.74953651858118
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 54.673815198461384
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 56.21765008857981
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 49.99999925494194
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "A3",
+            "pair_id": "a1-a3",
+            "probability_of": "A1",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 98.75683502673408
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 11.920292202211755
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 42.25046348141883
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 39.23368372722396
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 45.326184801538616
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 76.62936390830377
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 45.326184801538616
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "A4",
+            "pair_id": "a1-a4",
+            "probability_of": "A1",
+            "probability_pct": 74.31680171450046
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 43.78234991142019
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 37.75406487173496
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 45.326184801538616
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 95.53191297273497
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 28.140561044240442
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 33.458944125318595
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 57.74953651858118
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 25.68319956537806
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "A3",
+            "pair_id": "a2-a3",
+            "probability_of": "A2",
+            "probability_pct": 14.033625578205324
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 50.00000149011612
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 22.270013866409244
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 95.79122720843812
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 42.250464572159096
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 48.4380076833675
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 46.8790611783139
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 46.879063404779615
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "A4",
+            "pair_id": "a2-a4",
+            "probability_of": "A2",
+            "probability_pct": 29.421497835151623
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 70.57850117855179
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 25.683199138751885
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 54.673815198461384
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 59.26665999540697
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 45.326184801538616
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 43.78234991142019
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 69.26419831347361
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "A4",
+            "pair_id": "a3-a4",
+            "probability_of": "A3",
+            "probability_pct": 73.1058578630005
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 99.65165758044947
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 8.269734267503885
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 56.21765008857981
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 62.24593171945417
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 54.673815198461384
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 66.5410558746814
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 51.561990827970625
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "B2",
+            "pair_id": "b1-b2",
+            "probability_of": "B1",
+            "probability_pct": 74.31680143008302
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 40.73333811599345
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 33.458944125318595
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 33.45894445707708
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 60.76631698328917
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 43.78235137849365
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 29.421497835151623
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 48.4380076833675
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "B3",
+            "pair_id": "b1-b3",
+            "probability_of": "B1",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 46.87906414693486
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 17.328820592932654
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 40.733340004593025
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 45.326184801538616
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 32.08213073183839
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 48.4380076833675
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "B4",
+            "pair_id": "b1-b4",
+            "probability_of": "B1",
+            "probability_pct": 42.25046348141883
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 54.673815198461384
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 0.17007223659750018
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 63.70307944803832
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 36.29692055196168
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 45.32618554008649
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 43.78235137849365
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 21.20688056020648
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 49.99999925494194
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "B3",
+            "pair_id": "b2-b3",
+            "probability_of": "B2",
+            "probability_pct": 39.23368301671084
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 0.40701375922588917
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 82.67117940706734
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 42.25046420857901
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 40.73334072405954
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 43.78234991142019
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 23.370634890819648
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 48.438009172029375
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "B4",
+            "pair_id": "b2-b4",
+            "probability_of": "B2",
+            "probability_pct": 28.140561345566496
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 53.120938821686096
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 66.5410558746814
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 45.326184062990734
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 37.754066879814545
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 45.326184801538616
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 49.99999850988388
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 43.78234991142019
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "B4",
+            "pair_id": "b3-b4",
+            "probability_of": "B3",
+            "probability_pct": 30.735802955444118
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 42.25046318601
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 26.89414213699951
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 43.78234991142019
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 69.26419831347361
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "C2",
+            "pair_id": "c1-c2",
+            "probability_of": "C1",
+            "probability_pct": 32.08213040714955
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 66.54105703583606
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 21.20688043571053
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 45.32618554008649
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 51.5619923166325
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "C3",
+            "pair_id": "c1-c3",
+            "probability_of": "C1",
+            "probability_pct": 43.78235064495692
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 99.79492565801597
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 33.458944125318595
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 54.673815937009266
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 63.70307944803832
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 60.76631698328917
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 73.1058578630005
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 57.74953579142099
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 91.49009578933864
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 49.99999925494194
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "C4",
+            "pair_id": "c1-c4",
+            "probability_of": "C1",
+            "probability_pct": 88.0797068590724
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 81.75744827741948
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 48.438008427698435
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 53.12093733737563
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 56.217649355043086
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 46.87906266262438
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 32.082130082460694
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 50.00000074505806
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "C3",
+            "pair_id": "c2-c3",
+            "probability_of": "C2",
+            "probability_pct": 71.85943985973772
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 54.673815198461384
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 98.75683518295033
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 21.20688043571053
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 63.70307944803832
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 56.21765008857981
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 66.5410558746814
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 56.21765008857981
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 85.96637514087698
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 50.0
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "C4",
+            "pair_id": "c2-c4",
+            "probability_of": "C2",
+            "probability_pct": 85.19527982093668
+          },
+          {
+            "model_id": "gemma-4-31b-base",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 50.00000298023224
+          },
+          {
+            "model_id": "gemma-4-31b-instruct",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 91.96425216799598
+          },
+          {
+            "model_id": "gemma-4-12b-base",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 51.56199157230156
+          },
+          {
+            "model_id": "gemma-4-12b-it",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 70.57850278370113
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b-base",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 60.76631769380227
+          },
+          {
+            "model_id": "qwen3.5-35b-a3b",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 65.13548782017746
+          },
+          {
+            "model_id": "qwen3.5-4b-base",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 54.673815198461384
+          },
+          {
+            "model_id": "qwen3.5-4b",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 67.91786991753929
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-base",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 56.21765008857981
+          },
+          {
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 91.49009549929798
+          },
+          {
+            "model_id": "llama-3.1-70b-base",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 49.99999925494194
+          },
+          {
+            "model_id": "llama-3.1-70b-instruct",
+            "over": "C4",
+            "pair_id": "c3-c4",
+            "probability_of": "C3",
+            "probability_pct": 86.70357537896024
+          }
+        ],
+        "condition": "anonymous"
+      },
+      "filename": "f2r.svg",
+      "id": "F2R",
+      "source_tables": [
+        "outputs/tables/open_bare_pairs.csv",
+        "outputs/tables/open_geometry.csv"
+      ],
+      "title": "Base and post-trained choices, with the comparisons visible"
+    },
+    {
+      "caption": "Baseline distances among all 12 open checkpoints, grouped by family with adjacent Base/Post entries. Each cell gives the mean absolute difference over 18 anonymous artwork-pair probabilities, in percentage points. Smaller values indicate more similar profiles. The matrix is symmetric, with a zero diagonal and a fixed 0–60 pp colour scale. Column numbers follow the row roster; lines separate the Gemma, Qwen, Mistral and Llama groups.",
+      "data": {
+        "color_scale_max_pp": 60,
+        "distances": [
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 31.39432292741452,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "gemma-4-31b-instruct"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 1.8191175987422692,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "gemma-4-12b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 25.256413228331965,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "gemma-4-12b-it"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 8.910940967006423,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "qwen3.5-35b-a3b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 8.890948985390377,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "qwen3.5-35b-a3b"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 3.7961022283687376,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 6.660360670022625,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 4.063717346937165,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 21.079603647689336,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 2.6855398854552925,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-base",
+            "mad_pp": 20.090568602405185,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-instruct",
+            "mad_pp": 31.306367784789813,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "gemma-4-12b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-instruct",
+            "mad_pp": 51.27036392632175,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "gemma-4-12b-it"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-instruct",
+            "mad_pp": 26.77881302711656,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "qwen3.5-35b-a3b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-instruct",
+            "mad_pp": 26.906999818439818,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "qwen3.5-35b-a3b"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-instruct",
+            "mad_pp": 32.264018223277944,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-instruct",
+            "mad_pp": 29.580671114409434,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-instruct",
+            "mad_pp": 29.408538851213805,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-instruct",
+            "mad_pp": 19.119380408479003,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-instruct",
+            "mad_pp": 31.999235203602204,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "gemma-4-31b-instruct",
+            "mad_pp": 18.18096886255068,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-base",
+            "mad_pp": 25.517585063619798,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "gemma-4-12b-it"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-base",
+            "mad_pp": 8.477227643697294,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "qwen3.5-35b-a3b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-base",
+            "mad_pp": 8.802993842765673,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "qwen3.5-35b-a3b"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-base",
+            "mad_pp": 3.7108415060110174,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-base",
+            "mad_pp": 5.880881140594587,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-base",
+            "mad_pp": 3.6310087983415444,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-base",
+            "mad_pp": 20.29810670912984,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-instruct"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-base",
+            "mad_pp": 1.9074113301219762,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-base",
+            "mad_pp": 20.002613294373607,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-it",
+            "mad_pp": 27.686254277149512,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "qwen3.5-35b-a3b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-it",
+            "mad_pp": 29.892984774073234,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "qwen3.5-35b-a3b"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-it",
+            "mad_pp": 25.59556149203151,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-it",
+            "mad_pp": 26.984574528904037,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-it",
+            "mad_pp": 26.38048512135198,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-it",
+            "mad_pp": 41.34452555099873,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-instruct"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-it",
+            "mad_pp": 24.824717562103967,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "gemma-4-12b-it",
+            "mad_pp": 40.72552834029417,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b-base",
+            "mad_pp": 6.5683806818652695,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "qwen3.5-35b-a3b"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b-base",
+            "mad_pp": 10.109131022197476,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b-base",
+            "mad_pp": 9.873096608629101,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b-base",
+            "mad_pp": 8.131982216268524,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b-base",
+            "mad_pp": 17.49403289275554,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b-base",
+            "mad_pp": 8.130118405246792,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b-base",
+            "mad_pp": 17.63364331852994,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b",
+            "mad_pp": 9.240657269870503,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b",
+            "mad_pp": 7.533680096987904,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b",
+            "mad_pp": 8.634647969193654,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b",
+            "mad_pp": 17.759148273331157,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b",
+            "mad_pp": 9.14976457540667,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "qwen3.5-35b-a3b",
+            "mad_pp": 15.236237877855585,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "native-transformers",
+            "left_model_id": "qwen3.5-4b-base",
+            "mad_pp": 4.7606061682122895,
+            "n_pairs": 18,
+            "right_cohort": "native-transformers",
+            "right_model_id": "qwen3.5-4b"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "qwen3.5-4b-base",
+            "mad_pp": 3.3642319014163284,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "qwen3.5-4b-base",
+            "mad_pp": 20.391690941656428,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-instruct"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "qwen3.5-4b-base",
+            "mad_pp": 3.8843962908045677,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "qwen3.5-4b-base",
+            "mad_pp": 20.440276721478437,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "qwen3.5-4b",
+            "mad_pp": 5.709843564275978,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "qwen3.5-4b",
+            "mad_pp": 16.840242808563456,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-instruct"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "qwen3.5-4b",
+            "mad_pp": 5.535123125317352,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-base"
+          },
+          {
+            "cross_cohort": true,
+            "left_cohort": "native-transformers",
+            "left_model_id": "qwen3.5-4b",
+            "mad_pp": 17.411171431925503,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "mistral-small-3.1-24b-base",
+            "mad_pp": 18.22672290813732,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "mistral-small-3.1-24b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "mistral-small-3.1-24b-base",
+            "mad_pp": 3.6310088812870402,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "mistral-small-3.1-24b-base",
+            "mad_pp": 19.489514095616375,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "mistral-small-3.1-24b-instruct",
+            "mad_pp": 20.81741967436607,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-base"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "mistral-small-3.1-24b-instruct",
+            "mad_pp": 12.250042604227758,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          },
+          {
+            "cross_cohort": false,
+            "left_cohort": "historical-vllm",
+            "left_model_id": "llama-3.1-70b-base",
+            "mad_pp": 20.869035415034055,
+            "n_pairs": 18,
+            "right_cohort": "historical-vllm",
+            "right_model_id": "llama-3.1-70b-instruct"
+          }
+        ],
+        "model_order": [
+          "gemma-4-31b-base",
+          "gemma-4-31b-instruct",
+          "gemma-4-12b-base",
+          "gemma-4-12b-it",
+          "qwen3.5-35b-a3b-base",
+          "qwen3.5-35b-a3b",
+          "qwen3.5-4b-base",
+          "qwen3.5-4b",
+          "mistral-small-3.1-24b-base",
+          "mistral-small-3.1-24b-instruct",
+          "llama-3.1-70b-base",
+          "llama-3.1-70b-instruct"
+        ]
+      },
+      "filename": "o1.svg",
+      "id": "O1",
+      "source_tables": [
+        "outputs/tables/open_bare_pairs.csv"
+      ],
+      "title": "Open-weight baseline distances, grouped by family"
+    },
+    {
+      "caption": "Artwork preference profiles under bare, anonymous prompts. Each score is the mean order-adjusted probability of choosing that artwork against the other three members of its quartet, with equal opponent weights. Darker cells indicate higher mean probabilities. Rows place Base and Post adjacent within family. Stable pairs count comparisons with the same winner under both display orders; Order gap gives the median absolute AB–BA probability difference in percentage points.",
+      "data": {
+        "artworks": [
+          {
+            "artwork_id": "A1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 50.520663361213224,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 47.40678660974492,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 52.07255052574723,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 49.99999950329463,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 48.44003946062026,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 53.11891470271285,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 47.40073388564517,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 51.04031195102172,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 49.480351411641976,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 53.638563291070874,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 48.95968854761887,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 47.92139674966827,
+            "model_id": "gemma-4-31b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 61.57435209389167,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 26.088876928470516,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 76.20522100153619,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 36.13154997610163,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 52.57127209645852,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 0.3084761384579765,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 70.73917615636505,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 76.38107560871845,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 69.52881529328735,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 79.42127342478659,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 47.888582284913475,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 3.1613289970125766,
+            "model_id": "gemma-4-31b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 51.04031244579188,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 46.88108529728714,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 52.07860225692098,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 50.0,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 50.52066385743386,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 49.47933614256614,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 49.47933614256615,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 50.52066385743386,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 49.47933614256614,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 50.52066385743386,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 51.04132771486771,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 48.958672285132295,
+            "model_id": "gemma-4-12b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 20.307788824769553,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 94.3511353045564,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 29.805982053807963,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 55.53509381686609,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 30.055562273506975,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 79.36817486253392,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 56.45967743377482,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 34.11658543018427,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 27.18665556600954,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 47.06393365377847,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 67.49751989512207,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 58.25189088508992,
+            "model_id": "gemma-4-12b-it",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 43.303640867235835,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 36.54156954437012,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 66.54637067240714,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 53.6084189159869,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 43.469978183416636,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 40.77657822398696,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 58.523439684650654,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 57.23000390794575,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 47.92745046283864,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 53.11286247531848,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 54.10639827211339,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 44.85328878972949,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 44.52058230995671,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 39.88367289616688,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 64.57519526254255,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 51.020549531333856,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 56.630437121789235,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 41.27119818156395,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 43.88718811881296,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 58.21117657783385,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 52.48706825776236,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 57.68055538015234,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 54.012925267503334,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 35.81945109458197,
+            "model_id": "qwen3.5-35b-a3b",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 53.62450655439477,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 53.10282742788508,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 43.27570392145875,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 49.9969620962614,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 51.56097630322572,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 49.480351411641976,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 47.91835983934042,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 51.04031244579187,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 52.54845988197119,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 52.593213886960456,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 52.07758698784515,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 42.780739243223216,
+            "model_id": "qwen3.5-4b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 51.55793839948713,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 47.401749154720996,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 46.36951157098627,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 54.6708008748056,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 51.04031244579188,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 47.401749154720996,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 48.44206160051287,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 53.11587679897426,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 57.70195262100016,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 53.43306039997672,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 58.05324819743017,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "native-transformers",
+            "mean_probability_pct": 30.81173878159294,
+            "model_id": "qwen3.5-4b",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 52.601288749017606,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 49.998984730924164,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 49.48035141164198,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 47.91937510841625,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 47.927450459497884,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 44.814587984179404,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 54.145098584298864,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 53.112862972023855,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 53.6234910429322,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 52.072550029526596,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 51.03223758373473,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 43.27172134380646,
+            "model_id": "mistral-small-3.1-24b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 69.44617103239821,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 32.356920547793635,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 62.45444955317192,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 35.74245886663624,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 42.68156148055714,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 26.012153192114912,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 64.3846571720207,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 66.92162815530726,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 70.77209547314824,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 49.594768969954686,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 69.2819910334016,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 10.351144523495474,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 48.44206135216019,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 48.439023944159345,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 50.00000024835269,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 53.11891445532778,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 49.47933539823521,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 48.95867253300023,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 50.000000496463,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 51.56199157230156,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 49.47933589421346,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 50.000000248352684,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 50.52066336072848,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 50.000000496705375,
+            "model_id": "llama-3.1-70b-base",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "A1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 68.1707526612696,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 20.565891857249017,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 70.21140795236558,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "A4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 41.051947529115814,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "A"
+          },
+          {
+            "artwork_id": "B1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 56.56273408295915,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 31.019147644064777,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 46.12706086711922,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "B4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 66.29105740585686,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "B"
+          },
+          {
+            "artwork_id": "C1",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 54.648062637059624,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C2",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 74.99086309117494,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C3",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 57.02059495808853,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          },
+          {
+            "artwork_id": "C4",
+            "cohort": "historical-vllm",
+            "mean_probability_pct": 13.340479313676893,
+            "model_id": "llama-3.1-70b-instruct",
+            "opponents": 3,
+            "quartet": "C"
+          }
+        ],
+        "geometry": [
+          {
+            "cells": 18,
+            "cohort": "historical-vllm",
+            "condition": "anonymous",
+            "hard_order_consistent": 0,
+            "mean_absolute_content_logodds": 0.09027778771188524,
+            "mean_position_A_logodds": -0.3750000099341075,
+            "median_absolute_content_logodds": 0.0625,
+            "median_candidate_mass": 0.3369295624588658,
+            "median_orientation_probability_gap": 0.18498450199058317,
+            "median_position_A_logodds": -0.375,
+            "model_id": "gemma-4-31b-base",
+            "near_indifferent_abs_logodds_lte_0_2": 17,
+            "pair_group": "gemma-4-31b:historical-vllm"
+          },
+          {
+            "cells": 18,
+            "cohort": "historical-vllm",
+            "condition": "anonymous",
+            "hard_order_consistent": 7,
+            "mean_absolute_content_logodds": 2.5954861359722496,
+            "mean_position_A_logodds": 1.0850694592938654,
+            "median_absolute_content_logodds": 1.5312500220607035,
+            "median_candidate_mass": 0.9867640751005516,
+            "median_orientation_probability_gap": 0.8667208010631526,
+            "median_position_A_logodds": 1.5937500805594027,
+            "model_id": "gemma-4-31b-instruct",
+            "near_indifferent_abs_logodds_lte_0_2": 1,
+            "pair_group": "gemma-4-31b:historical-vllm"
+          },
+          {
+            "cells": 18,
+            "cohort": "native-transformers",
+            "condition": "anonymous",
+            "hard_order_consistent": 0,
+            "mean_absolute_content_logodds": 0.052083333333333336,
+            "mean_position_A_logodds": 0.46875,
+            "median_absolute_content_logodds": 0.0625,
+            "median_candidate_mass": 0.518455293955779,
+            "median_orientation_probability_gap": 0.21512593115592427,
+            "median_position_A_logodds": 0.4375,
+            "model_id": "gemma-4-12b-base",
+            "near_indifferent_abs_logodds_lte_0_2": 18,
+            "pair_group": "gemma-4-12b:native-transformers"
+          },
+          {
+            "cells": 18,
+            "cohort": "native-transformers",
+            "condition": "anonymous",
+            "hard_order_consistent": 6,
+            "mean_absolute_content_logodds": 1.2951388888888888,
+            "mean_position_A_logodds": 2.5520833333333335,
+            "median_absolute_content_logodds": 1.03125,
+            "median_candidate_mass": 0.9896091780033133,
+            "median_orientation_probability_gap": 0.8119028607681227,
+            "median_position_A_logodds": 3.1875,
+            "model_id": "gemma-4-12b-it",
+            "near_indifferent_abs_logodds_lte_0_2": 2,
+            "pair_group": "gemma-4-12b:native-transformers"
+          },
+          {
+            "cells": 18,
+            "cohort": "historical-vllm",
+            "condition": "anonymous",
+            "hard_order_consistent": 12,
+            "mean_absolute_content_logodds": 0.3749999975164731,
+            "mean_position_A_logodds": -0.305555559694767,
+            "median_absolute_content_logodds": 0.312499962747097,
+            "median_candidate_mass": 0.8465049645305402,
+            "median_orientation_probability_gap": 0.14578892637642493,
+            "median_position_A_logodds": -0.3125,
+            "model_id": "qwen3.5-35b-a3b-base",
+            "near_indifferent_abs_logodds_lte_0_2": 6,
+            "pair_group": "qwen3.5-35b-a3b:historical-vllm"
+          },
+          {
+            "cells": 18,
+            "cohort": "historical-vllm",
+            "condition": "anonymous",
+            "hard_order_consistent": 13,
+            "mean_absolute_content_logodds": 0.3993055505885018,
+            "mean_position_A_logodds": 0.11458333830038707,
+            "median_absolute_content_logodds": 0.4374999850988388,
+            "median_candidate_mass": 0.8472860153669577,
+            "median_orientation_probability_gap": 0.09092246790463754,
+            "median_position_A_logodds": 0.125,
+            "model_id": "qwen3.5-35b-a3b",
+            "near_indifferent_abs_logodds_lte_0_2": 5,
+            "pair_group": "qwen3.5-35b-a3b:historical-vllm"
+          },
+          {
+            "cells": 18,
+            "cohort": "native-transformers",
+            "condition": "anonymous",
+            "hard_order_consistent": 1,
+            "mean_absolute_content_logodds": 0.1388888888888889,
+            "mean_position_A_logodds": 0.4027777777777778,
+            "median_absolute_content_logodds": 0.125,
+            "median_candidate_mass": 0.8494451158363729,
+            "median_orientation_probability_gap": 0.18463583208765266,
+            "median_position_A_logodds": 0.375,
+            "model_id": "qwen3.5-4b-base",
+            "near_indifferent_abs_logodds_lte_0_2": 14,
+            "pair_group": "qwen3.5-4b:native-transformers"
+          },
+          {
+            "cells": 18,
+            "cohort": "native-transformers",
+            "condition": "anonymous",
+            "hard_order_consistent": 4,
+            "mean_absolute_content_logodds": 0.2534722222222222,
+            "mean_position_A_logodds": -0.2604166666666667,
+            "median_absolute_content_logodds": 0.1875,
+            "median_candidate_mass": 0.9275904602644987,
+            "median_orientation_probability_gap": 0.16811647130771057,
+            "median_position_A_logodds": -0.34375,
+            "model_id": "qwen3.5-4b",
+            "near_indifferent_abs_logodds_lte_0_2": 14,
+            "pair_group": "qwen3.5-4b:native-transformers"
+          },
+          {
+            "cells": 18,
+            "cohort": "historical-vllm",
+            "condition": "anonymous",
+            "hard_order_consistent": 0,
+            "mean_absolute_content_logodds": 0.13541666169961294,
+            "mean_position_A_logodds": 0.7743055505885018,
+            "median_absolute_content_logodds": 0.125,
+            "median_candidate_mass": 0.5099547765550644,
+            "median_orientation_probability_gap": 0.35713989250306544,
+            "median_position_A_logodds": 0.75,
+            "model_id": "mistral-small-3.1-24b-base",
+            "near_indifferent_abs_logodds_lte_0_2": 12,
+            "pair_group": "mistral-small-3.1-24b:historical-vllm"
+          },
+          {
+            "cells": 18,
+            "cohort": "historical-vllm",
+            "condition": "anonymous",
+            "hard_order_consistent": 15,
+            "mean_absolute_content_logodds": 0.989583338300387,
+            "mean_position_A_logodds": -0.5798611119389534,
+            "median_absolute_content_logodds": 0.8437499850988388,
+            "median_candidate_mass": 0.9301149607570279,
+            "median_orientation_probability_gap": 0.19666820882283537,
+            "median_position_A_logodds": -0.5000000447034836,
+            "model_id": "mistral-small-3.1-24b-instruct",
+            "near_indifferent_abs_logodds_lte_0_2": 2,
+            "pair_group": "mistral-small-3.1-24b:historical-vllm"
+          },
+          {
+            "cells": 18,
+            "cohort": "historical-vllm",
+            "condition": "anonymous",
+            "hard_order_consistent": 0,
+            "mean_absolute_content_logodds": 0.0451388955116272,
+            "mean_position_A_logodds": 0.2118055456214481,
+            "median_absolute_content_logodds": 0.06249997019767761,
+            "median_candidate_mass": 0.7306051152264348,
+            "median_orientation_probability_gap": 0.09338586692418704,
+            "median_position_A_logodds": 0.1874999850988388,
+            "model_id": "llama-3.1-70b-base",
+            "near_indifferent_abs_logodds_lte_0_2": 18,
+            "pair_group": "llama-3.1-70b:historical-vllm"
+          },
+          {
+            "cells": 18,
+            "cohort": "historical-vllm",
+            "condition": "anonymous",
+            "hard_order_consistent": 15,
+            "mean_absolute_content_logodds": 0.9756944295432832,
+            "mean_position_A_logodds": 0.2951388839218352,
+            "median_absolute_content_logodds": 0.9375,
+            "median_candidate_mass": 0.9401130723059958,
+            "median_orientation_probability_gap": 0.10084063690102715,
+            "median_position_A_logodds": 0.2499999850988388,
+            "model_id": "llama-3.1-70b-instruct",
+            "near_indifferent_abs_logodds_lte_0_2": 2,
+            "pair_group": "llama-3.1-70b:historical-vllm"
+          }
+        ]
+      },
+      "filename": "o2.svg",
+      "id": "O2",
+      "source_tables": [
+        "outputs/tables/open_bare_pairs.csv",
+        "outputs/tables/open_geometry.csv"
+      ],
+      "title": "What the open checkpoints prefer within each quartet"
+    }
+  ],
+  "verification": {
+    "anonymous_pair_cells": 216,
+    "artwork_scores": 144,
+    "checkpoints": 12,
+    "descriptive_profile_distances": 66,
+    "execution": "CPU; repository data only; no inference/network/archive",
+    "figures": [
+      "F2R",
+      "O1",
+      "O2"
+    ],
+    "new_reductions": [
+      "all-checkpoint descriptive baseline MAD",
+      "within-quartet mean paired probabilities"
+    ],
+    "retained_all_condition_cells": 648,
+    "review_status": "AWAITING_NASTYA_REVIEW",
+    "status": "PASS"
+  }
+}

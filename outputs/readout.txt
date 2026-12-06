@@ -1,0 +1,36 @@
+WHERE DOES TASTE LIVE? — analytical foundation
+
+VERIFIED: 4896 open score rows / 25920 accepted API choices.
+6 matched open-weight base/post pairs; 8 deployed API respondents.
+Historical vLLM and native Transformers remain separate; this is text-mediated choice, not visual perception.
+
+BASE -> POST: paired-logit probability RMSE, blocked 54 cells (not a size or family causal estimate):
+  gemma-4-12b:native-transformers: 0.280079
+  gemma-4-31b:historical-vllm: 0.360855
+  llama-3.1-70b:historical-vllm: 0.241600
+  mistral-small-3.1-24b:historical-vllm: 0.205823
+  qwen3.5-35b-a3b:historical-vllm: 0.067220
+  qwen3.5-4b:native-transformers: 0.061316
+
+NATIVE MAKER, ANONYMOUS: arithmetic primary MAD / order gap (percentage points):
+  gemma-4-12b-base: 1.385 / 50.355 pp
+  gemma-4-12b-it: 15.145 / 55.030 pp
+  qwen3.5-4b: 3.924 / 10.177 pp
+  qwen3.5-4b-base: 2.137 / 23.162 pp
+
+BARE ANONYMOUS C4: claude-opus-4.6 0/30, claude-sonnet-4.5 0/30, deepseek-v4.1-flash-1017 0/30, gemini-3.1-pro-preview 0/30, gemini-3.7-flash 0/30, gpt-5.6-luna 0/30, gpt-5.6-sol 0/30, mistral-large-4-0 0/30
+
+API comparison table covers all 28 unordered model pairs, each by condition and blocked54.
+The .20 persona MAD line is the original practical reference, not statistical significance.
+
+INTERVENTIONS: headline target/property/generalisation/transport outcomes recomputed from saved scores; no model execution.
+Packet 94 common seven-quartet mean probability / favourite-first count:
+  clean: 50.2% / 2/7
+  own5: 68.7% / 4/7
+  a4c4: 68.8% / 5/7
+  a1c3: 44.0% / 2/7
+Packet 94 recorded verdict: TASTE_SPECIFIC
+A4/C4 was not an original human-taste training target: A4 was Nastya's pick; C4 was selected from the model's low ranking.
+Synthetic property probes were hypothesis-informed; repeated held-out evaluation is not fresh confirmation each time.
+
+NEXT: figures and the readable report. No public release, license or authorship decision is made by this package.

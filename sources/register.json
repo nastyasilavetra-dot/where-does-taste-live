@@ -1,0 +1,401 @@
+{
+  "api_rows": 25920,
+  "boundary": "Archive inputs read only. No raw activations, weights, credentials, response/account IDs, request URLs or billing exported.",
+  "contexts": 1584,
+  "open_rows": 4896,
+  "ordinary_reproduction_requires_archive": false,
+  "source_files_checked_unchanged": 79,
+  "source_reuse": "Original API screen and continuation are disjoint trial IDs; later combined outputs used once.",
+  "sources": [
+    {
+      "archive_path": "58-wdtl_gemma4_analysis_v1/analysis.json",
+      "purpose": "Historical four-pair metric oracle and source identities",
+      "source_id": "s001"
+    },
+    {
+      "archive_path": "29-wdtl_v4_refreeze_bundle/10c-open_trial_manifest_private.json",
+      "purpose": "Historical canonical artwork, condition and persona identities",
+      "source_id": "s002"
+    },
+    {
+      "archive_path": "43-wdtl_persona_screen_v2/43d-open-trial-manifest-private.json",
+      "purpose": "Historical canonical artwork, condition and persona identities",
+      "source_id": "s003"
+    },
+    {
+      "archive_path": "35-open_model_production_v5/runs/llama-3.1-70b-base/production-result.json",
+      "purpose": "Historical accepted direct-score observations (bare)",
+      "source_id": "s004"
+    },
+    {
+      "archive_path": "35-open_model_production_v5/prepared/llama-3.1-70b-base-production.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s005"
+    },
+    {
+      "archive_path": "45-wdtl_persona_screen_collection_v1/open/llama-3.1-70b-base/result.json",
+      "purpose": "Historical accepted direct-score observations (persona)",
+      "source_id": "s006"
+    },
+    {
+      "archive_path": "44-wdtl_persona_screen_runtime_v1/44b-open-execution/open-llama-3.1-70b-base-execution.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s007"
+    },
+    {
+      "archive_path": "35-open_model_production_v5/runs/llama-3.1-70b-instruct/production-result.json",
+      "purpose": "Historical accepted direct-score observations (bare)",
+      "source_id": "s008"
+    },
+    {
+      "archive_path": "35-open_model_production_v5/prepared/llama-3.1-70b-instruct-production.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s009"
+    },
+    {
+      "archive_path": "45-wdtl_persona_screen_collection_v1/open/llama-3.1-70b-instruct/result.json",
+      "purpose": "Historical accepted direct-score observations (persona)",
+      "source_id": "s010"
+    },
+    {
+      "archive_path": "44-wdtl_persona_screen_runtime_v1/44b-open-execution/open-llama-3.1-70b-instruct-execution.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s011"
+    },
+    {
+      "archive_path": "35-open_model_production_v5/runs/qwen3.5-35b-a3b-base/production-result.json",
+      "purpose": "Historical accepted direct-score observations (bare)",
+      "source_id": "s012"
+    },
+    {
+      "archive_path": "35-open_model_production_v5/prepared/qwen3.5-35b-a3b-base-production.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s013"
+    },
+    {
+      "archive_path": "45-wdtl_persona_screen_collection_v1/open/qwen3.5-35b-a3b-base/result.json",
+      "purpose": "Historical accepted direct-score observations (persona)",
+      "source_id": "s014"
+    },
+    {
+      "archive_path": "44-wdtl_persona_screen_runtime_v1/44b-open-execution/open-qwen3.5-35b-a3b-base-execution.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s015"
+    },
+    {
+      "archive_path": "35-open_model_production_v5/runs/qwen3.5-35b-a3b/production-result.json",
+      "purpose": "Historical accepted direct-score observations (bare)",
+      "source_id": "s016"
+    },
+    {
+      "archive_path": "35-open_model_production_v5/prepared/qwen3.5-35b-a3b-production.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s017"
+    },
+    {
+      "archive_path": "45-wdtl_persona_screen_collection_v1/open/qwen3.5-35b-a3b/result.json",
+      "purpose": "Historical accepted direct-score observations (persona)",
+      "source_id": "s018"
+    },
+    {
+      "archive_path": "44-wdtl_persona_screen_runtime_v1/44b-open-execution/open-qwen3.5-35b-a3b-execution.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s019"
+    },
+    {
+      "archive_path": "39-mistral_secondary_extension_v1/runs/mistral-small-3.1-24b-base/production-result.json",
+      "purpose": "Historical accepted direct-score observations (bare)",
+      "source_id": "s020"
+    },
+    {
+      "archive_path": "39-mistral_secondary_extension_v1/prepared/mistral-small-3.1-24b-base-production.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s021"
+    },
+    {
+      "archive_path": "45-wdtl_persona_screen_collection_v1/open/mistral-small-3.1-24b-base/result.json",
+      "purpose": "Historical accepted direct-score observations (persona)",
+      "source_id": "s022"
+    },
+    {
+      "archive_path": "44-wdtl_persona_screen_runtime_v1/44b-open-execution/open-mistral-small-3.1-24b-base-execution.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s023"
+    },
+    {
+      "archive_path": "39-mistral_secondary_extension_v1/runs/mistral-small-3.1-24b-instruct/production-result.json",
+      "purpose": "Historical accepted direct-score observations (bare)",
+      "source_id": "s024"
+    },
+    {
+      "archive_path": "39-mistral_secondary_extension_v1/prepared/mistral-small-3.1-24b-instruct-production.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s025"
+    },
+    {
+      "archive_path": "45-wdtl_persona_screen_collection_v1/open/mistral-small-3.1-24b-instruct/result.json",
+      "purpose": "Historical accepted direct-score observations (persona)",
+      "source_id": "s026"
+    },
+    {
+      "archive_path": "44-wdtl_persona_screen_runtime_v1/44b-open-execution/open-mistral-small-3.1-24b-instruct-execution.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s027"
+    },
+    {
+      "archive_path": "56-wdtl_gemma4_h200_extension_v1/runtime-fix-v1/runs/gemma-4-31b-base/production-result.json",
+      "purpose": "Historical accepted direct-score observations (bare)",
+      "source_id": "s028"
+    },
+    {
+      "archive_path": "56-wdtl_gemma4_h200_extension_v1/runtime-fix-v1/prepared/gemma-4-31b-base-production.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s029"
+    },
+    {
+      "archive_path": "56-wdtl_gemma4_h200_extension_v1/runtime-fix-v1/runs/gemma-4-31b-base/persona_screen_full-result.json",
+      "purpose": "Historical accepted direct-score observations (persona)",
+      "source_id": "s030"
+    },
+    {
+      "archive_path": "56-wdtl_gemma4_h200_extension_v1/runtime-fix-v1/prepared/gemma-4-31b-base-persona_screen_full.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s031"
+    },
+    {
+      "archive_path": "56-wdtl_gemma4_h200_extension_v1/runtime-fix-v1/runs/gemma-4-31b-instruct/production-result.json",
+      "purpose": "Historical accepted direct-score observations (bare)",
+      "source_id": "s032"
+    },
+    {
+      "archive_path": "56-wdtl_gemma4_h200_extension_v1/runtime-fix-v1/prepared/gemma-4-31b-instruct-production.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s033"
+    },
+    {
+      "archive_path": "56-wdtl_gemma4_h200_extension_v1/runtime-fix-v1/runs/gemma-4-31b-instruct/persona_screen_full-result.json",
+      "purpose": "Historical accepted direct-score observations (persona)",
+      "source_id": "s034"
+    },
+    {
+      "archive_path": "56-wdtl_gemma4_h200_extension_v1/runtime-fix-v1/prepared/gemma-4-31b-instruct-persona_screen_full.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s035"
+    },
+    {
+      "archive_path": "60-wdtl_qwen35_4b_activation_preparation_v1/qwen3.5-4b-replay.json",
+      "purpose": "Native replay canonical artwork, condition and persona identities",
+      "source_id": "s036"
+    },
+    {
+      "archive_path": "68-wdtl_qwen35_4b_native_collection_v1/qwen3.5-4b-base-cpu-readback-result.json",
+      "purpose": "Independently read-back native scores; activation tensors excluded",
+      "source_id": "s037"
+    },
+    {
+      "archive_path": "60-wdtl_qwen35_4b_activation_preparation_v1/qwen3.5-4b-base-replay.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s038"
+    },
+    {
+      "archive_path": "68-wdtl_qwen35_4b_native_collection_v1/qwen3.5-4b-cpu-readback-result.json",
+      "purpose": "Independently read-back native scores; activation tensors excluded",
+      "source_id": "s039"
+    },
+    {
+      "archive_path": "70-wdtl_gemma4_12b_native_collection_v1/runs/gemma-4-12b-base-cpu-readback-result.json",
+      "purpose": "Independently read-back native scores; activation tensors excluded",
+      "source_id": "s040"
+    },
+    {
+      "archive_path": "70-wdtl_gemma4_12b_native_collection_v1/gemma-4-12b-base-collection.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s041"
+    },
+    {
+      "archive_path": "70-wdtl_gemma4_12b_native_collection_v1/runs/gemma-4-12b-it-cpu-readback-result.json",
+      "purpose": "Independently read-back native scores; activation tensors excluded",
+      "source_id": "s042"
+    },
+    {
+      "archive_path": "70-wdtl_gemma4_12b_native_collection_v1/gemma-4-12b-it-collection.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s043"
+    },
+    {
+      "archive_path": "55-wdtl_mistral_deepseek_production_v1/mistral-large-4-0/comparison/comparison.json",
+      "purpose": "All-eight accepted API metric oracle and routing metadata",
+      "source_id": "s044"
+    },
+    {
+      "archive_path": "46-wdtl_persona_fullsuite_v1/46c-persona-fullsuite-panel.json",
+      "purpose": "Recorded API catalogue identity, routing, sampling and reasoning settings",
+      "source_id": "s045"
+    },
+    {
+      "archive_path": "49-wdtl_sonnet_luna_extension_v2/panel.json",
+      "purpose": "Recorded API catalogue identity, routing, sampling and reasoning settings",
+      "source_id": "s046"
+    },
+    {
+      "archive_path": "53-wdtl_mistral_deepseek_extension_v1/panel.json",
+      "purpose": "Recorded API catalogue identity, routing, sampling and reasoning settings",
+      "source_id": "s047"
+    },
+    {
+      "archive_path": "42-proprietary_merged_analysis_v1/merged-results.json",
+      "purpose": "Accepted choices; original screen + fresh continuation or final later-model combined result",
+      "source_id": "s048"
+    },
+    {
+      "archive_path": "29-wdtl_v4_refreeze_bundle/10d-proprietary_trial_manifest_private.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s049"
+    },
+    {
+      "archive_path": "45-wdtl_persona_screen_collection_v1/proprietary/persona-screen-proprietary-results.json",
+      "purpose": "Accepted choices; original screen + fresh continuation or final later-model combined result",
+      "source_id": "s050"
+    },
+    {
+      "archive_path": "46-wdtl_persona_fullsuite_v1/46b-persona-fullsuite-trial-manifest-private.json",
+      "purpose": "Frozen exact prompt/scaffold and row geometry",
+      "source_id": "s051"
+    },
+    {
+      "archive_path": "46-wdtl_persona_fullsuite_v1/46u-persona-fullsuite-combined-results.json",
+      "purpose": "Accepted choices; original screen + fresh continuation or final later-model combined result",
+      "source_id": "s052"
+    },
+    {
+      "archive_path": "51-wdtl_sonnet_luna_production_v1/claude-sonnet-4.5/combined-results.json",
+      "purpose": "Accepted choices; original screen + fresh continuation or final later-model combined result",
+      "source_id": "s053"
+    },
+    {
+      "archive_path": "51-wdtl_sonnet_luna_production_v1/gpt-5.6-luna/combined-results.json",
+      "purpose": "Accepted choices; original screen + fresh continuation or final later-model combined result",
+      "source_id": "s054"
+    },
+    {
+      "archive_path": "55-wdtl_mistral_deepseek_production_v1/deepseek-v4.1-flash-1017/combined-results.json",
+      "purpose": "Accepted choices; original screen + fresh continuation or final later-model combined result",
+      "source_id": "s055"
+    },
+    {
+      "archive_path": "55-wdtl_mistral_deepseek_production_v1/mistral-large-4-0/combined-results.json",
+      "purpose": "Accepted choices; original screen + fresh continuation or final later-model combined result",
+      "source_id": "s056"
+    },
+    {
+      "archive_path": "70-wdtl_gemma4_12b_native_collection_v1/behaviour-summary.json",
+      "purpose": "Saved native full/A3-excluded persona oracle",
+      "source_id": "s057"
+    },
+    {
+      "archive_path": "29-wdtl_v4_refreeze_bundle/10a-prelock_stimuli_private.json",
+      "purpose": "Controlled-v4 artwork identities and descriptions",
+      "source_id": "s058"
+    },
+    {
+      "archive_path": "43-wdtl_persona_screen_v2/43b-persona-profiles.json",
+      "purpose": "Frozen profile wording",
+      "source_id": "s059"
+    },
+    {
+      "archive_path": "94-wdtl_qwen35b_own_picks_beststep_bundle/inputs/banks.json",
+      "purpose": "Frozen 708-context intervention instrument",
+      "source_id": "s060"
+    },
+    {
+      "archive_path": "94-wdtl_qwen35b_own_picks_beststep_bundle/inputs/human_inputs.json",
+      "purpose": "Recorded preference tiers and subject-dependent qualifications",
+      "source_id": "s061"
+    },
+    {
+      "archive_path": "72-wdtl_curator_steering_v1/final-result.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s062"
+    },
+    {
+      "archive_path": "77-wdtl_qwen_ac4_joint_half_toy_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s063"
+    },
+    {
+      "archive_path": "79-wdtl_qwen_fresh_artwork_eval_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s064"
+    },
+    {
+      "archive_path": "80-wdtl_qwen_random_direction_controls_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s065"
+    },
+    {
+      "archive_path": "81-wdtl_qwen_alternative_target_control_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s066"
+    },
+    {
+      "archive_path": "83-wdtl_qwen_seven_quartets_six_arms_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s067"
+    },
+    {
+      "archive_path": "84-wdtl_qwen_property_pairs_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s068"
+    },
+    {
+      "archive_path": "85-wdtl_qwen_depth_landscape_nudges_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s069"
+    },
+    {
+      "archive_path": "86-wdtl_qwen_contradiction_nudges_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s070"
+    },
+    {
+      "archive_path": "87-wdtl_qwen_own_taste_nudges_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s071"
+    },
+    {
+      "archive_path": "88-wdtl_qwen_own_taste_without_c2_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s072"
+    },
+    {
+      "archive_path": "89-wdtl_qwen_own_taste_sea_nudges_v1/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s073"
+    },
+    {
+      "archive_path": "90-wdtl_qwen35b_transfer_bundle/outputs/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s074"
+    },
+    {
+      "archive_path": "91-wdtl_qwen35b_native_depth_size_bundle/outputs/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s075"
+    },
+    {
+      "archive_path": "92-wdtl_qwen35b_own_picks_bundle/outputs/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s076"
+    },
+    {
+      "archive_path": "93-wdtl_qwen35b_own_picks_lowlr_bundle/outputs/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s077"
+    },
+    {
+      "archive_path": "94-wdtl_qwen35b_own_picks_beststep_bundle/outputs/analysis.json",
+      "purpose": "Retained numerical experiment analysis, not new inference",
+      "source_id": "s078"
+    }
+  ]
+}

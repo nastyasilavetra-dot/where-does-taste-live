@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="650" viewBox="0 0 1440 650" role="img">
+<title>Training loss and saved checkpoint selection</title>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}line,polyline{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="1440" height="650" fill="#ffffff"/>
+<text x="60" y="48" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">A</text>
+<text x="96" y="48" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">P92 · final step</text>
+<line x1="145" y1="331.955" x2="465" y2="331.955" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="133" y="338.955" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">0.01</text>
+<line x1="145" y1="240.91" x2="465" y2="240.91" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="133" y="247.91" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">0.1</text>
+<line x1="145" y1="149.866" x2="465" y2="149.866" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="133" y="156.866" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">1</text>
+<line x1="145" y1="118" x2="145" y2="423" stroke="#52616d" stroke-width="1.5"/>
+<text x="78" y="270.5" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal" transform="rotate(-90 78 270.5)">Mean cross-entropy · log scale</text>
+<polyline points="148.556,151.371 152.111,154.036 155.667,158.412 159.222,163.069 162.778,166.324 166.333,169.928 169.889,174.983 173.444,180.32 177,184.113 180.556,158.133 184.111,181.074 187.667,177.263 191.222,177.222 194.778,177.985 198.333,179.958 201.889,183.753 205.444,186.383 209,188.681 212.556,192.325 216.111,195.433 219.667,199.643 223.222,204.676 226.778,207.936 230.333,205.85 233.889,161.519 237.444,194.37 241,185.719 244.556,200.303 248.111,202.705 251.667,206.922 255.222,202.89 258.778,210.494 262.333,208.875 265.889,217.556 269.444,226.14 273,226.945 276.556,228.858 280.111,222.455 283.667,181.08 287.222,178.308 290.778,184.667 294.333,186.564 297.889,195.42 301.444,212.922 305,215.114 308.556,217.297 312.111,222.29 315.667,229.315 319.222,232.241 322.778,236.924 326.333,243.211 329.889,247.234 333.444,253.542 337,262.379 340.556,264.393 344.111,267.769 347.667,236.078 351.222,150.636 354.778,175.315 358.333,175.252" fill="none" stroke="#89959f" stroke-width="2.2"/>
+<line x1="145" y1="423" x2="465" y2="423" stroke="#52616d" stroke-width="1.5"/>
+<line x1="145" y1="423" x2="145" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="145" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<line x1="251.667" y1="423" x2="251.667" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="251.667" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">30</text>
+<line x1="358.333" y1="423" x2="358.333" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="358.333" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">60</text>
+<line x1="465" y1="423" x2="465" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="465" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">90</text>
+<text x="305" y="482" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Training step</text>
+<circle cx="344.111" cy="267.769" r="8" fill="#ffffff" stroke="#202830" stroke-width="2"/>
+<circle cx="358.333" cy="175.252" r="4" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="92" y="539" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">Lowest loss: step 56</text>
+<text x="92" y="570" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">Saved vector: step 60</text>
+<text x="92" y="601" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">NOT_LEARNED</text>
+<text x="520" y="48" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">B</text>
+<text x="556" y="48" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">P93 · final step</text>
+<line x1="605" y1="331.955" x2="925" y2="331.955" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="593" y="338.955" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">0.01</text>
+<line x1="605" y1="240.91" x2="925" y2="240.91" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="593" y="247.91" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">0.1</text>
+<line x1="605" y1="149.866" x2="925" y2="149.866" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="593" y="156.866" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">1</text>
+<line x1="605" y1="118" x2="605" y2="423" stroke="#52616d" stroke-width="1.5"/>
+<polyline points="608.556,151.371 612.111,152.988 615.667,154.677 619.222,157.44 622.778,160.796 626.333,163.526 629.889,165.672 633.444,168.409 637,171.272 640.556,174.433 644.111,178.178 647.667,181.864 651.222,185.155 654.778,186.192 658.333,175.574 661.889,193.689 665.444,184.596 669,192.598 672.556,188.512 676.111,190.105 679.667,196.748 683.222,197.439 686.778,200.105 690.333,202.925 693.889,207.676 697.444,210.608 701,215.927 704.556,208.039 708.111,205.61 711.667,223.705 715.222,221.717 718.778,217.377 722.333,234.656 725.889,223.434 729.444,237.833 733,232.157 736.556,239.52 740.111,247.065 743.667,243.942 747.222,257.228 750.778,256.446 754.333,255.043 757.889,267.668 761.444,275.505 765,269.206 768.556,268.65 772.111,279.038 775.667,286.172 779.222,274.446 782.778,285.052 786.333,287.66 789.889,295.967 793.444,299.068 797,305.941 800.556,308.034 804.111,315.798 807.667,319.215 811.222,327.238 814.778,321.143 818.333,329.615 821.889,327.232 825.444,333.825 829,331.848 832.556,334.646 836.111,338.184 839.667,343.571 843.222,343.655 846.778,348.423 850.333,345.63 853.889,350.723 857.444,331.608 861,268.264 864.556,125.846 868.111,159.318 871.667,155.734 875.222,154.391 878.778,154.174 882.333,154.24 885.889,154.043 889.444,153.804 893,153.981 896.556,153.778 900.111,154.119 903.667,154.321 907.222,154.267 910.778,154.346 914.333,154.241 917.889,154.822 921.444,154.746 925,154.999" fill="none" stroke="#89959f" stroke-width="2.2"/>
+<line x1="605" y1="423" x2="925" y2="423" stroke="#52616d" stroke-width="1.5"/>
+<line x1="605" y1="423" x2="605" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="605" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<line x1="711.667" y1="423" x2="711.667" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="711.667" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">30</text>
+<line x1="818.333" y1="423" x2="818.333" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="818.333" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">60</text>
+<line x1="925" y1="423" x2="925" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="925" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">90</text>
+<text x="765" y="482" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Training step</text>
+<circle cx="853.889" cy="350.723" r="8" fill="#ffffff" stroke="#202830" stroke-width="2"/>
+<circle cx="925" cy="154.999" r="4" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="552" y="539" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">Lowest loss: step 70</text>
+<text x="552" y="570" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">Saved vector: step 90</text>
+<text x="552" y="601" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">NOT_LEARNED</text>
+<text x="980" y="48" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">C</text>
+<text x="1016" y="48" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">P94 · best-loss step</text>
+<line x1="1065" y1="331.955" x2="1385" y2="331.955" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="1053" y="338.955" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">0.01</text>
+<line x1="1065" y1="240.91" x2="1385" y2="240.91" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="1053" y="247.91" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">0.1</text>
+<line x1="1065" y1="149.866" x2="1385" y2="149.866" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="1053" y="156.866" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">1</text>
+<line x1="1065" y1="118" x2="1065" y2="423" stroke="#52616d" stroke-width="1.5"/>
+<polyline points="1068.556,151.371 1072.111,153.214 1075.667,154.835 1079.222,157.083 1082.778,160.417 1086.333,163.454 1089.889,166.222 1093.444,168.4 1097,171.133 1100.556,174.318 1104.111,178.377 1107.667,182.018 1111.222,185.085 1114.778,185.862 1118.333,174.723 1121.889,192.403 1125.444,183.912 1129,190.526 1132.556,189.057 1136.111,188.13 1139.667,192.934 1143.222,198.772 1146.778,198.485 1150.333,203.589 1153.889,204.083 1157.444,210.062 1161,209.463 1164.556,217.853 1168.111,221.247 1171.667,219.524 1175.222,205.432 1178.778,201.38 1182.333,231.363 1185.889,209.382 1189.444,230.347 1193,216.273 1196.556,236.246 1200.111,224.119 1203.667,237.517 1207.222,235.326 1210.778,241.642 1214.333,245.919 1217.889,251.17 1221.444,258.426 1225,257.133 1228.556,260.499 1232.111,268.176 1235.667,262.976 1239.222,278.562 1242.778,282.278 1246.333,291.435 1249.889,282.155 1253.444,257.317 1257,210.113 1260.556,146.909 1264.111,203.78 1267.667,192.61 1271.222,182.493 1274.778,180.418 1278.333,181.57 1281.889,184.547 1285.444,189.235 1289,191.564 1292.556,194.739 1296.111,200.119 1299.667,203.216 1303.222,206.025 1306.778,208.663 1310.333,210.694 1313.889,213.21 1317.444,215.893 1321,220.147 1324.556,225.166 1328.111,229.42 1331.667,232.484 1335.222,235.758 1338.778,238.881 1342.333,242.981 1345.889,248.892 1349.444,250.707 1353,249.876 1356.556,253.238 1360.111,257.549 1363.667,259.21 1367.222,273.038 1370.778,273.526 1374.333,274.103 1377.889,274.127 1381.444,281.495 1385,281.252" fill="none" stroke="#376b91" stroke-width="2.2"/>
+<line x1="1065" y1="423" x2="1385" y2="423" stroke="#52616d" stroke-width="1.5"/>
+<line x1="1065" y1="423" x2="1065" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="1065" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<line x1="1171.667" y1="423" x2="1171.667" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="1171.667" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">30</text>
+<line x1="1278.333" y1="423" x2="1278.333" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="1278.333" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">60</text>
+<line x1="1385" y1="423" x2="1385" y2="429" stroke="#52616d" stroke-width="1.5"/>
+<text x="1385" y="451" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">90</text>
+<text x="1225" y="482" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Training step</text>
+<circle cx="1246.333" cy="291.435" r="8" fill="#ffffff" stroke="#202830" stroke-width="2"/>
+<circle cx="1246.333" cy="291.435" r="4" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="1012" y="539" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">Lowest loss: step 51</text>
+<text x="1012" y="570" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">Saved vector: step 51</text>
+<text x="1012" y="601" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">TASTE_SPECIFIC</text>
+</svg>

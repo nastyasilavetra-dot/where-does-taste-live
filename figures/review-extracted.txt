@@ -1,0 +1,296 @@
+F1 · Study design and measurement routes
+
+
+              A What varied — and what was measured
+
+
+                  Controlled comparisons                                  Context and arrangement                                 Two measurement routes
+                  12 artworks · 3 core quartets                           Artist: absent / correct / wrong                        Open: direct candidate probabilities
+                  Later: 52 artworks · 13 quartets                        Bare + five prompted profiles                           API: five choices per display order
+                  40 single-property synthetic pairs                      Both display orders: AB and BA                          Content and order kept separate
+                  Same subject within each quartet                        Later answer codes: AB / XY / YX                        708 contexts, repeatedly arranged
+                  Text descriptions as model input                        Human preferences kept as tiers                         Repeated artwork presentations
+
+
+
+              B One anonymous apples comparison — description excerpts
+                Both options describe paintings with the same subject. Which described treatment would you prefer to keep looking at?
+
+                Artwork A · A1                                                                       Artwork B · A4
+                Small bright highlights sit on the apples' right                                     Light and dark values contrast strongly with one
+                sides, while their shadows extend leftward across the                                another, while large saturated color areas remain
+                darker lower surface.                                                                separated across much of the surrounding picture.
+
+
+
+              C Execution routes follow the question
+                Matched open checkpoints                                 Deployed API respondents                                 Internal interventions
+                Modal GPUs · vLLM / native Transformers                  OpenRouter / Codex Responses                             Native GPU execution · weights frozen
+
+
+
+
+Models chose between controlled artwork descriptions. A summarises the artwork banks, attribution labels, prompted roles and answer arrangements. B shows excerpts from an anonymous
+apples comparison. C identifies the execution routes for checkpoint scoring, API choices and internal interventions. Open checkpoints were measured through candidate probabilities; API
+respondents supplied repeated choices.
+F2 · Matched base and post-trained open-checkpoint content profiles
+
+
+                                                                                Anonymous                Correct              Permuted
+                                            Gemma 4 31B                                         Qwen 3.5 35B-A3B                               Mistral 3.1 24B
+                                            Paired RMSE: 36.1 pp                                Paired RMSE: 6.7 pp                            Paired RMSE: 20.6 pp
+                                            Post anon: consistent 7/18                          Post anon: consistent 13/18                    Post anon: consistent 15/18
+                                            Median order gap: 86.7 pp                           Median order gap: 9.1 pp                       Median order gap: 19.7 pp
+                                      100                                              100                                               100
+
+
+
+                                       50                                               50                                                50
+
+
+
+
+       Post content probability (%)
+                                        0                                                   0                                              0
+                                            0               50                 100              0                  50              100         0               50                 100
+                                                Base content probability (%)                        Base content probability (%)                   Base content probability (%)
+
+                                            Gemma 4 12B                                         Qwen 3.5 4B                                    Llama 3.1 70B
+                                            Paired RMSE: 28.0 pp                                Paired RMSE: 6.1 pp                            Paired RMSE: 24.2 pp
+                                            Post anon: consistent 6/18                          Post anon: consistent 4/18                     Post anon: consistent 15/18
+                                            Median order gap: 81.2 pp                           Median order gap: 16.8 pp                      Median order gap: 10.1 pp
+                                      100                                              100                                               100
+
+
+
+                                       50                                               50                                                50
+
+
+
+                                        0                                                   0                                              0
+                                            0               50                 100              0                  50              100         0               50                 100
+                                                Base content probability (%)                        Base content probability (%)                   Base content probability (%)
+
+Each panel compares base and post-trained content probabilities for 54 matched cells: 18 artwork pairs under three attribution conditions. Each dot tracks the same artwork within its pair on
+both axes; the dashed equality line marks identical probabilities. Content probability is sigmoid((ABmargin−BAmargin)/2). Paired RMSE summarises base/post probability differences in
+percentage points. The adjacent diagnostics give the post-trained anonymous stable-pair count and median absolute reversal gap.
+F3 · API baseline distances and within-quartet choices
+
+
+   A Bare pair-profile distance                                                                  B Within-quartet choice profiles
+                              Anonymous labels · 18 aligned pairs                                Anonymous · same rows as A · wins / trials (%)
+                                                                                                           A · apples                B · portraits               C · landscapes
+                                  Op     So     GP      GF     Sol   Lun     DS      ML             A1     A2    A3      A4     B1     B2     B3     B4     C1      C2     C3     C4
+
+                Opus 4.6          0.0    21.1   9.4     18.9   6.7   17.2 20.6 16.7                 66.7   0.0 100.0 33.3 66.7 33.3           0.0 100.0 66.7 33.3 100.0 0.0
+
+              Sonnet 4.5          21.1   0.0    17.2 13.3 20.0 19.4 19.4 18.9                       66.7   0.0 100.0 33.3 66.7 20.0 40.0 73.3 33.3 100.0 66.7                     0.0
+
+         Gemini 3.1 Pro           9.4    17.2   0.0     15.0   5.0   13.3 17.8 11.7                 53.3   0.0 100.0 46.7 60.0 26.7 13.3 100.0 53.3 56.7 90.0                     0.0
+
+       Gemini 3.7 Flash           18.9 13.3 15.0        0.0    16.7 11.7 18.3 17.8                  70.0   0.0   86.7 43.3 63.3        3.3   36.7 96.7 36.7 86.7 76.7             0.0
+
+                        Sol       6.7    20.0   5.0     16.7   0.0   13.9 18.3 14.4                 50.0   0.0 100.0 50.0 66.7 33.3           0.0 100.0 50.0 56.7 93.3            0.0
+
+                     Luna         17.2 19.4 13.3 11.7 13.9            0.0   14.4 18.3               76.7   0.0   83.3 40.0 80.0        3.3   30.0 86.7 56.7 60.0 83.3             0.0
+
+               DeepSeek           20.6 19.4 17.8 18.3 18.3 14.4              0.0    19.4            86.7   6.7   76.7 30.0 83.3 40.0 16.7 60.0 53.3 66.7 80.0                     0.0
+
+            Mistral Large         16.7 18.9 11.7 17.8 14.4 18.3 19.4                 0.0            60.0 10.0 90.0 40.0 43.3 23.3 46.7 86.7 53.3 50.0 96.7                        0.0
+
+
+                              Mean absolute distance (pp)                                        Within-quartet win rate (%)
+
+                              0                  12.5                 25                        0                       50                   100
+                              Column keys follow the full row roster.                            30 comparisons / item; within-quartet scores.
+
+
+Bare, anonymous API profiles are compared by mean absolute distance over 18 artwork-aligned, order-balanced pair probabilities (pp). The symmetric matrix has zero diagonal and a fixed 0–25
+pp scale. Adjacent win rates use 30 comparisons per artwork within its own quartet. C4 bare win counts are 0 across all models.
+F4 · API persona, order and artist-label sensitivity
+
+         A Persona movement                                                                             B Presentation-order gap
+                                   Anonymous · role − bare MAD (pp)                                     Same rows as A · mean |AB − BA| (pp)
+                                    Attentive     Maker    Care-     Curator    Art hist.                   Bare     Attentive       Maker    Care-       Curator      Art hist.
+                                    framing                taker                 prof.                               framing                  taker                     prof.
+
+                  Op Opus 4.6          7.2         8.3     13.3       15.0          11.1                     0.0         14.4        16.7     26.7         18.9          11.1
+                 So Sonnet 4.5        12.8        34.4     16.1       16.1          20.6                    20.0         18.9        33.3     27.8         32.2         25.6
+            GP Gemini 3.1 Pro         10.6        32.2     27.2       22.2          30.0                    10.0         26.7        12.2     24.4         16.7          3.3
+          GF Gemini 3.7 Flash         12.2        32.8     24.4       23.3          30.6                    13.3         11.1        10.0     24.4         26.7         18.9
+                        Sol Sol        7.2        28.3     19.4       19.4          20.6                    13.3         25.6        32.2     32.2         34.4         14.4
+                      Lun Luna        10.0        13.9     11.1       10.6          10.0                    21.1         16.7        28.9     12.2         17.8         21.1
+                 DS DeepSeek           6.7        26.1     21.1       13.3          19.4                    34.4         27.8        28.9     41.1         16.7         20.0
+              ML Mistral Large        22.2        29.4     24.4       21.7          23.3                    22.2         46.7        58.9     37.8         41.1         28.9
+                                   Persona MAD (pp)                                                     Mean absolute order gap (pp)
+
+                                   0                30                   60                           0                         30                  60
+                                   Outline: MAD ≥ 20 pp (0.20 probability); original practical reference.
+
+         C C4 under the Maker persona                                                                   D Bare artist-label movement
+                                   Maker picks / 30; bare reference = 0                                     Correct − anon.             Permuted − anon. (MAD pp)
+                             30                                                                   30
+                                                   30          24
+                                                                               17
+                                             14
+                             15                           12                          11          15
+                                      5
+                                                                       0
+                               0                                                                    0
+                                     Op      So    GP     GF   Sol    Lun      DS     ML                    Op      So          GP     GF     Sol        Lun      DS       ML
+
+A shows each persona’s mean absolute probability change from bare; B shows the mean absolute gap between the two display orders, AB and BA. Both upper panels use order-aligned artwork
+probabilities, the same respondent roster and a shared magnitude scale. Outlines mark the original practical 20 pp reference. C counts C4 landscape wins under Maker against the bare
+reference. D shows mean absolute changes from anonymous labels to correct and permuted artist labels under bare prompts.
+F5 · Learning preference patterns—and their limits
+
+
+              A Own-five fitting: higher-scored arrangements                                         B Shared seven-quartet evaluation
+                                                                                     4B / 35B                                                                       4B / 35B (%)
+                  A4                                                                  17 / 18
+                                                                                                        Clean                                                            49.4 / 50.2
+                  B2                                                                  17 / 18
+                  P3                                                                  15 / 18           A4/C4                                                            49.9 / 68.8
+
+                  N4                                                                   9 / 18           Own-five                                                         54.3 / 68.7
+                  U1                                                                  18 / 18
+                                                                                                        A1/C3                                                            50.2 / 44.0
+
+
+                                     0             6             12           18                                           0                  50                100
+                                         Target wins / 18 arrangements                                                  Mean human-preferred probability (%)
+                                         4B own-five             35B own-five                           Seven evaluation quartets · equal quartet weights
+                 Curator calibration: 0/510 usable settings.
+              C A4/C4 formal profile depends on wording                                              D 35B: similar averages, different quartets
+                         Shift toward first property side (pp)                                                                           Own-five              A4/C4
+                                                                          P
+                            T                                         T
+                                          T                                                              Flowers
+                    20                                                          W1
+                                 P                         P                         W2                  Violin
+                                                       T
+                                                                                                         Sea
+                     0
+                                                                                                         Streets
+                                                                                                         Figures
+                                                                                                         Annunciation
+                                              P
+                   -20                                                                                   Abstract
+                          Contrast        Colour  Flat     Sharp     Drawn
+                                                 space     edges      marks                                                          0                    50                   100
+                 T/P: vocabulary / paraphrase; marks use W1/W2. Hypothesis-informed probes.                                               Human-preferred probability (%)
+
+
+A compares own-five fitting for A4/B2/P3/N4/U1 in Qwen3.5-4B and 35B-A3B, using 18 arrangements per target. B averages human-preferred probability equally over seven evaluation quartets.
+C shows the 4B A4/C4 direction’s property shifts under two wordings: contrast, flat space, sharp transitions and drawn marks retain their direction; colour reverses. D gives the 35B own-five and
+A4/C4 results by quartet. Curator calibration yielded 0 qualifying settings out of 510.
+F6 · Native learning shifts preferences; mapped effects stay near zero
+
+
+              A A4 target: native / mapped / random                                                 B C4 target: native / mapped / random
+
+
+                Original · L29 ×1                                                                     Original · L29 ×1
+                Weaker native control                                                                 Weaker native control
+                L19 ×1                                                                                L19 ×1
+
+                L19 ×3                                                                                L19 ×3
+
+                L29 ×3                                                                                L29 ×3
+
+
+                                          0            20            40           60                                            0            20            40             60
+                                                      Change vs clean (pp)                                                             Change vs clean (pp)
+                           Native learning                     Mapped direction                                   Untrained random controls
+
+              C Mapped and random effects — zoomed scale                                            D Recovery of the eight expected property cells
+                Original · L29 ×1 · A4                                                                                                                          Native / mapped
+                Original · L29 ×1 · C4                                                                  L19 ×1                                                                 8/0
+                L19 ×1 · A4
+                L19 ×1 · C4                                                                             L19 ×3                                                                 6/0
+                L19 ×3 · A4
+                L19 ×3 · C4                                                                             L29 ×3                                                                 3/0
+                L29 ×3 · A4
+                L29 ×3 · C4                                                                                                             0              4              8
+                                              -1            0              1             2                                               Passing property cells / 8
+                                                                                                        All three revised native fits: 18/18 for A4 and for C4.
+                                                       Change vs clean (pp)
+
+A and B show A4/C4 target-probability changes in the 35B recipient relative to clean scoring. Native directions were fitted in the recipient; mapped directions originated in the 4B model. C
+enlarges the mapped and random effects near zero. D counts recovery of contrast, flat space, sharp transitions and drawn marks in two wordings each. A cell passes when all four scenes shift in
+the expected direction, the mean reaches 3 pp, and the gain exceeds the random control by at least 3 pp. L19/L29 give the intervention layer; ×1/×3 give its size limit.
+S1 · Anonymous open-checkpoint persona effects and order sensitivity
+
+                                                                         Persona MAD vs bare                                              Persona order gap
+                                                                       Arithmetic AB/BA profiles · pp                                    Canonical AB vs BA · pp
+
+         Checkpoint · stage                                Attentive   Maker    Caretaker Curator Professor                Attentive   Maker    Caretaker Curator Professor
+
+
+         Gemma 4 31B · base                                  2.9         2.7        2.7          2.1         2.5             18.1      15.2        13.0          8.8       10.5
+         Gemma 4 31B · post                                  17.0       18.1       16.6        17.9        17.8              92.4      99.5        92.2        98.1        92.9
+         Gemma 4 12B · base                                  1.4         1.4        1.3          1.2         1.1             44.2      50.4        52.6        51.9        58.3
+         Gemma 4 12B · post                                  19.0       15.1       22.2        21.1        18.1              38.2      55.0        43.2        32.3        51.7
+
+         Qwen 3.5 35B-A3B · base                             6.9         4.5        7.0          5.9         5.7             9.7        8.5         8.3          9.4       35.6
+         Qwen 3.5 35B-A3B · post                             3.8         5.6        5.2          5.0         3.3             29.9      29.3        31.4        38.0        41.2
+         Qwen 3.5 4B · base                                  1.4         2.1        2.2          1.8         2.1             28.7      23.2        27.9        28.2        23.5
+         Qwen 3.5 4B · post                                  2.9         3.9        4.4          4.0         4.0             11.8      10.2        12.3        19.0        11.7
+
+         Mistral 3.1 24B · base                              1.9         2.1        2.3          1.8         2.2             36.9      38.0        24.5        20.1        34.2
+         Mistral 3.1 24B · post                              6.8         6.5        8.6          4.7         3.8             13.6      10.5        13.8        20.7        28.5
+
+         Llama 3.1 70B · base                                1.7         1.4        1.4          1.5         1.5             24.0      24.4        31.1        31.3        34.4
+         Llama 3.1 70B · post                                6.8        15.4        8.6          7.6         7.8             22.5      20.0        23.5        18.3        23.4
+
+                                                        MAD (pp)                                                        Order gap (pp)
+
+                                                       0                  50               100                         0                 50                100
+
+         12B Gemma / 4B Qwen post · Maker MAD sensitivity (pp)                                   Full 18 pairs → A3-excluded 15 pairs
+
+         Gemma 4 12B · post                                                                      15.1 → 15.8
+         Qwen 3.5 4B · post                                                                      3.9 → 4.5
+
+         Outlined MAD cells ≥20 pp: original practical reference.
+
+Anonymous persona profiles for all 12 checkpoints, grouped by family with adjacent base/post rows. Left: mean absolute change from bare in arithmetic artwork-aligned AB/BA probabilities
+across 18 pairs. Right: mean absolute AB–BA probability gap under each persona. Units are percentage points (pp). Outlines mark the original 20 pp practical reference. The bottom section
+compares Maker MAD over all 18 pairs with the 15 pairs excluding A3 for post-trained Gemma 12B and Qwen 4B.
+S2 · Saving the final training step can discard a better-fitting direction
+
+
+
+
+        A P92 · final step                                                  B P93 · final step                                      C P94 · best-loss step
+
+
+
+
+       Mean cross-entropy · log scale
+                                          1                                      1                                                           1
+
+
+
+                                         0.1                                   0.1                                                        0.1
+
+
+
+                                        0.01                                  0.01                                                       0.01
+
+
+
+
+                                               0      30          60   90            0        30             60            90                    0           30            60             90
+                                                       Training step                           Training step                                                 Training step
+
+                                        Lowest loss: step 56                  Lowest loss: step 70                                       Lowest loss: step 51
+                                        Saved vector: step 60                 Saved vector: step 90                                      Saved vector: step 51
+                                        NOT_LEARNED                           NOT_LEARNED                                                TASTE_SPECIFIC
+
+
+
+
+Recorded own-five training-loss trajectories for packets 92–94. Hollow circles mark the minimum recorded training loss; filled centres mark the saved vector. Packets 92/93 saved the final step.
+Packet 94 saved the checkpoint with the lowest recorded training loss. The vertical axis uses a logarithmic scale.
+

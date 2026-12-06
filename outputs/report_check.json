@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "pages": 28,
+  "landscape_figure_pages": [
+    6,
+    7,
+    8,
+    10,
+    12,
+    18,
+    20
+  ],
+  "source_blocks_checked": 199,
+  "missing_source_blocks": [],
+  "missing_figure_captions": [],
+  "nearly_empty_pages": [],
+  "loopback_pdf_links": [],
+  "words_outside_page": [],
+  "unresolved_placeholders": [],
+  "report_words": 6204,
+  "methods_words": 2307
+}

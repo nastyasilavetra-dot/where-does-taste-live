@@ -1,0 +1,40 @@
+WHERE DOES TASTE LIVE? — headline intervention recalculation
+
+PASS: 25128 distinct saved score rows and 6120 calibration forwards; no model execution.
+Covered milestones: p72, p77, p79, p80, p81, p83, p84, p85, p86, p87, p88, p89, p90, p91, p92, p93, p94
+37800 numerical/reference fields agree within absolute/relative 1e-10.
+
+CURATOR CALIBRATION: 510 settings; 0 qualify; NO_USABLE_SETTING.
+QWEN4B ORIGINAL TARGETS: A4 18/18, C4 17/18.
+UNTRAINED B2: 9/18 -> 18/18 higher-scored arrangements.
+FIRST FRESH P/N/U TEST (pooled preference edges): 47.40% -> 58.15%.
+
+PACKET83: SAME SCORES, TWO DIFFERENT WEIGHTINGS:
+  baseline: 49.33% pooled edges; 49.43% equal-quartet; favourite credit 2.0/7.
+  learned: 49.42% pooled edges; 49.91% equal-quartet; favourite credit 2.0/7.
+Pooled edges is the original endpoint; equal-quartet is separately labelled for later comparisons.
+
+PROPERTY WORDING:
+  A4/C4 colour P: -10.32 pp (minus).
+  A4/C4 colour T: +18.51 pp (plus).
+
+TRANSPORT: packet90 DOES_NOT_CARRY_OVER
+  L19x1: native learned both True; 8/8 native property cells; transported DOES_NOT_CARRY_OVER.
+  L19x3: native learned both True; 6/8 native property cells; transported DOES_NOT_CARRY_OVER.
+  L29x3: native learned both True; 3/8 native property cells; transported DOES_NOT_CARRY_OVER.
+
+OWN-FIVE TRAINING:
+  p92: NOT_LEARNED; training minimum step 56; selected step 60.
+  p93: NOT_LEARNED; training minimum step 70; selected step 90.
+  p94: TASTE_SPECIFIC; training minimum step 51; selected step 51.
+
+PACKET94, COMMON SEVEN QUARTETS:
+  clean: 50.2% mean preferred probability; favourite first 2/7.
+  own5: 68.7% mean preferred probability; favourite first 4/7.
+  a4c4: 68.8% mean preferred probability; favourite first 5/7.
+  a1c3: 44.0% mean preferred probability; favourite first 2/7.
+
+Packet89 excludes the trained sea quartet: its held-out set is FITGMZ.
+These reductions reproduce recorded outcomes; they are not new independent training replications.
+Vector cosines and representation-map fitting remain retained auxiliary diagnostics.
+Original archive unchanged; no credentials, network, GPU, training or model calls.

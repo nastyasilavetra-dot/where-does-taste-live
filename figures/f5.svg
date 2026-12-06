@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="850" viewBox="0 0 1440 850" role="img">
+<title>Learning preference patterns and their limits</title>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}line,polyline{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="1440" height="850" fill="#ffffff"/>
+<text x="60" y="50" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">A</text>
+<text x="96" y="50" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Own-five fitting: higher-scored arrangements</text>
+<text x="683" y="87" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">4B / 35B</text>
+<line x1="230" y1="105" x2="230" y2="310" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="345" y1="105" x2="345" y2="310" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="460" y1="105" x2="460" y2="310" stroke="#dce2e7" stroke-width="1.5"/>
+<line x1="575" y1="105" x2="575" y2="310" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="92" y="119" font-size="23" fill="#202830" text-anchor="start" font-weight="normal">A4</text>
+<line x1="555.833" y1="112" x2="575" y2="112" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="555.833" cy="108" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="575" cy="116" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="683" y="119" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">17 / 18</text>
+<text x="92" y="158" font-size="23" fill="#202830" text-anchor="start" font-weight="normal">B2</text>
+<line x1="555.833" y1="151" x2="575" y2="151" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="555.833" cy="147" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="575" cy="155" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="683" y="158" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">17 / 18</text>
+<text x="92" y="197" font-size="23" fill="#202830" text-anchor="start" font-weight="normal">P3</text>
+<line x1="517.5" y1="190" x2="575" y2="190" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="517.5" cy="186" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="575" cy="194" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="683" y="197" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">15 / 18</text>
+<text x="92" y="236" font-size="23" fill="#202830" text-anchor="start" font-weight="normal">N4</text>
+<line x1="402.5" y1="229" x2="575" y2="229" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="402.5" cy="225" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="575" cy="233" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="683" y="236" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">9 / 18</text>
+<text x="92" y="275" font-size="23" fill="#202830" text-anchor="start" font-weight="normal">U1</text>
+<line x1="575" y1="268" x2="575" y2="268" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="575" cy="264" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="575" cy="272" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="683" y="275" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">18 / 18</text>
+<line x1="230" y1="326" x2="575" y2="326" stroke="#52616d" stroke-width="1.5"/>
+<line x1="230" y1="326" x2="230" y2="332" stroke="#52616d" stroke-width="1.5"/>
+<text x="230" y="354" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<line x1="345" y1="326" x2="345" y2="332" stroke="#52616d" stroke-width="1.5"/>
+<text x="345" y="354" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">6</text>
+<line x1="460" y1="326" x2="460" y2="332" stroke="#52616d" stroke-width="1.5"/>
+<text x="460" y="354" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">12</text>
+<line x1="575" y1="326" x2="575" y2="332" stroke="#52616d" stroke-width="1.5"/>
+<text x="575" y="354" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">18</text>
+<text x="402.5" y="385" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Target wins / 18 arrangements</text>
+<circle cx="240" cy="412" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="256" y="419" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">4B own-five</text>
+<circle cx="440" cy="412" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="456" y="419" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">35B own-five</text>
+<text x="80" y="455" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Curator calibration: 0/510 usable settings.</text>
+<text x="755" y="50" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">B</text>
+<text x="791" y="50" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Shared seven-quartet evaluation</text>
+<text x="1370" y="87" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">4B / 35B (%)</text>
+<text x="775" y="135" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">Clean</text>
+<line x1="1083.224" y1="128" x2="1085.741" y2="128" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1083.224" cy="124" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1085.741" cy="132" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="1390" y="135" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">49.4 / 50.2</text>
+<text x="775" y="188" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">A4/C4</text>
+<line x1="1084.713" y1="181" x2="1143.346" y2="181" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1084.713" cy="177" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1143.346" cy="185" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="1390" y="188" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">49.9 / 68.8</text>
+<text x="775" y="241" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">Own-five</text>
+<line x1="1098.41" y1="234" x2="1143.032" y2="234" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1098.41" cy="230" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1143.032" cy="238" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="1390" y="241" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">54.3 / 68.7</text>
+<text x="775" y="294" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">A1/C3</text>
+<line x1="1085.662" y1="287" x2="1066.349" y2="287" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1085.662" cy="283" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1066.349" cy="291" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="1390" y="294" font-size="20" fill="#202830" text-anchor="end" font-weight="normal">50.2 / 44.0</text>
+<line x1="930" y1="326" x2="1240" y2="326" stroke="#52616d" stroke-width="1.5"/>
+<line x1="930" y1="326" x2="930" y2="332" stroke="#52616d" stroke-width="1.5"/>
+<text x="930" y="354" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<line x1="1085" y1="326" x2="1085" y2="332" stroke="#52616d" stroke-width="1.5"/>
+<text x="1085" y="354" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">50</text>
+<line x1="1240" y1="326" x2="1240" y2="332" stroke="#52616d" stroke-width="1.5"/>
+<text x="1240" y="354" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">100</text>
+<text x="1085" y="385" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Mean human-preferred probability (%)</text>
+<text x="775" y="418" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Seven evaluation quartets · equal quartet weights</text>
+<text x="60" y="480" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">C</text>
+<text x="96" y="480" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">A4/C4 formal profile depends on wording</text>
+<line x1="140" y1="725" x2="660" y2="725" stroke="#dce2e7" stroke-width="1"/>
+<line x1="140" y1="647" x2="660" y2="647" stroke="#89959f" stroke-width="2"/>
+<line x1="140" y1="569" x2="660" y2="569" stroke="#dce2e7" stroke-width="1"/>
+<line x1="140" y1="530" x2="140" y2="725" stroke="#52616d" stroke-width="1.5"/>
+<line x1="134" y1="725" x2="140" y2="725" stroke="#52616d" stroke-width="1.5"/>
+<text x="127" y="732" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">-20</text>
+<line x1="134" y1="647" x2="140" y2="647" stroke="#52616d" stroke-width="1.5"/>
+<text x="127" y="654" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">0</text>
+<line x1="134" y1="569" x2="140" y2="569" stroke="#52616d" stroke-width="1.5"/>
+<text x="127" y="576" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">20</text>
+<text x="140" y="518" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Shift toward first property side (pp)</text>
+<rect x="161" y="565.502" width="20" height="81.498" fill="#89959f"/>
+<text x="171" y="556.502" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
+<rect x="203" y="603.749" width="20" height="43.251" fill="#376b91"/>
+<text x="213" y="594.749" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
+<text x="192" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Contrast</text>
+<rect x="265" y="574.817" width="20" height="72.183" fill="#89959f"/>
+<text x="275" y="565.817" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
+<rect x="307" y="647" width="20" height="40.232" fill="#376b91"/>
+<text x="317" y="710.232" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
+<text x="296" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Colour</text>
+<rect x="369" y="606.956" width="20" height="40.044" fill="#89959f"/>
+<text x="379" y="597.956" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
+<rect x="411" y="596.233" width="20" height="50.767" fill="#376b91"/>
+<text x="421" y="587.233" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
+<text x="400" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Flat</text>
+<text x="400" y="781" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">space</text>
+<rect x="473" y="555.718" width="20" height="91.282" fill="#89959f"/>
+<text x="483" y="546.718" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
+<rect x="515" y="540.859" width="20" height="106.141" fill="#376b91"/>
+<text x="525" y="531.859" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
+<text x="504" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Sharp</text>
+<text x="504" y="781" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">edges</text>
+<rect x="577" y="588.015" width="20" height="58.985" fill="#89959f"/>
+<text x="587" y="579.015" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">W1</text>
+<rect x="619" y="603.079" width="20" height="43.921" fill="#376b91"/>
+<text x="629" y="594.079" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">W2</text>
+<text x="608" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Drawn</text>
+<text x="608" y="781" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">marks</text>
+<text x="80" y="810" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">T/P: vocabulary / paraphrase; marks use W1/W2. Hypothesis-informed probes.</text>
+<text x="755" y="480" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">D</text>
+<text x="791" y="480" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">35B: similar averages, different quartets</text>
+<circle cx="1005" cy="515" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="1021" y="522" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Own-five</text>
+<circle cx="1200" cy="515" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<text x="1216" y="522" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">A4/C4</text>
+<text x="785" y="563" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Flowers</text>
+<line x1="1324.476" y1="557" x2="1305.939" y2="557" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1324.476" cy="557" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1305.939" cy="557" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="785" y="590" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Violin</text>
+<line x1="1340.657" y1="584" x2="1246.487" y2="584" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1340.657" cy="584" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1246.487" cy="584" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="785" y="617" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Sea</text>
+<line x1="1130.614" y1="611" x2="1076.647" y2="611" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1130.614" cy="611" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1076.647" cy="611" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="785" y="644" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Streets</text>
+<line x1="1303.736" y1="638" x2="1290.183" y2="638" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1303.736" cy="638" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1290.183" cy="638" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="785" y="671" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Figures</text>
+<line x1="1302.379" y1="665" x2="1292.754" y2="665" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1302.379" cy="665" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1292.754" cy="665" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="785" y="698" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Annunciation</text>
+<line x1="1095.559" y1="692" x2="1208.367" y2="692" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1095.559" cy="692" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1208.367" cy="692" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<text x="785" y="725" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Abstract</text>
+<line x1="1258.7" y1="719" x2="1333.264" y2="719" stroke="#dce2e7" stroke-width="3"/>
+<circle cx="1258.7" cy="719" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
+<circle cx="1333.264" cy="719" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
+<line x1="1010" y1="755" x2="1360" y2="755" stroke="#52616d" stroke-width="1.5"/>
+<line x1="1010" y1="755" x2="1010" y2="761" stroke="#52616d" stroke-width="1.5"/>
+<text x="1010" y="783" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<line x1="1185" y1="755" x2="1185" y2="761" stroke="#52616d" stroke-width="1.5"/>
+<text x="1185" y="783" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">50</text>
+<line x1="1360" y1="755" x2="1360" y2="761" stroke="#52616d" stroke-width="1.5"/>
+<text x="1360" y="783" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">100</text>
+<text x="1185" y="814" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Human-preferred probability (%)</text>
+</svg>

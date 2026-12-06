@@ -1,0 +1,30 @@
+{
+  "packet": "p72",
+  "saved_analysis": {
+    "model_forwards": 6120,
+    "selections": {
+      "fold-1": {
+        "status": "NO_USABLE_SETTING"
+      },
+      "fold-2": {
+        "status": "NO_USABLE_SETTING"
+      },
+      "fold-3": {
+        "status": "NO_USABLE_SETTING"
+      },
+      "fold-4": {
+        "status": "NO_USABLE_SETTING"
+      },
+      "fold-5": {
+        "status": "NO_USABLE_SETTING"
+      },
+      "fold-6": {
+        "status": "NO_TRAINING_TARGET"
+      }
+    },
+    "status": "NO_USABLE_SETTING",
+    "stopped_after_verified_calibration": true,
+    "test_forwards": 0
+  },
+  "source_id": "s062"
+}

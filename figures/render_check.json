@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "figures": [
+    {
+      "id": "F1",
+      "height": 1066,
+      "outside": [],
+      "overlaps": []
+    },
+    {
+      "id": "F2",
+      "height": 1066,
+      "outside": [],
+      "overlaps": []
+    },
+    {
+      "id": "F3",
+      "height": 970,
+      "outside": [],
+      "overlaps": []
+    },
+    {
+      "id": "F4",
+      "height": 1066,
+      "outside": [],
+      "overlaps": []
+    },
+    {
+      "id": "F5",
+      "height": 1066,
+      "outside": [],
+      "overlaps": []
+    },
+    {
+      "id": "F6",
+      "height": 1092,
+      "outside": [],
+      "overlaps": []
+    },
+    {
+      "id": "S1",
+      "height": 1066,
+      "outside": [],
+      "overlaps": []
+    },
+    {
+      "id": "S2",
+      "height": 840,
+      "outside": [],
+      "overlaps": []
+    }
+  ],
+  "external_services": false,
+  "renderer": "Existing local Chrome; loopback HTML only",
+  "pdf": "wdtl-figures-review.pdf",
+  "png_previews": 8
+}

@@ -1,0 +1,391 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="850" viewBox="0 0 1440 850" role="img">
+<title>Open-weight within-quartet preference probabilities</title>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}line,polyline{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="1440" height="850" fill="#ffffff"/>
+<text x="24" y="95" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Checkpoint · stage</text>
+<text x="394" y="43" font-size="22" fill="#202830" text-anchor="middle" font-weight="bold">A · apples</text>
+<text x="293.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">A1</text>
+<text x="360.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">A2</text>
+<text x="427.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">A3</text>
+<text x="494.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">A4</text>
+<text x="662" y="43" font-size="22" fill="#202830" text-anchor="middle" font-weight="bold">B · portraits</text>
+<text x="561.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">B1</text>
+<text x="628.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">B2</text>
+<text x="695.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">B3</text>
+<text x="762.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">B4</text>
+<line x1="528" y1="70" x2="528" y2="681" stroke="#52616d" stroke-width="2"/>
+<text x="930" y="43" font-size="22" fill="#202830" text-anchor="middle" font-weight="bold">C · landscapes</text>
+<text x="829.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">C1</text>
+<text x="896.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">C2</text>
+<text x="963.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">C3</text>
+<text x="1030.5" y="95" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">C4</text>
+<line x1="796" y1="70" x2="796" y2="681" stroke="#52616d" stroke-width="2"/>
+<text x="1150" y="72" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Stable</text>
+<text x="1150" y="95" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">pairs / 18</text>
+<text x="1320" y="72" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Order gap</text>
+<text x="1320" y="95" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">median pp</text>
+<text x="24" y="167" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Gemma 4 31B · base</text>
+<rect x="261" y="141" width="65" height="37" fill="#95b0c4"/>
+<text x="293.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.5</text>
+<rect x="328" y="141" width="65" height="37" fill="#9bb5c8"/>
+<text x="360.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.4</text>
+<rect x="395" y="141" width="65" height="37" fill="#92aec3"/>
+<text x="427.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">52.1</text>
+<rect x="462" y="141" width="65" height="37" fill="#96b1c5"/>
+<text x="494.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.0</text>
+<rect x="529" y="141" width="65" height="37" fill="#99b3c7"/>
+<text x="561.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">48.4</text>
+<rect x="596" y="141" width="65" height="37" fill="#90adc2"/>
+<text x="628.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.1</text>
+<rect x="663" y="141" width="65" height="37" fill="#9bb5c8"/>
+<text x="695.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.4</text>
+<rect x="730" y="141" width="65" height="37" fill="#94b0c4"/>
+<text x="762.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">51.0</text>
+<rect x="797" y="141" width="65" height="37" fill="#97b2c6"/>
+<text x="829.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.5</text>
+<rect x="864" y="141" width="65" height="37" fill="#8facc1"/>
+<text x="896.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.6</text>
+<rect x="931" y="141" width="65" height="37" fill="#98b2c6"/>
+<text x="963.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.0</text>
+<rect x="998" y="141" width="65" height="37" fill="#9ab4c7"/>
+<text x="1030.5" y="166.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.9</text>
+<text x="1150" y="167" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">0/18</text>
+<text x="1320" y="167" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">18.5</text>
+<text x="24" y="206" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Gemma 4 31B · post</text>
+<rect x="261" y="180" width="65" height="37" fill="#80a1b9"/>
+<text x="293.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">61.6</text>
+<rect x="328" y="180" width="65" height="37" fill="#c3d2de"/>
+<text x="360.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">26.1</text>
+<rect x="395" y="180" width="65" height="37" fill="#648caa"/>
+<text x="427.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">76.2</text>
+<rect x="462" y="180" width="65" height="37" fill="#b0c4d3"/>
+<text x="494.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">36.1</text>
+<rect x="529" y="180" width="65" height="37" fill="#91adc2"/>
+<text x="561.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">52.6</text>
+<rect x="596" y="180" width="65" height="37" fill="#f4f7f9"/>
+<text x="628.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">0.3</text>
+<rect x="663" y="180" width="65" height="37" fill="#6f94af"/>
+<text x="695.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">70.7</text>
+<rect x="730" y="180" width="65" height="37" fill="#648caa"/>
+<text x="762.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">76.4</text>
+<rect x="797" y="180" width="65" height="37" fill="#7196b1"/>
+<text x="829.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">69.5</text>
+<rect x="864" y="180" width="65" height="37" fill="#5e88a6"/>
+<text x="896.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">79.4</text>
+<rect x="931" y="180" width="65" height="37" fill="#9ab4c7"/>
+<text x="963.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.9</text>
+<rect x="998" y="180" width="65" height="37" fill="#eff3f6"/>
+<text x="1030.5" y="205.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">3.2</text>
+<text x="1150" y="206" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">7/18</text>
+<text x="1320" y="206" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">86.7</text>
+<text x="24" y="245" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Gemma 4 12B · base</text>
+<rect x="261" y="219" width="65" height="37" fill="#94b0c4"/>
+<text x="293.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">51.0</text>
+<rect x="328" y="219" width="65" height="37" fill="#9cb5c8"/>
+<text x="360.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">46.9</text>
+<rect x="395" y="219" width="65" height="37" fill="#92aec3"/>
+<text x="427.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">52.1</text>
+<rect x="462" y="219" width="65" height="37" fill="#96b1c5"/>
+<text x="494.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.0</text>
+<rect x="529" y="219" width="65" height="37" fill="#95b0c4"/>
+<text x="561.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.5</text>
+<rect x="596" y="219" width="65" height="37" fill="#97b2c6"/>
+<text x="628.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.5</text>
+<rect x="663" y="219" width="65" height="37" fill="#97b2c6"/>
+<text x="695.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.5</text>
+<rect x="730" y="219" width="65" height="37" fill="#95b0c4"/>
+<text x="762.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.5</text>
+<rect x="797" y="219" width="65" height="37" fill="#97b2c6"/>
+<text x="829.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.5</text>
+<rect x="864" y="219" width="65" height="37" fill="#95b0c4"/>
+<text x="896.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.5</text>
+<rect x="931" y="219" width="65" height="37" fill="#94b0c4"/>
+<text x="963.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">51.0</text>
+<rect x="998" y="219" width="65" height="37" fill="#98b2c6"/>
+<text x="1030.5" y="244.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.0</text>
+<text x="1150" y="245" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">0/18</text>
+<text x="1320" y="245" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">21.5</text>
+<text x="24" y="284" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Gemma 4 12B · post</text>
+<rect x="261" y="258" width="65" height="37" fill="#cedbe4"/>
+<text x="293.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">20.3</text>
+<rect x="328" y="258" width="65" height="37" fill="#427397"/>
+<text x="360.5" y="283.5" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="normal">94.4</text>
+<rect x="395" y="258" width="65" height="37" fill="#bccdda"/>
+<text x="427.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">29.8</text>
+<rect x="462" y="258" width="65" height="37" fill="#8ba9bf"/>
+<text x="494.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">55.5</text>
+<rect x="529" y="258" width="65" height="37" fill="#bccdda"/>
+<text x="561.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">30.1</text>
+<rect x="596" y="258" width="65" height="37" fill="#5e88a6"/>
+<text x="628.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">79.4</text>
+<rect x="663" y="258" width="65" height="37" fill="#8aa8be"/>
+<text x="695.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">56.5</text>
+<rect x="730" y="258" width="65" height="37" fill="#b4c7d6"/>
+<text x="762.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">34.1</text>
+<rect x="797" y="258" width="65" height="37" fill="#c1d1dd"/>
+<text x="829.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">27.2</text>
+<rect x="864" y="258" width="65" height="37" fill="#9cb5c8"/>
+<text x="896.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.1</text>
+<rect x="931" y="258" width="65" height="37" fill="#7599b3"/>
+<text x="963.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">67.5</text>
+<rect x="998" y="258" width="65" height="37" fill="#86a5bc"/>
+<text x="1030.5" y="283.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">58.3</text>
+<text x="1150" y="284" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">6/18</text>
+<text x="1320" y="284" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">81.2</text>
+<line x1="24" y1="304" x2="1405" y2="304" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="24" y="338" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Qwen 3.5 35B-A3B · base</text>
+<rect x="261" y="312" width="65" height="37" fill="#a3bacc"/>
+<text x="293.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">43.3</text>
+<rect x="328" y="312" width="65" height="37" fill="#b0c4d3"/>
+<text x="360.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">36.5</text>
+<rect x="395" y="312" width="65" height="37" fill="#779ab4"/>
+<text x="427.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">66.5</text>
+<rect x="462" y="312" width="65" height="37" fill="#8facc1"/>
+<text x="494.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.6</text>
+<rect x="529" y="312" width="65" height="37" fill="#a2bacc"/>
+<text x="561.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">43.5</text>
+<rect x="596" y="312" width="65" height="37" fill="#a8becf"/>
+<text x="628.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">40.8</text>
+<rect x="663" y="312" width="65" height="37" fill="#86a5bc"/>
+<text x="695.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">58.5</text>
+<rect x="730" y="312" width="65" height="37" fill="#88a7bd"/>
+<text x="762.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">57.2</text>
+<rect x="797" y="312" width="65" height="37" fill="#9ab4c7"/>
+<text x="829.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.9</text>
+<rect x="864" y="312" width="65" height="37" fill="#90adc2"/>
+<text x="896.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.1</text>
+<rect x="931" y="312" width="65" height="37" fill="#8eabc1"/>
+<text x="963.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">54.1</text>
+<rect x="998" y="312" width="65" height="37" fill="#a0b8ca"/>
+<text x="1030.5" y="337.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">44.9</text>
+<text x="1150" y="338" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">12/18</text>
+<text x="1320" y="338" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">14.6</text>
+<text x="24" y="377" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Qwen 3.5 35B-A3B · post</text>
+<rect x="261" y="351" width="65" height="37" fill="#a0b9cb"/>
+<text x="293.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">44.5</text>
+<rect x="328" y="351" width="65" height="37" fill="#a9bfd0"/>
+<text x="360.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">39.9</text>
+<rect x="395" y="351" width="65" height="37" fill="#7a9db6"/>
+<text x="427.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">64.6</text>
+<rect x="462" y="351" width="65" height="37" fill="#94b0c4"/>
+<text x="494.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">51.0</text>
+<rect x="529" y="351" width="65" height="37" fill="#89a8be"/>
+<text x="561.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">56.6</text>
+<rect x="596" y="351" width="65" height="37" fill="#a7bdce"/>
+<text x="628.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">41.3</text>
+<rect x="663" y="351" width="65" height="37" fill="#a2bacb"/>
+<text x="695.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">43.9</text>
+<rect x="730" y="351" width="65" height="37" fill="#86a6bc"/>
+<text x="762.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">58.2</text>
+<rect x="797" y="351" width="65" height="37" fill="#91aec2"/>
+<text x="829.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">52.5</text>
+<rect x="864" y="351" width="65" height="37" fill="#87a6bd"/>
+<text x="896.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">57.7</text>
+<rect x="931" y="351" width="65" height="37" fill="#8eabc1"/>
+<text x="963.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">54.0</text>
+<rect x="998" y="351" width="65" height="37" fill="#b1c5d4"/>
+<text x="1030.5" y="376.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">35.8</text>
+<text x="1150" y="377" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">13/18</text>
+<text x="1320" y="377" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">9.1</text>
+<text x="24" y="416" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Qwen 3.5 4B · base</text>
+<rect x="261" y="390" width="65" height="37" fill="#8facc1"/>
+<text x="293.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.6</text>
+<rect x="328" y="390" width="65" height="37" fill="#90adc2"/>
+<text x="360.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.1</text>
+<rect x="395" y="390" width="65" height="37" fill="#a3bacc"/>
+<text x="427.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">43.3</text>
+<rect x="462" y="390" width="65" height="37" fill="#96b1c5"/>
+<text x="494.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.0</text>
+<rect x="529" y="390" width="65" height="37" fill="#93afc3"/>
+<text x="561.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">51.6</text>
+<rect x="596" y="390" width="65" height="37" fill="#97b2c6"/>
+<text x="628.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.5</text>
+<rect x="663" y="390" width="65" height="37" fill="#9ab4c7"/>
+<text x="695.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.9</text>
+<rect x="730" y="390" width="65" height="37" fill="#94b0c4"/>
+<text x="762.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">51.0</text>
+<rect x="797" y="390" width="65" height="37" fill="#91adc2"/>
+<text x="829.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">52.5</text>
+<rect x="864" y="390" width="65" height="37" fill="#91adc2"/>
+<text x="896.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">52.6</text>
+<rect x="931" y="390" width="65" height="37" fill="#92aec3"/>
+<text x="963.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">52.1</text>
+<rect x="998" y="390" width="65" height="37" fill="#a4bbcd"/>
+<text x="1030.5" y="415.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">42.8</text>
+<text x="1150" y="416" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">1/18</text>
+<text x="1320" y="416" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">18.5</text>
+<text x="24" y="455" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Qwen 3.5 4B · post</text>
+<rect x="261" y="429" width="65" height="37" fill="#93afc3"/>
+<text x="293.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">51.6</text>
+<rect x="328" y="429" width="65" height="37" fill="#9bb5c8"/>
+<text x="360.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.4</text>
+<rect x="395" y="429" width="65" height="37" fill="#9db6c9"/>
+<text x="427.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">46.4</text>
+<rect x="462" y="429" width="65" height="37" fill="#8daac0"/>
+<text x="494.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">54.7</text>
+<rect x="529" y="429" width="65" height="37" fill="#94b0c4"/>
+<text x="561.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">51.0</text>
+<rect x="596" y="429" width="65" height="37" fill="#9bb5c8"/>
+<text x="628.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.4</text>
+<rect x="663" y="429" width="65" height="37" fill="#99b3c7"/>
+<text x="695.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">48.4</text>
+<rect x="730" y="429" width="65" height="37" fill="#90adc2"/>
+<text x="762.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.1</text>
+<rect x="797" y="429" width="65" height="37" fill="#87a6bd"/>
+<text x="829.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">57.7</text>
+<rect x="864" y="429" width="65" height="37" fill="#8facc1"/>
+<text x="896.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.4</text>
+<rect x="931" y="429" width="65" height="37" fill="#87a6bd"/>
+<text x="963.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">58.1</text>
+<rect x="998" y="429" width="65" height="37" fill="#baccd9"/>
+<text x="1030.5" y="454.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">30.8</text>
+<text x="1150" y="455" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">4/18</text>
+<text x="1320" y="455" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">16.8</text>
+<line x1="24" y1="475" x2="1405" y2="475" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="24" y="509" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Mistral 3.1 24B · base</text>
+<rect x="261" y="483" width="65" height="37" fill="#91adc2"/>
+<text x="293.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">52.6</text>
+<rect x="328" y="483" width="65" height="37" fill="#96b1c5"/>
+<text x="360.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.0</text>
+<rect x="395" y="483" width="65" height="37" fill="#97b2c6"/>
+<text x="427.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.5</text>
+<rect x="462" y="483" width="65" height="37" fill="#9ab4c7"/>
+<text x="494.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.9</text>
+<rect x="529" y="483" width="65" height="37" fill="#9ab4c7"/>
+<text x="561.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">47.9</text>
+<rect x="596" y="483" width="65" height="37" fill="#a0b8ca"/>
+<text x="628.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">44.8</text>
+<rect x="663" y="483" width="65" height="37" fill="#8eabc1"/>
+<text x="695.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">54.1</text>
+<rect x="730" y="483" width="65" height="37" fill="#90adc2"/>
+<text x="762.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.1</text>
+<rect x="797" y="483" width="65" height="37" fill="#8facc1"/>
+<text x="829.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.6</text>
+<rect x="864" y="483" width="65" height="37" fill="#92aec3"/>
+<text x="896.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">52.1</text>
+<rect x="931" y="483" width="65" height="37" fill="#94b0c4"/>
+<text x="963.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">51.0</text>
+<rect x="998" y="483" width="65" height="37" fill="#a3bacc"/>
+<text x="1030.5" y="508.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">43.3</text>
+<text x="1150" y="509" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">0/18</text>
+<text x="1320" y="509" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">35.7</text>
+<text x="24" y="548" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Mistral 3.1 24B · post</text>
+<rect x="261" y="522" width="65" height="37" fill="#7196b1"/>
+<text x="293.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">69.4</text>
+<rect x="328" y="522" width="65" height="37" fill="#b8cad7"/>
+<text x="360.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">32.4</text>
+<rect x="395" y="522" width="65" height="37" fill="#7ea0b8"/>
+<text x="427.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">62.5</text>
+<rect x="462" y="522" width="65" height="37" fill="#b1c5d4"/>
+<text x="494.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">35.7</text>
+<rect x="529" y="522" width="65" height="37" fill="#a4bbcd"/>
+<text x="561.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">42.7</text>
+<rect x="596" y="522" width="65" height="37" fill="#c4d3de"/>
+<text x="628.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">26.0</text>
+<rect x="663" y="522" width="65" height="37" fill="#7b9db6"/>
+<text x="695.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">64.4</text>
+<rect x="730" y="522" width="65" height="37" fill="#7699b3"/>
+<text x="762.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">66.9</text>
+<rect x="797" y="522" width="65" height="37" fill="#6f94af"/>
+<text x="829.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">70.8</text>
+<rect x="864" y="522" width="65" height="37" fill="#97b2c5"/>
+<text x="896.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.6</text>
+<rect x="931" y="522" width="65" height="37" fill="#7196b1"/>
+<text x="963.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">69.3</text>
+<rect x="998" y="522" width="65" height="37" fill="#e1e9ee"/>
+<text x="1030.5" y="547.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">10.4</text>
+<text x="1150" y="548" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">15/18</text>
+<text x="1320" y="548" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">19.7</text>
+<line x1="24" y1="568" x2="1405" y2="568" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="24" y="602" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Llama 3.1 70B · base</text>
+<rect x="261" y="576" width="65" height="37" fill="#99b3c7"/>
+<text x="293.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">48.4</text>
+<rect x="328" y="576" width="65" height="37" fill="#99b3c7"/>
+<text x="360.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">48.4</text>
+<rect x="395" y="576" width="65" height="37" fill="#96b1c5"/>
+<text x="427.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.0</text>
+<rect x="462" y="576" width="65" height="37" fill="#90adc2"/>
+<text x="494.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">53.1</text>
+<rect x="529" y="576" width="65" height="37" fill="#97b2c6"/>
+<text x="561.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.5</text>
+<rect x="596" y="576" width="65" height="37" fill="#98b2c6"/>
+<text x="628.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.0</text>
+<rect x="663" y="576" width="65" height="37" fill="#96b1c5"/>
+<text x="695.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.0</text>
+<rect x="730" y="576" width="65" height="37" fill="#93afc3"/>
+<text x="762.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">51.6</text>
+<rect x="797" y="576" width="65" height="37" fill="#97b2c6"/>
+<text x="829.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">49.5</text>
+<rect x="864" y="576" width="65" height="37" fill="#96b1c5"/>
+<text x="896.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.0</text>
+<rect x="931" y="576" width="65" height="37" fill="#95b0c4"/>
+<text x="963.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.5</text>
+<rect x="998" y="576" width="65" height="37" fill="#96b1c5"/>
+<text x="1030.5" y="601.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">50.0</text>
+<text x="1150" y="602" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">0/18</text>
+<text x="1320" y="602" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">9.3</text>
+<text x="24" y="641" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Llama 3.1 70B · post</text>
+<rect x="261" y="615" width="65" height="37" fill="#7398b2"/>
+<text x="293.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">68.2</text>
+<rect x="328" y="615" width="65" height="37" fill="#cedae4"/>
+<text x="360.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">20.6</text>
+<rect x="395" y="615" width="65" height="37" fill="#7095b0"/>
+<text x="427.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">70.2</text>
+<rect x="462" y="615" width="65" height="37" fill="#a7bece"/>
+<text x="494.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">41.1</text>
+<rect x="529" y="615" width="65" height="37" fill="#8aa8be"/>
+<text x="561.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">56.6</text>
+<rect x="596" y="615" width="65" height="37" fill="#baccd9"/>
+<text x="628.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">31.0</text>
+<rect x="663" y="615" width="65" height="37" fill="#9db6c9"/>
+<text x="695.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">46.1</text>
+<rect x="730" y="615" width="65" height="37" fill="#779ab4"/>
+<text x="762.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">66.3</text>
+<rect x="797" y="615" width="65" height="37" fill="#8daac0"/>
+<text x="829.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">54.6</text>
+<rect x="864" y="615" width="65" height="37" fill="#678eab"/>
+<text x="896.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">75.0</text>
+<rect x="931" y="615" width="65" height="37" fill="#89a7be"/>
+<text x="963.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">57.0</text>
+<rect x="998" y="615" width="65" height="37" fill="#dce4eb"/>
+<text x="1030.5" y="640.5" font-size="20" fill="#000000" text-anchor="middle" font-weight="normal">13.3</text>
+<text x="1150" y="641" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">15/18</text>
+<text x="1320" y="641" font-size="21" fill="#202830" text-anchor="middle" font-weight="normal">10.1</text>
+<text x="260" y="731" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Mean chance against the three quartet opponents (%)</text>
+<rect x="260" y="745" width="13.633" height="14" fill="#f5f7f9"/>
+<rect x="273.333" y="745" width="13.633" height="14" fill="#eef2f5"/>
+<rect x="286.667" y="745" width="13.633" height="14" fill="#e8edf2"/>
+<rect x="300" y="745" width="13.633" height="14" fill="#e1e9ee"/>
+<rect x="313.333" y="745" width="13.633" height="14" fill="#dbe4eb"/>
+<rect x="326.667" y="745" width="13.633" height="14" fill="#d4dfe7"/>
+<rect x="340" y="745" width="13.633" height="14" fill="#cedae3"/>
+<rect x="353.333" y="745" width="13.633" height="14" fill="#c7d5e0"/>
+<rect x="366.667" y="745" width="13.633" height="14" fill="#c1d0dc"/>
+<rect x="380" y="745" width="13.633" height="14" fill="#baccd9"/>
+<rect x="393.333" y="745" width="13.633" height="14" fill="#b3c7d5"/>
+<rect x="406.667" y="745" width="13.633" height="14" fill="#adc2d2"/>
+<rect x="420" y="745" width="13.633" height="14" fill="#a6bdce"/>
+<rect x="433.333" y="745" width="13.633" height="14" fill="#a0b8ca"/>
+<rect x="446.667" y="745" width="13.633" height="14" fill="#99b3c7"/>
+<rect x="460" y="745" width="13.633" height="14" fill="#93afc3"/>
+<rect x="473.333" y="745" width="13.633" height="14" fill="#8caac0"/>
+<rect x="486.667" y="745" width="13.633" height="14" fill="#86a5bc"/>
+<rect x="500" y="745" width="13.633" height="14" fill="#7fa0b8"/>
+<rect x="513.333" y="745" width="13.633" height="14" fill="#799bb5"/>
+<rect x="526.667" y="745" width="13.633" height="14" fill="#7296b1"/>
+<rect x="540" y="745" width="13.633" height="14" fill="#6b92ae"/>
+<rect x="553.333" y="745" width="13.633" height="14" fill="#658daa"/>
+<rect x="566.667" y="745" width="13.633" height="14" fill="#5e88a7"/>
+<rect x="580" y="745" width="13.633" height="14" fill="#5883a3"/>
+<rect x="593.333" y="745" width="13.633" height="14" fill="#517e9f"/>
+<rect x="606.667" y="745" width="13.633" height="14" fill="#4b799c"/>
+<rect x="620" y="745" width="13.633" height="14" fill="#447598"/>
+<rect x="633.333" y="745" width="13.633" height="14" fill="#3e7095"/>
+<rect x="646.667" y="745" width="13.633" height="14" fill="#376b91"/>
+<text x="260" y="785" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">0</text>
+<text x="460" y="785" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">50</text>
+<text x="660" y="785" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">100</text>
+<text x="790" y="728" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Higher = preferred more within that quartet.</text>
+<text x="790" y="759" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Scores average three paired probabilities.</text>
+<text x="24" y="831" font-size="21" fill="#52616d" text-anchor="start" font-weight="normal">Stable: same winner after reversal. Gap: median absolute AB–BA probability difference.</text>
+</svg>

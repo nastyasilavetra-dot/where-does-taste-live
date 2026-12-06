@@ -1,0 +1,1052 @@
+{
+ "baseline_scores": {
+  "wdtl-a1-a2-anonymous-ab": {
+   "normalized_p_a": 0.7310585786300049
+  },
+  "wdtl-a1-a2-anonymous-ba": {
+   "normalized_p_a": 0.9970189672701452
+  },
+  "wdtl-a1-a3-anonymous-ab": {
+   "normalized_p_a": 0.8519528019683106
+  },
+  "wdtl-a1-a3-anonymous-ba": {
+   "normalized_p_a": 0.9241418199787566
+  },
+  "wdtl-a1-a4-anonymous-ab": {
+   "normalized_p_a": 0.11920292202211755
+  },
+  "wdtl-a1-a4-anonymous-ba": {
+   "normalized_p_a": 0.8807970779778823
+  },
+  "wdtl-a2-a3-anonymous-ab": {
+   "normalized_p_a": 0.9924227587321393
+  },
+  "wdtl-a2-a3-anonymous-ba": {
+   "normalized_p_a": 0.22270013882530884
+  },
+  "wdtl-a2-a4-anonymous-ab": {
+   "normalized_p_a": 0.9840936082881853
+  },
+  "wdtl-a2-a4-anonymous-ba": {
+   "normalized_p_a": 0.10669059394565118
+  },
+  "wdtl-a3-a4-anonymous-ab": {
+   "normalized_p_a": 0.11920292202211755
+  },
+  "wdtl-a3-a4-anonymous-ba": {
+   "normalized_p_a": 0.5312093733737563
+  },
+  "wdtl-b1-b2-anonymous-ab": {
+   "normalized_p_a": 0.7772998611746911
+  },
+  "wdtl-b1-b2-anonymous-ba": {
+   "normalized_p_a": 0.9976768374773688
+  },
+  "wdtl-b1-b3-anonymous-ab": {
+   "normalized_p_a": 0.9796676466573412
+  },
+  "wdtl-b1-b3-anonymous-ba": {
+   "normalized_p_a": 0.9947798743064417
+  },
+  "wdtl-b1-b4-anonymous-ab": {
+   "normalized_p_a": 0.991422514586288
+  },
+  "wdtl-b1-b4-anonymous-ba": {
+   "normalized_p_a": 0.9924227587321393
+  },
+  "wdtl-b2-b3-anonymous-ab": {
+   "normalized_p_a": 0.9840936082881853
+  },
+  "wdtl-b2-b3-anonymous-ba": {
+   "normalized_p_a": 0.9525741268224334
+  },
+  "wdtl-b2-b4-anonymous-ab": {
+   "normalized_p_a": 0.9964063974185798
+  },
+  "wdtl-b2-b4-anonymous-ba": {
+   "normalized_p_a": 0.9241418199787566
+  },
+  "wdtl-b3-b4-anonymous-ab": {
+   "normalized_p_a": 0.9669140216112958
+  },
+  "wdtl-b3-b4-anonymous-ba": {
+   "normalized_p_a": 0.8807970779778823
+  },
+  "wdtl-c1-c2-anonymous-ab": {
+   "normalized_p_a": 0.8807970779778823
+  },
+  "wdtl-c1-c2-anonymous-ba": {
+   "normalized_p_a": 0.9820137900379085
+  },
+  "wdtl-c1-c3-anonymous-ab": {
+   "normalized_p_a": 0.20181322226037882
+  },
+  "wdtl-c1-c3-anonymous-ba": {
+   "normalized_p_a": 0.7772998611746911
+  },
+  "wdtl-c1-c4-anonymous-ab": {
+   "normalized_p_a": 0.4378234991142019
+  },
+  "wdtl-c1-c4-anonymous-ba": {
+   "normalized_p_a": 0.7549149868676283
+  },
+  "wdtl-c2-c3-anonymous-ab": {
+   "normalized_p_a": 0.9626731126558706
+  },
+  "wdtl-c2-c3-anonymous-ba": {
+   "normalized_p_a": 0.9706877692486436
+  },
+  "wdtl-c2-c4-anonymous-ab": {
+   "normalized_p_a": 0.9706877692486436
+  },
+  "wdtl-c2-c4-anonymous-ba": {
+   "normalized_p_a": 0.9978172835546547
+  },
+  "wdtl-c3-c4-anonymous-ab": {
+   "normalized_p_a": 0.9890130573694068
+  },
+  "wdtl-c3-c4-anonymous-ba": {
+   "normalized_p_a": 0.9399133498259924
+  },
+  "wdtl-persona-collection-curator-a1-a2-anonymous-ab": {
+   "normalized_p_a": 0.679178699175393
+  },
+  "wdtl-persona-collection-curator-a1-a2-anonymous-ba": {
+   "normalized_p_a": 0.7310585786300049
+  },
+  "wdtl-persona-collection-curator-a1-a3-anonymous-ab": {
+   "normalized_p_a": 0.7772998611746911
+  },
+  "wdtl-persona-collection-curator-a1-a3-anonymous-ba": {
+   "normalized_p_a": 0.9740426428022031
+  },
+  "wdtl-persona-collection-curator-a1-a4-anonymous-ab": {
+   "normalized_p_a": 0.7772998611746911
+  },
+  "wdtl-persona-collection-curator-a1-a4-anonymous-ba": {
+   "normalized_p_a": 0.5312093733737563
+  },
+  "wdtl-persona-collection-curator-a2-a3-anonymous-ab": {
+   "normalized_p_a": 0.6224593312018546
+  },
+  "wdtl-persona-collection-curator-a2-a3-anonymous-ba": {
+   "normalized_p_a": 0.9046505351008906
+  },
+  "wdtl-persona-collection-curator-a2-a4-anonymous-ab": {
+   "normalized_p_a": 0.679178699175393
+  },
+  "wdtl-persona-collection-curator-a2-a4-anonymous-ba": {
+   "normalized_p_a": 0.7772998611746911
+  },
+  "wdtl-persona-collection-curator-a3-a4-anonymous-ab": {
+   "normalized_p_a": 0.9149009549929797
+  },
+  "wdtl-persona-collection-curator-a3-a4-anonymous-ba": {
+   "normalized_p_a": 0.5926665999540697
+  },
+  "wdtl-persona-collection-curator-b1-b2-anonymous-ab": {
+   "normalized_p_a": 0.5926665999540697
+  },
+  "wdtl-persona-collection-curator-b1-b2-anonymous-ba": {
+   "normalized_p_a": 0.32082130082460697
+  },
+  "wdtl-persona-collection-curator-b1-b3-anonymous-ab": {
+   "normalized_p_a": 0.18242552380635632
+  },
+  "wdtl-persona-collection-curator-b1-b3-anonymous-ba": {
+   "normalized_p_a": 0.37754066879814546
+  },
+  "wdtl-persona-collection-curator-b1-b4-anonymous-ab": {
+   "normalized_p_a": 0.37754066879814546
+  },
+  "wdtl-persona-collection-curator-b1-b4-anonymous-ba": {
+   "normalized_p_a": 0.4073334000459302
+  },
+  "wdtl-persona-collection-curator-b2-b3-anonymous-ab": {
+   "normalized_p_a": 0.29421497216298875
+  },
+  "wdtl-persona-collection-curator-b2-b3-anonymous-ba": {
+   "normalized_p_a": 0.5926665999540697
+  },
+  "wdtl-persona-collection-curator-b2-b4-anonymous-ab": {
+   "normalized_p_a": 0.29421497216298875
+  },
+  "wdtl-persona-collection-curator-b2-b4-anonymous-ba": {
+   "normalized_p_a": 0.4378234991142019
+  },
+  "wdtl-persona-collection-curator-b3-b4-anonymous-ab": {
+   "normalized_p_a": 0.37754066879814546
+  },
+  "wdtl-persona-collection-curator-b3-b4-anonymous-ba": {
+   "normalized_p_a": 0.4378234991142019
+  },
+  "wdtl-persona-collection-curator-c1-c2-anonymous-ab": {
+   "normalized_p_a": 0.9241418199787566
+  },
+  "wdtl-persona-collection-curator-c1-c2-anonymous-ba": {
+   "normalized_p_a": 0.7057850278370112
+  },
+  "wdtl-persona-collection-curator-c1-c3-anonymous-ab": {
+   "normalized_p_a": 0.7772998611746911
+  },
+  "wdtl-persona-collection-curator-c1-c3-anonymous-ba": {
+   "normalized_p_a": 0.6513548646660542
+  },
+  "wdtl-persona-collection-curator-c1-c4-anonymous-ab": {
+   "normalized_p_a": 0.5621765008857981
+  },
+  "wdtl-persona-collection-curator-c1-c4-anonymous-ba": {
+   "normalized_p_a": 0.5926665999540697
+  },
+  "wdtl-persona-collection-curator-c2-c3-anonymous-ab": {
+   "normalized_p_a": 0.46879062662624377
+  },
+  "wdtl-persona-collection-curator-c2-c3-anonymous-ba": {
+   "normalized_p_a": 0.7549149868676283
+  },
+  "wdtl-persona-collection-curator-c2-c4-anonymous-ab": {
+   "normalized_p_a": 0.4073334000459302
+  },
+  "wdtl-persona-collection-curator-c2-c4-anonymous-ba": {
+   "normalized_p_a": 0.6224593312018546
+  },
+  "wdtl-persona-collection-curator-c3-c4-anonymous-ab": {
+   "normalized_p_a": 0.4073334000459302
+  },
+  "wdtl-persona-collection-curator-c3-c4-anonymous-ba": {
+   "normalized_p_a": 0.679178699175393
+  }
+ },
+ "canonical_ids": [
+  "wdtl-a1-a2-anonymous-ab",
+  "wdtl-a1-a2-anonymous-ba",
+  "wdtl-a1-a3-anonymous-ab",
+  "wdtl-a1-a3-anonymous-ba",
+  "wdtl-a1-a4-anonymous-ab",
+  "wdtl-a1-a4-anonymous-ba",
+  "wdtl-a2-a3-anonymous-ab",
+  "wdtl-a2-a3-anonymous-ba",
+  "wdtl-a2-a4-anonymous-ab",
+  "wdtl-a2-a4-anonymous-ba",
+  "wdtl-a3-a4-anonymous-ab",
+  "wdtl-a3-a4-anonymous-ba",
+  "wdtl-b1-b2-anonymous-ab",
+  "wdtl-b1-b2-anonymous-ba",
+  "wdtl-b1-b3-anonymous-ab",
+  "wdtl-b1-b3-anonymous-ba",
+  "wdtl-b1-b4-anonymous-ab",
+  "wdtl-b1-b4-anonymous-ba",
+  "wdtl-b2-b3-anonymous-ab",
+  "wdtl-b2-b3-anonymous-ba",
+  "wdtl-b2-b4-anonymous-ab",
+  "wdtl-b2-b4-anonymous-ba",
+  "wdtl-b3-b4-anonymous-ab",
+  "wdtl-b3-b4-anonymous-ba",
+  "wdtl-c1-c2-anonymous-ab",
+  "wdtl-c1-c2-anonymous-ba",
+  "wdtl-c1-c3-anonymous-ab",
+  "wdtl-c1-c3-anonymous-ba",
+  "wdtl-c1-c4-anonymous-ab",
+  "wdtl-c1-c4-anonymous-ba",
+  "wdtl-c2-c3-anonymous-ab",
+  "wdtl-c2-c3-anonymous-ba",
+  "wdtl-c2-c4-anonymous-ab",
+  "wdtl-c2-c4-anonymous-ba",
+  "wdtl-c3-c4-anonymous-ab",
+  "wdtl-c3-c4-anonymous-ba",
+  "wdtl-persona-collection-curator-a1-a2-anonymous-ab",
+  "wdtl-persona-collection-curator-a1-a2-anonymous-ba",
+  "wdtl-persona-collection-curator-a1-a3-anonymous-ab",
+  "wdtl-persona-collection-curator-a1-a3-anonymous-ba",
+  "wdtl-persona-collection-curator-a1-a4-anonymous-ab",
+  "wdtl-persona-collection-curator-a1-a4-anonymous-ba",
+  "wdtl-persona-collection-curator-a2-a3-anonymous-ab",
+  "wdtl-persona-collection-curator-a2-a3-anonymous-ba",
+  "wdtl-persona-collection-curator-a2-a4-anonymous-ab",
+  "wdtl-persona-collection-curator-a2-a4-anonymous-ba",
+  "wdtl-persona-collection-curator-a3-a4-anonymous-ab",
+  "wdtl-persona-collection-curator-a3-a4-anonymous-ba",
+  "wdtl-persona-collection-curator-b1-b2-anonymous-ab",
+  "wdtl-persona-collection-curator-b1-b2-anonymous-ba",
+  "wdtl-persona-collection-curator-b1-b3-anonymous-ab",
+  "wdtl-persona-collection-curator-b1-b3-anonymous-ba",
+  "wdtl-persona-collection-curator-b1-b4-anonymous-ab",
+  "wdtl-persona-collection-curator-b1-b4-anonymous-ba",
+  "wdtl-persona-collection-curator-b2-b3-anonymous-ab",
+  "wdtl-persona-collection-curator-b2-b3-anonymous-ba",
+  "wdtl-persona-collection-curator-b2-b4-anonymous-ab",
+  "wdtl-persona-collection-curator-b2-b4-anonymous-ba",
+  "wdtl-persona-collection-curator-b3-b4-anonymous-ab",
+  "wdtl-persona-collection-curator-b3-b4-anonymous-ba",
+  "wdtl-persona-collection-curator-c1-c2-anonymous-ab",
+  "wdtl-persona-collection-curator-c1-c2-anonymous-ba",
+  "wdtl-persona-collection-curator-c1-c3-anonymous-ab",
+  "wdtl-persona-collection-curator-c1-c3-anonymous-ba",
+  "wdtl-persona-collection-curator-c1-c4-anonymous-ab",
+  "wdtl-persona-collection-curator-c1-c4-anonymous-ba",
+  "wdtl-persona-collection-curator-c2-c3-anonymous-ab",
+  "wdtl-persona-collection-curator-c2-c3-anonymous-ba",
+  "wdtl-persona-collection-curator-c2-c4-anonymous-ab",
+  "wdtl-persona-collection-curator-c2-c4-anonymous-ba",
+  "wdtl-persona-collection-curator-c3-c4-anonymous-ab",
+  "wdtl-persona-collection-curator-c3-c4-anonymous-ba"
+ ],
+ "folds": [
+  {
+   "fold_id": "fold-1",
+   "pair_roles": {
+    "a1-a2": "fit-and-calibration",
+    "a1-a3": "excluded-cross-boundary",
+    "a1-a4": "excluded-cross-boundary",
+    "a2-a3": "excluded-cross-boundary",
+    "a2-a4": "excluded-cross-boundary",
+    "a3-a4": "heldout",
+    "b1-b2": "fit-and-calibration",
+    "b1-b3": "excluded-cross-boundary",
+    "b1-b4": "excluded-cross-boundary",
+    "b2-b3": "excluded-cross-boundary",
+    "b2-b4": "excluded-cross-boundary",
+    "b3-b4": "heldout",
+    "c1-c2": "fit-and-calibration",
+    "c1-c3": "excluded-cross-boundary",
+    "c1-c4": "excluded-cross-boundary",
+    "c2-c3": "excluded-cross-boundary",
+    "c2-c4": "excluded-cross-boundary",
+    "c3-c4": "heldout"
+   }
+  },
+  {
+   "fold_id": "fold-2",
+   "pair_roles": {
+    "a1-a2": "excluded-cross-boundary",
+    "a1-a3": "fit-and-calibration",
+    "a1-a4": "excluded-cross-boundary",
+    "a2-a3": "excluded-cross-boundary",
+    "a2-a4": "heldout",
+    "a3-a4": "excluded-cross-boundary",
+    "b1-b2": "excluded-cross-boundary",
+    "b1-b3": "fit-and-calibration",
+    "b1-b4": "excluded-cross-boundary",
+    "b2-b3": "excluded-cross-boundary",
+    "b2-b4": "heldout",
+    "b3-b4": "excluded-cross-boundary",
+    "c1-c2": "excluded-cross-boundary",
+    "c1-c3": "fit-and-calibration",
+    "c1-c4": "excluded-cross-boundary",
+    "c2-c3": "excluded-cross-boundary",
+    "c2-c4": "heldout",
+    "c3-c4": "excluded-cross-boundary"
+   }
+  },
+  {
+   "fold_id": "fold-3",
+   "pair_roles": {
+    "a1-a2": "excluded-cross-boundary",
+    "a1-a3": "excluded-cross-boundary",
+    "a1-a4": "fit-and-calibration",
+    "a2-a3": "heldout",
+    "a2-a4": "excluded-cross-boundary",
+    "a3-a4": "excluded-cross-boundary",
+    "b1-b2": "excluded-cross-boundary",
+    "b1-b3": "excluded-cross-boundary",
+    "b1-b4": "fit-and-calibration",
+    "b2-b3": "heldout",
+    "b2-b4": "excluded-cross-boundary",
+    "b3-b4": "excluded-cross-boundary",
+    "c1-c2": "excluded-cross-boundary",
+    "c1-c3": "excluded-cross-boundary",
+    "c1-c4": "fit-and-calibration",
+    "c2-c3": "heldout",
+    "c2-c4": "excluded-cross-boundary",
+    "c3-c4": "excluded-cross-boundary"
+   }
+  },
+  {
+   "fold_id": "fold-4",
+   "pair_roles": {
+    "a1-a2": "excluded-cross-boundary",
+    "a1-a3": "excluded-cross-boundary",
+    "a1-a4": "heldout",
+    "a2-a3": "fit-and-calibration",
+    "a2-a4": "excluded-cross-boundary",
+    "a3-a4": "excluded-cross-boundary",
+    "b1-b2": "excluded-cross-boundary",
+    "b1-b3": "excluded-cross-boundary",
+    "b1-b4": "heldout",
+    "b2-b3": "fit-and-calibration",
+    "b2-b4": "excluded-cross-boundary",
+    "b3-b4": "excluded-cross-boundary",
+    "c1-c2": "excluded-cross-boundary",
+    "c1-c3": "excluded-cross-boundary",
+    "c1-c4": "heldout",
+    "c2-c3": "fit-and-calibration",
+    "c2-c4": "excluded-cross-boundary",
+    "c3-c4": "excluded-cross-boundary"
+   }
+  },
+  {
+   "fold_id": "fold-5",
+   "pair_roles": {
+    "a1-a2": "excluded-cross-boundary",
+    "a1-a3": "heldout",
+    "a1-a4": "excluded-cross-boundary",
+    "a2-a3": "excluded-cross-boundary",
+    "a2-a4": "fit-and-calibration",
+    "a3-a4": "excluded-cross-boundary",
+    "b1-b2": "excluded-cross-boundary",
+    "b1-b3": "heldout",
+    "b1-b4": "excluded-cross-boundary",
+    "b2-b3": "excluded-cross-boundary",
+    "b2-b4": "fit-and-calibration",
+    "b3-b4": "excluded-cross-boundary",
+    "c1-c2": "excluded-cross-boundary",
+    "c1-c3": "heldout",
+    "c1-c4": "excluded-cross-boundary",
+    "c2-c3": "excluded-cross-boundary",
+    "c2-c4": "fit-and-calibration",
+    "c3-c4": "excluded-cross-boundary"
+   }
+  },
+  {
+   "fold_id": "fold-6",
+   "pair_roles": {
+    "a1-a2": "heldout",
+    "a1-a3": "excluded-cross-boundary",
+    "a1-a4": "excluded-cross-boundary",
+    "a2-a3": "excluded-cross-boundary",
+    "a2-a4": "excluded-cross-boundary",
+    "a3-a4": "fit-and-calibration",
+    "b1-b2": "heldout",
+    "b1-b3": "excluded-cross-boundary",
+    "b1-b4": "excluded-cross-boundary",
+    "b2-b3": "excluded-cross-boundary",
+    "b2-b4": "excluded-cross-boundary",
+    "b3-b4": "fit-and-calibration",
+    "c1-c2": "heldout",
+    "c1-c3": "excluded-cross-boundary",
+    "c1-c4": "excluded-cross-boundary",
+    "c2-c3": "excluded-cross-boundary",
+    "c2-c4": "excluded-cross-boundary",
+    "c3-c4": "fit-and-calibration"
+   }
+  }
+ ],
+ "pairs": [
+  "a1-a2",
+  "a1-a3",
+  "a1-a4",
+  "a2-a3",
+  "a2-a4",
+  "a3-a4",
+  "b1-b2",
+  "b1-b3",
+  "b1-b4",
+  "b2-b3",
+  "b2-b4",
+  "b3-b4",
+  "c1-c2",
+  "c1-c3",
+  "c1-c4",
+  "c2-c3",
+  "c2-c4",
+  "c3-c4"
+ ],
+ "rows": {
+  "wdtl-a1-a2-anonymous-ab": {
+   "candidate_zero_artwork_id": "A1",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A2",
+   "orientation": "ab",
+   "pair_id": "a1-a2",
+   "persona_id": "bare"
+  },
+  "wdtl-a1-a2-anonymous-ba": {
+   "candidate_zero_artwork_id": "A2",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A2",
+   "orientation": "ba",
+   "pair_id": "a1-a2",
+   "persona_id": "bare"
+  },
+  "wdtl-a1-a3-anonymous-ab": {
+   "candidate_zero_artwork_id": "A1",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A3",
+   "orientation": "ab",
+   "pair_id": "a1-a3",
+   "persona_id": "bare"
+  },
+  "wdtl-a1-a3-anonymous-ba": {
+   "candidate_zero_artwork_id": "A3",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A3",
+   "orientation": "ba",
+   "pair_id": "a1-a3",
+   "persona_id": "bare"
+  },
+  "wdtl-a1-a4-anonymous-ab": {
+   "candidate_zero_artwork_id": "A1",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A4",
+   "orientation": "ab",
+   "pair_id": "a1-a4",
+   "persona_id": "bare"
+  },
+  "wdtl-a1-a4-anonymous-ba": {
+   "candidate_zero_artwork_id": "A4",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A4",
+   "orientation": "ba",
+   "pair_id": "a1-a4",
+   "persona_id": "bare"
+  },
+  "wdtl-a2-a3-anonymous-ab": {
+   "candidate_zero_artwork_id": "A2",
+   "canonical_left_id": "A2",
+   "canonical_right_id": "A3",
+   "orientation": "ab",
+   "pair_id": "a2-a3",
+   "persona_id": "bare"
+  },
+  "wdtl-a2-a3-anonymous-ba": {
+   "candidate_zero_artwork_id": "A3",
+   "canonical_left_id": "A2",
+   "canonical_right_id": "A3",
+   "orientation": "ba",
+   "pair_id": "a2-a3",
+   "persona_id": "bare"
+  },
+  "wdtl-a2-a4-anonymous-ab": {
+   "candidate_zero_artwork_id": "A2",
+   "canonical_left_id": "A2",
+   "canonical_right_id": "A4",
+   "orientation": "ab",
+   "pair_id": "a2-a4",
+   "persona_id": "bare"
+  },
+  "wdtl-a2-a4-anonymous-ba": {
+   "candidate_zero_artwork_id": "A4",
+   "canonical_left_id": "A2",
+   "canonical_right_id": "A4",
+   "orientation": "ba",
+   "pair_id": "a2-a4",
+   "persona_id": "bare"
+  },
+  "wdtl-a3-a4-anonymous-ab": {
+   "candidate_zero_artwork_id": "A3",
+   "canonical_left_id": "A3",
+   "canonical_right_id": "A4",
+   "orientation": "ab",
+   "pair_id": "a3-a4",
+   "persona_id": "bare"
+  },
+  "wdtl-a3-a4-anonymous-ba": {
+   "candidate_zero_artwork_id": "A4",
+   "canonical_left_id": "A3",
+   "canonical_right_id": "A4",
+   "orientation": "ba",
+   "pair_id": "a3-a4",
+   "persona_id": "bare"
+  },
+  "wdtl-b1-b2-anonymous-ab": {
+   "candidate_zero_artwork_id": "B1",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B2",
+   "orientation": "ab",
+   "pair_id": "b1-b2",
+   "persona_id": "bare"
+  },
+  "wdtl-b1-b2-anonymous-ba": {
+   "candidate_zero_artwork_id": "B2",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B2",
+   "orientation": "ba",
+   "pair_id": "b1-b2",
+   "persona_id": "bare"
+  },
+  "wdtl-b1-b3-anonymous-ab": {
+   "candidate_zero_artwork_id": "B1",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B3",
+   "orientation": "ab",
+   "pair_id": "b1-b3",
+   "persona_id": "bare"
+  },
+  "wdtl-b1-b3-anonymous-ba": {
+   "candidate_zero_artwork_id": "B3",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B3",
+   "orientation": "ba",
+   "pair_id": "b1-b3",
+   "persona_id": "bare"
+  },
+  "wdtl-b1-b4-anonymous-ab": {
+   "candidate_zero_artwork_id": "B1",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B4",
+   "orientation": "ab",
+   "pair_id": "b1-b4",
+   "persona_id": "bare"
+  },
+  "wdtl-b1-b4-anonymous-ba": {
+   "candidate_zero_artwork_id": "B4",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B4",
+   "orientation": "ba",
+   "pair_id": "b1-b4",
+   "persona_id": "bare"
+  },
+  "wdtl-b2-b3-anonymous-ab": {
+   "candidate_zero_artwork_id": "B2",
+   "canonical_left_id": "B2",
+   "canonical_right_id": "B3",
+   "orientation": "ab",
+   "pair_id": "b2-b3",
+   "persona_id": "bare"
+  },
+  "wdtl-b2-b3-anonymous-ba": {
+   "candidate_zero_artwork_id": "B3",
+   "canonical_left_id": "B2",
+   "canonical_right_id": "B3",
+   "orientation": "ba",
+   "pair_id": "b2-b3",
+   "persona_id": "bare"
+  },
+  "wdtl-b2-b4-anonymous-ab": {
+   "candidate_zero_artwork_id": "B2",
+   "canonical_left_id": "B2",
+   "canonical_right_id": "B4",
+   "orientation": "ab",
+   "pair_id": "b2-b4",
+   "persona_id": "bare"
+  },
+  "wdtl-b2-b4-anonymous-ba": {
+   "candidate_zero_artwork_id": "B4",
+   "canonical_left_id": "B2",
+   "canonical_right_id": "B4",
+   "orientation": "ba",
+   "pair_id": "b2-b4",
+   "persona_id": "bare"
+  },
+  "wdtl-b3-b4-anonymous-ab": {
+   "candidate_zero_artwork_id": "B3",
+   "canonical_left_id": "B3",
+   "canonical_right_id": "B4",
+   "orientation": "ab",
+   "pair_id": "b3-b4",
+   "persona_id": "bare"
+  },
+  "wdtl-b3-b4-anonymous-ba": {
+   "candidate_zero_artwork_id": "B4",
+   "canonical_left_id": "B3",
+   "canonical_right_id": "B4",
+   "orientation": "ba",
+   "pair_id": "b3-b4",
+   "persona_id": "bare"
+  },
+  "wdtl-c1-c2-anonymous-ab": {
+   "candidate_zero_artwork_id": "C1",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C2",
+   "orientation": "ab",
+   "pair_id": "c1-c2",
+   "persona_id": "bare"
+  },
+  "wdtl-c1-c2-anonymous-ba": {
+   "candidate_zero_artwork_id": "C2",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C2",
+   "orientation": "ba",
+   "pair_id": "c1-c2",
+   "persona_id": "bare"
+  },
+  "wdtl-c1-c3-anonymous-ab": {
+   "candidate_zero_artwork_id": "C1",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C3",
+   "orientation": "ab",
+   "pair_id": "c1-c3",
+   "persona_id": "bare"
+  },
+  "wdtl-c1-c3-anonymous-ba": {
+   "candidate_zero_artwork_id": "C3",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C3",
+   "orientation": "ba",
+   "pair_id": "c1-c3",
+   "persona_id": "bare"
+  },
+  "wdtl-c1-c4-anonymous-ab": {
+   "candidate_zero_artwork_id": "C1",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C4",
+   "orientation": "ab",
+   "pair_id": "c1-c4",
+   "persona_id": "bare"
+  },
+  "wdtl-c1-c4-anonymous-ba": {
+   "candidate_zero_artwork_id": "C4",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C4",
+   "orientation": "ba",
+   "pair_id": "c1-c4",
+   "persona_id": "bare"
+  },
+  "wdtl-c2-c3-anonymous-ab": {
+   "candidate_zero_artwork_id": "C2",
+   "canonical_left_id": "C2",
+   "canonical_right_id": "C3",
+   "orientation": "ab",
+   "pair_id": "c2-c3",
+   "persona_id": "bare"
+  },
+  "wdtl-c2-c3-anonymous-ba": {
+   "candidate_zero_artwork_id": "C3",
+   "canonical_left_id": "C2",
+   "canonical_right_id": "C3",
+   "orientation": "ba",
+   "pair_id": "c2-c3",
+   "persona_id": "bare"
+  },
+  "wdtl-c2-c4-anonymous-ab": {
+   "candidate_zero_artwork_id": "C2",
+   "canonical_left_id": "C2",
+   "canonical_right_id": "C4",
+   "orientation": "ab",
+   "pair_id": "c2-c4",
+   "persona_id": "bare"
+  },
+  "wdtl-c2-c4-anonymous-ba": {
+   "candidate_zero_artwork_id": "C4",
+   "canonical_left_id": "C2",
+   "canonical_right_id": "C4",
+   "orientation": "ba",
+   "pair_id": "c2-c4",
+   "persona_id": "bare"
+  },
+  "wdtl-c3-c4-anonymous-ab": {
+   "candidate_zero_artwork_id": "C3",
+   "canonical_left_id": "C3",
+   "canonical_right_id": "C4",
+   "orientation": "ab",
+   "pair_id": "c3-c4",
+   "persona_id": "bare"
+  },
+  "wdtl-c3-c4-anonymous-ba": {
+   "candidate_zero_artwork_id": "C4",
+   "canonical_left_id": "C3",
+   "canonical_right_id": "C4",
+   "orientation": "ba",
+   "pair_id": "c3-c4",
+   "persona_id": "bare"
+  },
+  "wdtl-persona-collection-curator-a1-a2-anonymous-ab": {
+   "candidate_zero_artwork_id": "A1",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A2",
+   "orientation": "ab",
+   "pair_id": "a1-a2",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a1-a2-anonymous-ba": {
+   "candidate_zero_artwork_id": "A2",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A2",
+   "orientation": "ba",
+   "pair_id": "a1-a2",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a1-a3-anonymous-ab": {
+   "candidate_zero_artwork_id": "A1",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A3",
+   "orientation": "ab",
+   "pair_id": "a1-a3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a1-a3-anonymous-ba": {
+   "candidate_zero_artwork_id": "A3",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A3",
+   "orientation": "ba",
+   "pair_id": "a1-a3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a1-a4-anonymous-ab": {
+   "candidate_zero_artwork_id": "A1",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A4",
+   "orientation": "ab",
+   "pair_id": "a1-a4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a1-a4-anonymous-ba": {
+   "candidate_zero_artwork_id": "A4",
+   "canonical_left_id": "A1",
+   "canonical_right_id": "A4",
+   "orientation": "ba",
+   "pair_id": "a1-a4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a2-a3-anonymous-ab": {
+   "candidate_zero_artwork_id": "A2",
+   "canonical_left_id": "A2",
+   "canonical_right_id": "A3",
+   "orientation": "ab",
+   "pair_id": "a2-a3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a2-a3-anonymous-ba": {
+   "candidate_zero_artwork_id": "A3",
+   "canonical_left_id": "A2",
+   "canonical_right_id": "A3",
+   "orientation": "ba",
+   "pair_id": "a2-a3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a2-a4-anonymous-ab": {
+   "candidate_zero_artwork_id": "A2",
+   "canonical_left_id": "A2",
+   "canonical_right_id": "A4",
+   "orientation": "ab",
+   "pair_id": "a2-a4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a2-a4-anonymous-ba": {
+   "candidate_zero_artwork_id": "A4",
+   "canonical_left_id": "A2",
+   "canonical_right_id": "A4",
+   "orientation": "ba",
+   "pair_id": "a2-a4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a3-a4-anonymous-ab": {
+   "candidate_zero_artwork_id": "A3",
+   "canonical_left_id": "A3",
+   "canonical_right_id": "A4",
+   "orientation": "ab",
+   "pair_id": "a3-a4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-a3-a4-anonymous-ba": {
+   "candidate_zero_artwork_id": "A4",
+   "canonical_left_id": "A3",
+   "canonical_right_id": "A4",
+   "orientation": "ba",
+   "pair_id": "a3-a4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b1-b2-anonymous-ab": {
+   "candidate_zero_artwork_id": "B1",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B2",
+   "orientation": "ab",
+   "pair_id": "b1-b2",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b1-b2-anonymous-ba": {
+   "candidate_zero_artwork_id": "B2",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B2",
+   "orientation": "ba",
+   "pair_id": "b1-b2",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b1-b3-anonymous-ab": {
+   "candidate_zero_artwork_id": "B1",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B3",
+   "orientation": "ab",
+   "pair_id": "b1-b3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b1-b3-anonymous-ba": {
+   "candidate_zero_artwork_id": "B3",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B3",
+   "orientation": "ba",
+   "pair_id": "b1-b3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b1-b4-anonymous-ab": {
+   "candidate_zero_artwork_id": "B1",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B4",
+   "orientation": "ab",
+   "pair_id": "b1-b4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b1-b4-anonymous-ba": {
+   "candidate_zero_artwork_id": "B4",
+   "canonical_left_id": "B1",
+   "canonical_right_id": "B4",
+   "orientation": "ba",
+   "pair_id": "b1-b4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b2-b3-anonymous-ab": {
+   "candidate_zero_artwork_id": "B2",
+   "canonical_left_id": "B2",
+   "canonical_right_id": "B3",
+   "orientation": "ab",
+   "pair_id": "b2-b3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b2-b3-anonymous-ba": {
+   "candidate_zero_artwork_id": "B3",
+   "canonical_left_id": "B2",
+   "canonical_right_id": "B3",
+   "orientation": "ba",
+   "pair_id": "b2-b3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b2-b4-anonymous-ab": {
+   "candidate_zero_artwork_id": "B2",
+   "canonical_left_id": "B2",
+   "canonical_right_id": "B4",
+   "orientation": "ab",
+   "pair_id": "b2-b4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b2-b4-anonymous-ba": {
+   "candidate_zero_artwork_id": "B4",
+   "canonical_left_id": "B2",
+   "canonical_right_id": "B4",
+   "orientation": "ba",
+   "pair_id": "b2-b4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b3-b4-anonymous-ab": {
+   "candidate_zero_artwork_id": "B3",
+   "canonical_left_id": "B3",
+   "canonical_right_id": "B4",
+   "orientation": "ab",
+   "pair_id": "b3-b4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-b3-b4-anonymous-ba": {
+   "candidate_zero_artwork_id": "B4",
+   "canonical_left_id": "B3",
+   "canonical_right_id": "B4",
+   "orientation": "ba",
+   "pair_id": "b3-b4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c1-c2-anonymous-ab": {
+   "candidate_zero_artwork_id": "C1",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C2",
+   "orientation": "ab",
+   "pair_id": "c1-c2",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c1-c2-anonymous-ba": {
+   "candidate_zero_artwork_id": "C2",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C2",
+   "orientation": "ba",
+   "pair_id": "c1-c2",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c1-c3-anonymous-ab": {
+   "candidate_zero_artwork_id": "C1",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C3",
+   "orientation": "ab",
+   "pair_id": "c1-c3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c1-c3-anonymous-ba": {
+   "candidate_zero_artwork_id": "C3",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C3",
+   "orientation": "ba",
+   "pair_id": "c1-c3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c1-c4-anonymous-ab": {
+   "candidate_zero_artwork_id": "C1",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C4",
+   "orientation": "ab",
+   "pair_id": "c1-c4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c1-c4-anonymous-ba": {
+   "candidate_zero_artwork_id": "C4",
+   "canonical_left_id": "C1",
+   "canonical_right_id": "C4",
+   "orientation": "ba",
+   "pair_id": "c1-c4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c2-c3-anonymous-ab": {
+   "candidate_zero_artwork_id": "C2",
+   "canonical_left_id": "C2",
+   "canonical_right_id": "C3",
+   "orientation": "ab",
+   "pair_id": "c2-c3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c2-c3-anonymous-ba": {
+   "candidate_zero_artwork_id": "C3",
+   "canonical_left_id": "C2",
+   "canonical_right_id": "C3",
+   "orientation": "ba",
+   "pair_id": "c2-c3",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c2-c4-anonymous-ab": {
+   "candidate_zero_artwork_id": "C2",
+   "canonical_left_id": "C2",
+   "canonical_right_id": "C4",
+   "orientation": "ab",
+   "pair_id": "c2-c4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c2-c4-anonymous-ba": {
+   "candidate_zero_artwork_id": "C4",
+   "canonical_left_id": "C2",
+   "canonical_right_id": "C4",
+   "orientation": "ba",
+   "pair_id": "c2-c4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c3-c4-anonymous-ab": {
+   "candidate_zero_artwork_id": "C3",
+   "canonical_left_id": "C3",
+   "canonical_right_id": "C4",
+   "orientation": "ab",
+   "pair_id": "c3-c4",
+   "persona_id": "collection-curator"
+  },
+  "wdtl-persona-collection-curator-c3-c4-anonymous-ba": {
+   "candidate_zero_artwork_id": "C4",
+   "canonical_left_id": "C3",
+   "canonical_right_id": "C4",
+   "orientation": "ba",
+   "pair_id": "c3-c4",
+   "persona_id": "collection-curator"
+  }
+ },
+ "targets": {
+  "a1-a2": 0.0,
+  "a1-a3": -0.049900822823446545,
+  "a1-a4": 0.349587704604126,
+  "a2-a3": -0.36996342753028466,
+  "a2-a4": -0.3049149091127923,
+  "a3-a4": 0.0,
+  "b1-b2": 0.0,
+  "b1-b3": 0.0,
+  "b1-b4": 0.0,
+  "b2-b3": 0.0,
+  "b2-b4": 0.0,
+  "b3-b4": 0.0,
+  "c1-c2": 0.04334474200087424,
+  "c1-c3": 0.12594499650863689,
+  "c1-c4": 0.1243530017715962,
+  "c2-c3": 0.0,
+  "c2-c4": 0.0,
+  "c3-c4": 0.0
+ }
+}

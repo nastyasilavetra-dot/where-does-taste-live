@@ -1,0 +1,9 @@
+n_edges,rmse_probability,mean_absolute_probability_change,max_absolute_probability_change,pearson_r,condition,pair_group,cohort,base_model_id,post_model_id
+15,0.2872562758512312,0.25139288912640434,0.47353218780739675,-0.5022357921275413,anonymous,gemma-4-12b:native-transformers,native-transformers,gemma-4-12b-base,gemma-4-12b-it
+15,0.2918816372144732,0.26754906796631805,0.41683339313735535,0.06249467832931208,correct,gemma-4-12b:native-transformers,native-transformers,gemma-4-12b-base,gemma-4-12b-it
+15,0.23892088116472343,0.2065674569819156,0.45190492147105027,-0.28793978635507744,permuted,gemma-4-12b:native-transformers,native-transformers,gemma-4-12b-base,gemma-4-12b-it
+45,0.27373603198181506,0.24183647135821265,0.47353218780739675,-0.20645036424036053,blocked_54_edges,gemma-4-12b:native-transformers,native-transformers,gemma-4-12b-base,gemma-4-12b-it
+15,0.06348066946124363,0.048881212199334535,0.13244054719077913,0.832674984450129,anonymous,qwen3.5-4b:native-transformers,native-transformers,qwen3.5-4b-base,qwen3.5-4b
+15,0.058540246915364885,0.05263054446336126,0.10168333398958118,0.9280612492133278,correct,qwen3.5-4b:native-transformers,native-transformers,qwen3.5-4b-base,qwen3.5-4b
+15,0.056531126573101206,0.050284310429616716,0.12245933120185454,0.8239974720199132,permuted,qwen3.5-4b:native-transformers,native-transformers,qwen3.5-4b-base,qwen3.5-4b
+45,0.05958893682494972,0.05059868903077084,0.13244054719077913,0.8702592291908898,blocked_54_edges,qwen3.5-4b:native-transformers,native-transformers,qwen3.5-4b-base,qwen3.5-4b

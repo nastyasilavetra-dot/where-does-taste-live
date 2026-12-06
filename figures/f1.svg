@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="850" viewBox="0 0 1440 850" role="img">
+<title>Study design and measurement routes</title>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}line,polyline{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="1440" height="850" fill="#ffffff"/>
+<text x="60" y="55" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">A</text>
+<text x="96" y="55" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">What varied — and what was measured</text>
+<rect x="75" y="95" width="370" height="235" fill="#ffffff" stroke="#dce2e7" stroke-width="1.4"/>
+<text x="95" y="132" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Controlled comparisons</text>
+<text x="95" y="177" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">12 artworks · 3 core quartets</text>
+<text x="95" y="208" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Later: 52 artworks · 13 quartets</text>
+<text x="95" y="239" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">40 single-property synthetic pairs</text>
+<text x="95" y="270" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Same subject within each quartet</text>
+<text x="95" y="301" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Text descriptions as model input</text>
+<rect x="535" y="95" width="370" height="235" fill="#ffffff" stroke="#dce2e7" stroke-width="1.4"/>
+<text x="555" y="132" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Context and arrangement</text>
+<text x="555" y="177" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Artist: absent / correct / wrong</text>
+<text x="555" y="208" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Bare + five prompted profiles</text>
+<text x="555" y="239" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Both display orders: AB and BA</text>
+<text x="555" y="270" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Later answer codes: AB / XY / YX</text>
+<text x="555" y="301" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Human preferences kept as tiers</text>
+<rect x="995" y="95" width="370" height="235" fill="#ffffff" stroke="#dce2e7" stroke-width="1.4"/>
+<text x="1015" y="132" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Two measurement routes</text>
+<text x="1015" y="177" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Open: direct candidate probabilities</text>
+<text x="1015" y="208" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">API: five choices per display order</text>
+<text x="1015" y="239" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Content and order kept separate</text>
+<text x="1015" y="270" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">708 contexts, repeatedly arranged</text>
+<text x="1015" y="301" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Repeated artwork presentations</text>
+<line x1="465" y1="212" x2="515" y2="212" stroke="#89959f" stroke-width="2"/>
+<polygon points="515,212 505,206 505,218" fill="#89959f"/>
+<line x1="925" y1="212" x2="975" y2="212" stroke="#89959f" stroke-width="2"/>
+<polygon points="975,212 965,206 965,218" fill="#89959f"/>
+<text x="60" y="395" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">B</text>
+<text x="96" y="395" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">One anonymous apples comparison — description excerpts</text>
+<text x="80" y="438" font-size="22" fill="#52616d" text-anchor="start" font-weight="normal">Both options describe paintings with the same subject. Which described treatment would you prefer to keep looking at?</text>
+<text x="80" y="491" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Artwork A · A1</text>
+<text x="80" y="533" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">Small bright highlights sit on the apples&#x27; right</text>
+<text x="80" y="564" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">sides, while their shadows extend leftward across the</text>
+<text x="80" y="595" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">darker lower surface.</text>
+<text x="775" y="491" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Artwork B · A4</text>
+<text x="775" y="533" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">Light and dark values contrast strongly with one</text>
+<text x="775" y="564" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">another, while large saturated color areas remain</text>
+<text x="775" y="595" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">separated across much of the surrounding picture.</text>
+<line x1="80" y1="640" x2="1365" y2="640" stroke="#dce2e7" stroke-width="1.5"/>
+<text x="60" y="691" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">C</text>
+<text x="96" y="691" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Execution routes follow the question</text>
+<text x="80" y="733" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Matched open checkpoints</text>
+<text x="80" y="764" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Modal GPUs · vLLM / native Transformers</text>
+<text x="550" y="733" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Deployed API respondents</text>
+<text x="550" y="764" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">OpenRouter / Codex Responses</text>
+<text x="1015" y="733" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Internal interventions</text>
+<text x="1015" y="764" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Native GPU execution · weights frozen</text>
+</svg>

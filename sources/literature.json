@@ -1,0 +1,277 @@
+{
+  "scope": "Five preselected related-work leads only; public read-only retrieval; no experiments, paid API calls, credentials, commits, or publication.",
+  "checked_at_utc": "2026-12-06T07:07:03.260296+00:00",
+  "citation_year_policy": "Use the retrieved arXiv BibTeX year for the inspected version; initial submission dates are preserved separately.",
+  "verification_scope": "Bibliographic identity and claim-to-passage support, not independent replication or scientific validation.",
+  "references": [
+    {
+      "key": "designer_feedback",
+      "type": "preprint",
+      "title": "Improving User Interface Generation Models from Designer Feedback",
+      "authors": [
+        "Jason Wu",
+        "Amanda Swearngin",
+        "Arun Krishna Vajjala",
+        "Alan Leung",
+        "Jeffrey Nichols",
+        "Titus Barik"
+      ],
+      "citation_year": 2026,
+      "initial_submission_date": "2025-09-20",
+      "version_read": "2509.16779v2",
+      "version_date": "2026-02-16",
+      "canonical_url": "https://arxiv.org/abs/2509.16779",
+      "version_url": "https://arxiv.org/abs/2509.16779v2",
+      "content_url_read": "https://arxiv.org/html/2509.16779v2",
+      "identity_check": {
+        "status": "passed_with_name_variant",
+        "sources": [
+          {
+            "url": "https://api.crossref.org/works/10.1145/3772318.3791567",
+            "kind": "Crossref publisher-deposited metadata",
+            "matched_fields": [
+              "title",
+              "six-author order (one spelling variant)",
+              "publication year 2026",
+              "publisher DOI 10.1145/3772318.3791567"
+            ],
+            "difference": "arXiv reads Arun Krishna Vajjala; Crossref reads given=Arun, family=Krishnavajjala. Preserve the arXiv form for the arXiv citation."
+          }
+        ]
+      },
+      "claim_check": {
+        "status": "passed_source_support_only",
+        "supported_sentence": "Wu and colleagues turn designers’ comments, sketches, and direct revisions into preference data for training UI-generation models.",
+        "supporting_passage": "First, we conducted on-policy sampling by generating UI samples using a code LLM. Next, designers employed familiar workflows such as commenting, sketching, and direct revisions to fix design flaws and make improvements. Using the resulting preference dataset, we fine-tuned the code LLM to increase the relative probability of generating code that resembles the improved UIs over code that resembles the original UIs.",
+        "location": "Figure 1 caption"
+      },
+      "draft_eligible": true,
+      "bibtex": {
+        "status": "retrieved_verbatim",
+        "source_url": "https://arxiv.org/bibtex/2509.16779v2",
+        "text": "@misc{wu2026improvinguserinterfacegeneration,\n      title={Improving User Interface Generation Models from Designer Feedback}, \n      author={Jason Wu and Amanda Swearngin and Arun Krishna Vajjala and Alan Leung and Jeffrey Nichols and Titus Barik},\n      year={2026},\n      eprint={2509.16779},\n      archivePrefix={arXiv},\n      primaryClass={cs.HC},\n      doi={https://doi.org/10.1145/3772318.3791567},\n      url={https://arxiv.org/abs/2509.16779}, \n}",
+        "note": "Provider BibTeX URL/eprint are unversioned; pin version_read when citing the inspected text."
+      },
+      "cautions": [
+        "First posted in 2025; inspected v2 and official arXiv BibTeX are dated 2026.",
+        "ACM page extraction failed; Crossref API successfully supplied the publisher record.",
+        "This is UI-generation feedback, not evidence that aesthetic preference vectors transfer across models."
+      ]
+    },
+    {
+      "key": "structured_visualization",
+      "type": "preprint",
+      "title": "Structured Visualization Design Knowledge for Grounding Generative Reasoning and Situated Feedback",
+      "authors": [
+        "Péter Ferenc Gyarmati",
+        "Dominik Moritz",
+        "Torsten Möller",
+        "Laura Koesten"
+      ],
+      "citation_year": 2026,
+      "initial_submission_date": "2025-12-23",
+      "version_read": "2512.20306v3",
+      "version_date": "2026-06-11",
+      "canonical_url": "https://arxiv.org/abs/2512.20306",
+      "version_url": "https://arxiv.org/abs/2512.20306v3",
+      "content_url_read": "https://arxiv.org/html/2512.20306v3",
+      "identity_check": {
+        "status": "passed",
+        "sources": [
+          {
+            "url": "https://dblp.org/rec/journals/corr/abs-2512-20306.html",
+            "kind": "DBLP independent bibliographic index",
+            "matched_fields": [
+              "exact title",
+              "complete author order",
+              "arXiv ID",
+              "initial year 2025"
+            ]
+          }
+        ]
+      },
+      "claim_check": {
+        "status": "passed_source_support_only",
+        "supported_sentence": "Gyarmati and colleagues represent visualization expertise as guidelines that record the context, exceptions, and sources behind advice, informed by an expert study of situated design judgement.",
+        "supporting_passage": "An expert study (N=18) indicates that practitioners routinely adapt heuristics to situational factors such as audience and communicative intent. To capture this reasoning, guideline sections specify not only the advice but also the contexts in which it applies, the exceptions that invalidate it, and the sources from which it derives.",
+        "location": "Abstract"
+      },
+      "draft_eligible": true,
+      "bibtex": {
+        "status": "retrieved_verbatim",
+        "source_url": "https://arxiv.org/bibtex/2512.20306v3",
+        "text": "@misc{gyarmati2026structuredvisualizationdesignknowledge,\n      title={Structured Visualization Design Knowledge for Grounding Generative Reasoning and Situated Feedback}, \n      author={Péter Ferenc Gyarmati and Dominik Moritz and Torsten Möller and Laura Koesten},\n      year={2026},\n      eprint={2512.20306},\n      archivePrefix={arXiv},\n      primaryClass={cs.HC},\n      url={https://arxiv.org/abs/2512.20306}, \n}",
+        "note": "Provider BibTeX URL/eprint are unversioned; pin version_read when citing the inspected text."
+      },
+      "cautions": [
+        "First posted in 2025; inspected v3 and retrieved arXiv BibTeX are dated 2026. DBLP retains the initial-preprint year 2025.",
+        "Retrieved abstract-page text says 744 guidelines, whereas version-pinned v3 HTML says 781 and includes a larger evaluation. Do not mix those counts; suggested sentence deliberately avoids them.",
+        "Structured textual design guidance is not itself a demonstration of latent cross-model aesthetic representation alignment."
+      ]
+    },
+    {
+      "key": "designpref",
+      "type": "preprint",
+      "title": "DesignPref: Capturing Personal Preferences in Visual Design Generation",
+      "authors": [
+        "Yi-Hao Peng",
+        "Jeffrey P. Bigham",
+        "Jason Wu"
+      ],
+      "citation_year": 2025,
+      "initial_submission_date": "2025-11-25",
+      "version_read": "2511.20513v1",
+      "version_date": "2025-11-25",
+      "canonical_url": "https://arxiv.org/abs/2511.20513",
+      "version_url": "https://arxiv.org/abs/2511.20513v1",
+      "content_url_read": "https://arxiv.org/html/2511.20513v1",
+      "identity_check": {
+        "status": "passed",
+        "sources": [
+          {
+            "url": "https://huggingface.co/papers/2511.20513",
+            "kind": "Hugging Face paper index (bibliographic header, not generated summary)",
+            "matched_fields": [
+              "exact title",
+              "complete author order",
+              "date 2025-11-25",
+              "arXiv ID"
+            ]
+          }
+        ]
+      },
+      "claim_check": {
+        "status": "passed_source_support_only",
+        "supported_sentence": "DesignPref documents substantial disagreement among professional UI designers and finds that majority-aggregated judge models need not reflect an individual designer’s preferences.",
+        "supporting_passage": "We found that among trained designers, substantial levels of disagreement exist (Krippendorff’s alpha = 0.25 for binary preferences). Natural language rationales provided by these designers indicate that disagreements stem from differing perceptions of various design aspect importance and individual preferences. With DesignPref, we demonstrate that traditional majority-voting methods for training aggregated “judge” models often do not accurately reflect individual preferences.",
+        "location": "Abstract"
+      },
+      "draft_eligible": true,
+      "bibtex": {
+        "status": "retrieved_verbatim",
+        "source_url": "https://arxiv.org/bibtex/2511.20513v1",
+        "text": "@misc{peng2025designprefcapturingpersonalpreferences,\n      title={DesignPref: Capturing Personal Preferences in Visual Design Generation}, \n      author={Yi-Hao Peng and Jeffrey P. Bigham and Jason Wu},\n      year={2025},\n      eprint={2511.20513},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2511.20513}, \n}",
+        "note": "Provider BibTeX URL/eprint are unversioned; pin version_read when citing the inspected text."
+      },
+      "cautions": [
+        "The result concerns this UI-design dataset; do not generalize its agreement statistic to all art or all professional judgement.",
+        "No claim that DesignPref is the first such dataset is adopted here."
+      ]
+    },
+    {
+      "key": "venus",
+      "type": "preprint",
+      "title": "Venus: Benchmarking and Empowering Multimodal Large Language Models for Aesthetic Guidance and Cropping",
+      "authors": [
+        "Tianxiang Du",
+        "Hulingxiao He",
+        "Yuxin Peng"
+      ],
+      "citation_year": 2026,
+      "initial_submission_date": "2026-02-27",
+      "version_read": "2602.23980v1",
+      "version_date": "2026-02-27",
+      "canonical_url": "https://arxiv.org/abs/2602.23980",
+      "version_url": "https://arxiv.org/abs/2602.23980v1",
+      "content_url_read": "https://arxiv.org/pdf/2602.23980v1",
+      "identity_check": {
+        "status": "passed",
+        "sources": [
+          {
+            "url": "https://dblp.org/rec/journals/corr/abs-2602-23980.html",
+            "kind": "DBLP independent bibliographic index",
+            "matched_fields": [
+              "exact title",
+              "complete author order",
+              "year 2026",
+              "arXiv ID"
+            ]
+          },
+          {
+            "url": "https://github.com/PKU-ICST-MIPL/Venus_CVPR2026",
+            "kind": "author project repository",
+            "matched_fields": [
+              "exact title",
+              "complete author order",
+              "arXiv ID",
+              "CVPR 2026 label"
+            ]
+          }
+        ]
+      },
+      "claim_check": {
+        "status": "passed_source_support_only",
+        "supported_sentence": "Venus operationalizes photographic aesthetic guidance as identifying visual problems and offering actionable shooting or post-editing advice, rather than only assigning a score. ",
+        "supporting_passage": "AesGuide has two key features: (1) Issue Identification. Each photo is paired with professional critiques identifying aesthetic issues such as poor composition, lighting imbalance, or exposure errors. (2) Shooting Guidance. Each photo is further accompanied by actionable guidance for shooting or post-editing.",
+        "location": "Section 3, A New Dataset and Benchmark: AesGuide (PDF line-wrap hyphens removed)"
+      },
+      "draft_eligible": true,
+      "bibtex": {
+        "status": "retrieved_verbatim",
+        "source_url": "https://arxiv.org/bibtex/2602.23980v1",
+        "text": "@misc{du2026venusbenchmarkingempoweringmultimodal,\n      title={Venus: Benchmarking and Empowering Multimodal Large Language Models for Aesthetic Guidance and Cropping}, \n      author={Tianxiang Du and Hulingxiao He and Yuxin Peng},\n      year={2026},\n      eprint={2602.23980},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2602.23980}, \n}",
+        "note": "Provider BibTeX URL/eprint are unversioned; pin version_read when citing the inspected text."
+      },
+      "cautions": [
+        "AesGuide annotations combine model refinement and expert review; do not describe them as wholly unaided photographer-authored labels.",
+        "The project README warns that third-party services no longer reliably expose the stated gpt-3.5-turbo evaluation backend and its mapping is undocumented. This note does not rely on comparative performance claims.",
+        "No first-dataset or state-of-the-art claim is adopted."
+      ]
+    },
+    {
+      "key": "metabasis",
+      "type": "software",
+      "title": "metabasis: steering-vector transport between language models",
+      "authors": [
+        "Luxia"
+      ],
+      "citation_year": 2026,
+      "canonical_url": "https://github.com/LuxiaSL/metabasis",
+      "version_read": "9ea87e57c30237f8864644259d6b9214d9c5a5c4",
+      "version_date": "2026-12-02",
+      "content_url_read": "https://raw.githubusercontent.com/LuxiaSL/metabasis/9ea87e57c30237f8864644259d6b9214d9c5a5c4/README.md",
+      "identity_check": {
+        "status": "blocked_independent_confirmation",
+        "sources": [
+          {
+            "url": "https://github.com/LuxiaSL/metabasis",
+            "kind": "primary project README"
+          },
+          {
+            "url": "https://api.github.com/repos/LuxiaSL/metabasis/commits/main",
+            "kind": "same-project GitHub commit metadata, not an independent bibliographic source"
+          }
+        ],
+        "blocker": "Exact repository/title identification searches did not locate an independent index, publisher, or separate project record establishing this software citation. Related steering-transfer papers returned by search were not substituted."
+      },
+      "claim_check": {
+        "status": "passed_as_primary_source_description_only",
+        "supported_sentence": "The metabasis README describes translating steering vectors between language-model residual spaces using a rank-limited Procrustes alignment of per-model PCA coordinates.",
+        "supporting_passage": "An orthogonal rotation (with an optional isotropic scale) between the two models' PCA coordinates: one map per model. In the full residual space the map is rank-limited: directions outside the PCA spans are projected away, so it is not an invertible change of basis.",
+        "location": "README, The pipeline, step 4"
+      },
+      "draft_eligible": false,
+      "bibtex": {
+        "status": "retrieved_verbatim",
+        "source_url": "https://raw.githubusercontent.com/LuxiaSL/metabasis/9ea87e57c30237f8864644259d6b9214d9c5a5c4/README.md",
+        "text": "@software{metabasis,\n  author = {Luxia},\n  title  = {metabasis: steering-vector transport between language models},\n  url    = {https://github.com/LuxiaSL/metabasis},\n  year   = {2026}\n}"
+      },
+      "cautions": [
+        "Omit from the verified related-work bibliography under the requested independent-source requirement; retained here as a transparent blocked lead.",
+        "Author Luxia and title are exactly the README citation recommendation, not independently established authorship.",
+        "README description checked only; code, controls, performance and results artifacts were not audited or executed.",
+        "This is language-model steering transport, not evidence that visual taste or professional aesthetic preference is transferable."
+      ]
+    }
+  ],
+  "totals": {
+    "leads": 5,
+    "draft_eligible": 4,
+    "independent_identity_blocked": 1
+  },
+  "retrieval_issues": [
+    "Direct DBLP BibTeX endpoints returned an anti-bot HTML challenge, not BibTeX; official arXiv BibTeX endpoints succeeded for all four papers.",
+    "ACM full record extraction failed; Crossref publisher metadata succeeded.",
+    "Structured-visualization landing-page abstract differs from pinned v3 HTML; use pinned text for content and do not mix numerical details."
+  ]
+}

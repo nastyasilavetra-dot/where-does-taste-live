@@ -1,0 +1,5 @@
+packet,setting,layer,size_multiplier,transfer_verdict,native_learned_both,targets_rule,profile_cells_passing,native_profile_cells
+p90,original,29,1,DOES_NOT_CARRY_OVER,False,False,[],
+p91,L19x1,19,1.0,DOES_NOT_CARRY_OVER,True,False,[],"[['contrast', 'P'], ['contrast', 'T'], ['space', 'P'], ['space', 'T'], ['transitions', 'P'], ['transitions', 'T'], ['marks', 'W1'], ['marks', 'W2']]"
+p91,L19x3,19,3.0,DOES_NOT_CARRY_OVER,True,False,[],"[['contrast', 'P'], ['contrast', 'T'], ['space', 'P'], ['space', 'T'], ['transitions', 'P'], ['transitions', 'T']]"
+p91,L29x3,29,3.0,DOES_NOT_CARRY_OVER,True,False,[],"[['contrast', 'T'], ['transitions', 'P'], ['transitions', 'T']]"

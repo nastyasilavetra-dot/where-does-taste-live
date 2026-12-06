@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "figures": [
+    {
+      "id": "F2R",
+      "height": 1066,
+      "outside": [],
+      "overlaps": []
+    },
+    {
+      "id": "O1",
+      "height": 1066,
+      "outside": [],
+      "overlaps": []
+    },
+    {
+      "id": "O2",
+      "height": 1066,
+      "outside": [],
+      "overlaps": []
+    }
+  ],
+  "external_services": false,
+  "renderer": "Existing local Chrome; loopback HTML only",
+  "pdf": "wdtl-figures-review.pdf",
+  "png_previews": 3
+}

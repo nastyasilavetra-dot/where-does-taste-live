@@ -1,0 +1,31 @@
+{
+  "calibration_forwards": 6120,
+  "calibration_settings": 510,
+  "checked_reference_scalars": 37800,
+  "execution": "CPU, standard library, no network/credentials/inference/archive reads",
+  "groups_recomputed": [
+    "p72",
+    "p77",
+    "p79",
+    "p80",
+    "p81",
+    "p83",
+    "p84",
+    "p85",
+    "p86",
+    "p87",
+    "p88",
+    "p89",
+    "p90",
+    "p91",
+    "p92",
+    "p93",
+    "p94"
+  ],
+  "retained_only": "Vector cosines, generic-text map fits and unrelated exploratory diagnostics",
+  "source_files_checked_unchanged_at_export": 105,
+  "status": "PASS",
+  "tolerance": 1e-10,
+  "unique_score_records": 25128,
+  "unique_score_series": 52
+}

@@ -1,0 +1,8 @@
+F2R · Base and post-trained choices, with the comparisons visible
+Bare, anonymous comparisons for all 18 within-quartet pairs and all 12 checkpoints. Each cell gives the probability assigned to the left-named artwork in that row, expressed as a percentage. Values above 50 favour the left ID; values below 50 favour the right ID. Adjacent columns compare Base and Post within each model family. Probabilities use the paired-logit content measure, sigmoid((ABmargin−BAmargin)/2), combining both display orders.
+
+O1 · Open-weight baseline distances, grouped by family
+Baseline distances among all 12 open checkpoints, grouped by family with adjacent Base/Post entries. Each cell gives the mean absolute difference over 18 anonymous artwork-pair probabilities, in percentage points. Smaller values indicate more similar profiles. The matrix is symmetric, with a zero diagonal and a fixed 0–60 pp colour scale. Column numbers follow the row roster; lines separate the Gemma, Qwen, Mistral and Llama groups.
+
+O2 · What the open checkpoints prefer within each quartet
+Artwork preference profiles under bare, anonymous prompts. Each score is the mean order-adjusted probability of choosing that artwork against the other three members of its quartet, with equal opponent weights. Darker cells indicate higher mean probabilities. Rows place Base and Post adjacent within family. Stable pairs count comparisons with the same winner under both display orders; Order gap gives the median absolute AB–BA probability difference in percentage points.

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "pdf": "wdtl-figures-review.pdf",
+  "pages": 8,
+  "expected_figure_order": ["F1", "F2", "F3", "F4", "F5", "F6", "S1", "S2"],
+  "complete_extracted_captions": 8,
+  "browser_url_footer_present": false,
+  "source_previews_inspected": 8,
+  "actual_pdf_contact_sheet_pages_inspected": 8,
+  "repaired_pdf_pages_reinspected_at_full_size": ["F5", "F6"],
+  "outside_svg_text": 0,
+  "overlapping_svg_text_pairs": 0,
+  "review_status": "AWAITING_NASTYA_REVIEW"
+}

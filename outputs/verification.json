@@ -1,0 +1,61 @@
+{
+  "api_accepted_choices": 25920,
+  "api_models": 8,
+  "api_unordered_comparisons": 28,
+  "contexts": 1584,
+  "execution": "Python standard library; CPU; no network, credentials, inference or archive access",
+  "intervention_status": "Headline intervention/transport outcomes recomputed from saved scores; auxiliary vector/map diagnostics retained only",
+  "intervention_verification": {
+    "calibration_forwards": 6120,
+    "calibration_settings": 510,
+    "checked_reference_scalars": 37800,
+    "execution": "CPU, standard library, no network/credentials/inference/archive reads",
+    "groups_recomputed": [
+      "p72",
+      "p77",
+      "p79",
+      "p80",
+      "p81",
+      "p83",
+      "p84",
+      "p85",
+      "p86",
+      "p87",
+      "p88",
+      "p89",
+      "p90",
+      "p91",
+      "p92",
+      "p93",
+      "p94"
+    ],
+    "retained_only": "Vector cosines, generic-text map fits and unrelated exploratory diagnostics",
+    "source_files_checked_unchanged_at_export": 105,
+    "status": "PASS",
+    "tolerance": 1e-10,
+    "unique_score_records": 25128,
+    "unique_score_series": 52
+  },
+  "new_reductions": [
+    "native base/post paired geometry",
+    "all 28 API bare model-pair comparisons"
+  ],
+  "open_matched_pairs": 6,
+  "open_models": 12,
+  "open_observations": 4896,
+  "reference_checks": {
+    "api_artwork_rows": 1728,
+    "api_bare_attribution_rows": 24,
+    "api_orientation_rows": 144,
+    "api_persona_rows": 120,
+    "excluded_historical_fields": "bootstrap intervals and historical non-primary direction counts are retained, not recomputed",
+    "historical_open_models": 8,
+    "historical_persona_rows": 40,
+    "historical_primary_probabilities": 864,
+    "native_profile_condition_cells_full_and_excluded": 144,
+    "retained_API_similarity_oracles": 14,
+    "tolerance": 1e-10
+  },
+  "source_files_checked_unchanged_at_export": 79,
+  "status": "PASS"
+}

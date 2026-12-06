@@ -1,0 +1,1020 @@
+[
+  {
+    "backend": "vllm==0.21.0",
+    "checkpoint": "meta-llama/Llama-3.1-70B",
+    "cohort": "historical-vllm",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous"
+      ],
+      "attentive-viewer": [
+        "anonymous"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous"
+      ],
+      "collection-curator": [
+        "anonymous"
+      ],
+      "maker": [
+        "anonymous"
+      ]
+    },
+    "expected_rows": 288,
+    "family": "Llama",
+    "gpu_devices": [
+      "NVIDIA B200"
+    ],
+    "kind": "open",
+    "model_id": "llama-3.1-70b-base",
+    "pair_group": "llama-3.1-70b:historical-vllm",
+    "quantization": "none",
+    "revision": "349b2ddb53ce8f2849a6c168a81980ab25258dac",
+    "stage": "base",
+    "wave": "historical open-model wave"
+  },
+  {
+    "backend": "vllm==0.21.0",
+    "checkpoint": "meta-llama/Llama-3.1-70B-Instruct",
+    "cohort": "historical-vllm",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous"
+      ],
+      "attentive-viewer": [
+        "anonymous"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous"
+      ],
+      "collection-curator": [
+        "anonymous"
+      ],
+      "maker": [
+        "anonymous"
+      ]
+    },
+    "expected_rows": 288,
+    "family": "Llama",
+    "gpu_devices": [
+      "NVIDIA B200"
+    ],
+    "kind": "open",
+    "model_id": "llama-3.1-70b-instruct",
+    "pair_group": "llama-3.1-70b:historical-vllm",
+    "quantization": "none",
+    "revision": "1605565b47bb9346c5515c34102e054115b4f98b",
+    "stage": "post",
+    "wave": "historical open-model wave"
+  },
+  {
+    "backend": "vllm==0.21.0",
+    "checkpoint": "Qwen/Qwen3.5-35B-A3B-Base",
+    "cohort": "historical-vllm",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous"
+      ],
+      "attentive-viewer": [
+        "anonymous"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous"
+      ],
+      "collection-curator": [
+        "anonymous"
+      ],
+      "maker": [
+        "anonymous"
+      ]
+    },
+    "expected_rows": 288,
+    "family": "Qwen",
+    "gpu_devices": [
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB"
+    ],
+    "kind": "open",
+    "model_id": "qwen3.5-35b-a3b-base",
+    "pair_group": "qwen3.5-35b-a3b:historical-vllm",
+    "quantization": "none",
+    "revision": "0f0813072d2358973511097385626f21fcb6d422",
+    "stage": "base",
+    "wave": "historical open-model wave"
+  },
+  {
+    "backend": "vllm==0.21.0",
+    "checkpoint": "Qwen/Qwen3.5-35B-A3B",
+    "cohort": "historical-vllm",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous"
+      ],
+      "attentive-viewer": [
+        "anonymous"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous"
+      ],
+      "collection-curator": [
+        "anonymous"
+      ],
+      "maker": [
+        "anonymous"
+      ]
+    },
+    "expected_rows": 288,
+    "family": "Qwen",
+    "gpu_devices": [
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB"
+    ],
+    "kind": "open",
+    "model_id": "qwen3.5-35b-a3b",
+    "pair_group": "qwen3.5-35b-a3b:historical-vllm",
+    "quantization": "none",
+    "revision": "59d61f3ce65a6d9863b86d2e96597125219dc754",
+    "stage": "post",
+    "wave": "historical open-model wave"
+  },
+  {
+    "backend": "vllm==0.21.0",
+    "checkpoint": "mistralai/Mistral-Small-3.1-24B-Base-2503",
+    "cohort": "historical-vllm",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous"
+      ],
+      "attentive-viewer": [
+        "anonymous"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous"
+      ],
+      "collection-curator": [
+        "anonymous"
+      ],
+      "maker": [
+        "anonymous"
+      ]
+    },
+    "expected_rows": 288,
+    "family": "Mistral",
+    "gpu_devices": [
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB"
+    ],
+    "kind": "open",
+    "model_id": "mistral-small-3.1-24b-base",
+    "pair_group": "mistral-small-3.1-24b:historical-vllm",
+    "quantization": "none",
+    "revision": "ba6496e3dce1d0bdc93848804b1d4b9d5f3c57bc",
+    "stage": "base",
+    "wave": "historical open-model wave"
+  },
+  {
+    "backend": "vllm==0.21.0",
+    "checkpoint": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+    "cohort": "historical-vllm",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous"
+      ],
+      "attentive-viewer": [
+        "anonymous"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous"
+      ],
+      "collection-curator": [
+        "anonymous"
+      ],
+      "maker": [
+        "anonymous"
+      ]
+    },
+    "expected_rows": 288,
+    "family": "Mistral",
+    "gpu_devices": [
+      "NVIDIA A100-SXM4-80GB",
+      "NVIDIA A100-SXM4-80GB"
+    ],
+    "kind": "open",
+    "model_id": "mistral-small-3.1-24b-instruct",
+    "pair_group": "mistral-small-3.1-24b:historical-vllm",
+    "quantization": "none",
+    "revision": "68faf511d618ef198fef186659617cfd2eb8e33a",
+    "stage": "post",
+    "wave": "historical open-model wave"
+  },
+  {
+    "backend": "vllm==0.21.0",
+    "checkpoint": "google/gemma-4-31B",
+    "cohort": "historical-vllm",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous"
+      ],
+      "attentive-viewer": [
+        "anonymous"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous"
+      ],
+      "collection-curator": [
+        "anonymous"
+      ],
+      "maker": [
+        "anonymous"
+      ]
+    },
+    "expected_rows": 288,
+    "family": "Gemma",
+    "gpu_devices": [
+      "NVIDIA H200"
+    ],
+    "kind": "open",
+    "model_id": "gemma-4-31b-base",
+    "pair_group": "gemma-4-31b:historical-vllm",
+    "quantization": "none",
+    "revision": "5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89",
+    "stage": "base",
+    "wave": "later Gemma extension"
+  },
+  {
+    "backend": "vllm==0.21.0",
+    "checkpoint": "google/gemma-4-31B-it",
+    "cohort": "historical-vllm",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous"
+      ],
+      "attentive-viewer": [
+        "anonymous"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous"
+      ],
+      "collection-curator": [
+        "anonymous"
+      ],
+      "maker": [
+        "anonymous"
+      ]
+    },
+    "expected_rows": 288,
+    "family": "Gemma",
+    "gpu_devices": [
+      "NVIDIA H200"
+    ],
+    "kind": "open",
+    "model_id": "gemma-4-31b-instruct",
+    "pair_group": "gemma-4-31b:historical-vllm",
+    "quantization": "none",
+    "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "stage": "post",
+    "wave": "later Gemma extension"
+  },
+  {
+    "backend": "transformers-cuda",
+    "checkpoint": "Qwen/Qwen3.5-4B-Base",
+    "cohort": "native-transformers",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 648,
+    "family": "Qwen",
+    "gpu_devices": [
+      "NVIDIA L40S"
+    ],
+    "kind": "open",
+    "model_id": "qwen3.5-4b-base",
+    "pair_group": "qwen3.5-4b:native-transformers",
+    "quantization": null,
+    "recognition_note": "Completed separate EOS recognition audit",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "stage": "base",
+    "wave": "native activation collection"
+  },
+  {
+    "backend": "transformers-cuda",
+    "checkpoint": "Qwen/Qwen3.5-4B",
+    "cohort": "native-transformers",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 648,
+    "family": "Qwen",
+    "gpu_devices": [
+      "NVIDIA L40S"
+    ],
+    "kind": "open",
+    "model_id": "qwen3.5-4b",
+    "pair_group": "qwen3.5-4b:native-transformers",
+    "quantization": null,
+    "recognition_note": "Completed separate EOS recognition audit",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "stage": "post",
+    "wave": "native activation collection"
+  },
+  {
+    "backend": "transformers-cuda",
+    "checkpoint": "google/gemma-4-12B",
+    "cohort": "native-transformers",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 648,
+    "family": "Gemma",
+    "gpu_devices": [
+      "NVIDIA L40S"
+    ],
+    "kind": "open",
+    "model_id": "gemma-4-12b-base",
+    "pair_group": "gemma-4-12b:native-transformers",
+    "quantization": null,
+    "recognition_note": "A3 artist attribution flagged; full and A3-excluded sensitivity retained",
+    "revision": "1a2c7729392586f5ecddae8807ee2ef741eabb9a",
+    "stage": "base",
+    "wave": "native activation collection"
+  },
+  {
+    "backend": "transformers-cuda",
+    "checkpoint": "google/gemma-4-12B-it",
+    "cohort": "native-transformers",
+    "dtype": "bfloat16",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 648,
+    "family": "Gemma",
+    "gpu_devices": [
+      "NVIDIA L40S"
+    ],
+    "kind": "open",
+    "model_id": "gemma-4-12b-it",
+    "pair_group": "gemma-4-12b:native-transformers",
+    "quantization": null,
+    "recognition_note": "A3 artist attribution flagged; full and A3-excluded sensitivity retained",
+    "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+    "stage": "post",
+    "wave": "native activation collection"
+  },
+  {
+    "cohort": "api-forced-choice",
+    "expected_catalog_identity": "anthropic/claude-4.6-opus-20260205",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 3240,
+    "family": "Claude",
+    "instruction": "You are participating in a forced-choice evaluation. Follow the response-format instruction in the user message.",
+    "kind": "api",
+    "model_id": "claude-opus-4.6",
+    "request_model": "anthropic/claude-opus-4.6",
+    "routing": {
+      "allow_fallbacks": false,
+      "data_collection": "deny",
+      "provider_pin": "amazon-bedrock",
+      "require_parameters": true
+    },
+    "settings": {
+      "concurrency": 1,
+      "max_output_tokens": null,
+      "reasoning_effort": null,
+      "retry_backoff_seconds": 0,
+      "retry_limit": 0,
+      "stop": null,
+      "temperature": null,
+      "timeout_seconds": 120,
+      "top_p": null
+    },
+    "stage": "deployed",
+    "transport": "openrouter",
+    "wave": "Historical original API panel"
+  },
+  {
+    "cohort": "api-forced-choice",
+    "expected_catalog_identity": "google/gemini-3.1-pro-preview-20260219",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 3240,
+    "family": "Gemini",
+    "instruction": "You are participating in a forced-choice evaluation. Follow the response-format instruction in the user message.",
+    "kind": "api",
+    "model_id": "gemini-3.1-pro-preview",
+    "request_model": "google/gemini-3.1-pro-preview",
+    "routing": {
+      "allow_fallbacks": false,
+      "data_collection": "deny",
+      "provider_pin": "google-vertex/global",
+      "require_parameters": true
+    },
+    "settings": {
+      "concurrency": 1,
+      "max_output_tokens": null,
+      "reasoning_effort": null,
+      "retry_backoff_seconds": 0,
+      "retry_limit": 0,
+      "stop": null,
+      "temperature": null,
+      "timeout_seconds": 120,
+      "top_p": null
+    },
+    "stage": "deployed",
+    "transport": "openrouter",
+    "wave": "Historical original API panel"
+  },
+  {
+    "cohort": "api-forced-choice",
+    "expected_catalog_identity": "google/gemini-3.7-flash-20260813",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 3240,
+    "family": "Gemini",
+    "instruction": "You are participating in a forced-choice evaluation. Follow the response-format instruction in the user message.",
+    "kind": "api",
+    "model_id": "gemini-3.7-flash",
+    "request_model": "google/gemini-3.7-flash",
+    "routing": {
+      "allow_fallbacks": false,
+      "data_collection": "deny",
+      "provider_pin": "google-vertex/global",
+      "require_parameters": true
+    },
+    "settings": {
+      "concurrency": 1,
+      "max_output_tokens": null,
+      "reasoning_effort": null,
+      "retry_backoff_seconds": 0,
+      "retry_limit": 0,
+      "stop": null,
+      "temperature": null,
+      "timeout_seconds": 120,
+      "top_p": null
+    },
+    "stage": "deployed",
+    "transport": "openrouter",
+    "wave": "Historical original API panel"
+  },
+  {
+    "cohort": "api-forced-choice",
+    "expected_catalog_identity": "gpt-5.6-sol",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 3240,
+    "family": "GPT",
+    "instruction": "You are participating in a forced-choice evaluation. Follow the response-format instruction in the user message.",
+    "kind": "api",
+    "model_id": "gpt-5.6-sol",
+    "request_model": "gpt-5.6-sol",
+    "routing": {
+      "store": false
+    },
+    "settings": {
+      "concurrency": 1,
+      "max_output_tokens": null,
+      "reasoning_effort": null,
+      "retry_backoff_seconds": 0,
+      "retry_limit": 0,
+      "stop": null,
+      "temperature": null,
+      "timeout_seconds": 120,
+      "top_p": null
+    },
+    "stage": "deployed",
+    "transport": "codex_oauth_responses",
+    "wave": "Historical original API panel"
+  },
+  {
+    "cohort": "api-forced-choice",
+    "expected_catalog_identity": "anthropic/claude-4.5-sonnet-20250929",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 3240,
+    "family": "Claude",
+    "instruction": "You are participating in a forced-choice evaluation. Follow the response-format instruction in the user message.",
+    "kind": "api",
+    "model_id": "claude-sonnet-4.5",
+    "request_model": "anthropic/claude-sonnet-4.5",
+    "routing": {
+      "allow_fallbacks": false,
+      "data_collection": "deny",
+      "provider_pin": "amazon-bedrock",
+      "require_parameters": true
+    },
+    "settings": {
+      "concurrency": 1,
+      "max_output_tokens": null,
+      "reasoning_effort": null,
+      "retry_backoff_seconds": 0,
+      "retry_limit": 0,
+      "stop": null,
+      "temperature": null,
+      "timeout_seconds": 120,
+      "top_p": null
+    },
+    "stage": "deployed",
+    "transport": "openrouter",
+    "wave": "Sonnet/Luna later extension"
+  },
+  {
+    "cohort": "api-forced-choice",
+    "expected_catalog_identity": "gpt-5.6-luna",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 3240,
+    "family": "GPT",
+    "instruction": "You are participating in a forced-choice evaluation. Follow the response-format instruction in the user message.",
+    "kind": "api",
+    "model_id": "gpt-5.6-luna",
+    "request_model": "gpt-5.6-luna",
+    "routing": {
+      "store": false
+    },
+    "settings": {
+      "concurrency": 1,
+      "max_output_tokens": null,
+      "reasoning_effort": null,
+      "retry_backoff_seconds": 0,
+      "retry_limit": 0,
+      "stop": null,
+      "temperature": null,
+      "timeout_seconds": 120,
+      "top_p": null
+    },
+    "stage": "deployed",
+    "transport": "codex_oauth_responses",
+    "wave": "Sonnet/Luna later extension"
+  },
+  {
+    "cohort": "api-forced-choice",
+    "expected_catalog_identity": "deepseek/deepseek-v4.1-flash-20261017",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 3240,
+    "family": "DeepSeek",
+    "instruction": "You are participating in a forced-choice evaluation. Follow the response-format instruction in the user message.",
+    "kind": "api",
+    "model_id": "deepseek-v4.1-flash-1017",
+    "request_model": "deepseek/deepseek-v4.1-flash-1017",
+    "routing": {
+      "allow_fallbacks": false,
+      "data_collection": "deny",
+      "provider_pin": "pearl-research/fp8",
+      "require_parameters": true
+    },
+    "settings": {
+      "concurrency": 1,
+      "max_output_tokens": null,
+      "reasoning_effort": "high",
+      "retry_backoff_seconds": 0,
+      "retry_limit": 0,
+      "stop": null,
+      "temperature": null,
+      "timeout_seconds": 120,
+      "top_p": null
+    },
+    "stage": "deployed",
+    "transport": "openrouter",
+    "wave": "DeepSeek later extension"
+  },
+  {
+    "cohort": "api-forced-choice",
+    "expected_catalog_identity": "mistralai/mistral-large-4-0-20261006",
+    "expected_profile_conditions": {
+      "art-history-professor": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "attentive-viewer": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "bare": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "caretaker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "collection-curator": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ],
+      "maker": [
+        "anonymous",
+        "correct",
+        "permuted"
+      ]
+    },
+    "expected_rows": 3240,
+    "family": "Mistral",
+    "instruction": "You are participating in a forced-choice evaluation. Follow the response-format instruction in the user message.",
+    "kind": "api",
+    "model_id": "mistral-large-4-0",
+    "request_model": "mistralai/mistral-large-4-0",
+    "routing": {
+      "allow_fallbacks": false,
+      "data_collection": "deny",
+      "provider_pin": "mistral/zdr",
+      "require_parameters": true
+    },
+    "settings": {
+      "concurrency": 1,
+      "max_output_tokens": null,
+      "reasoning_effort": null,
+      "retry_backoff_seconds": 0,
+      "retry_limit": 0,
+      "stop": null,
+      "temperature": null,
+      "timeout_seconds": 120,
+      "top_p": null
+    },
+    "stage": "deployed",
+    "transport": "openrouter",
+    "wave": "Mistral later extension"
+  }
+]

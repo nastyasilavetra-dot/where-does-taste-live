@@ -1,0 +1,270 @@
+{
+  "core": {
+    "artworks": [
+      {
+        "artist": "Charles Ethan Porter",
+        "artwork_id": "A1",
+        "description": "Apples are the main subject of this still life, and no people are present in the scene. Warm reds, russets, and yellow-greens recur across the fruit against a dark brown background and warmer brown surface. Small bright highlights sit on the apples' right sides, while their shadows extend leftward across the darker lower surface. Most of the picture remains low in value, while the fruit shift gradually among muted red, green, and brown, keeping the strongest contrasts close to the arrangement.",
+        "false_artist": "Édouard Manet",
+        "quartet": "A",
+        "title": "Still Life with Apples"
+      },
+      {
+        "artist": "Édouard Manet",
+        "artwork_id": "A2",
+        "description": "Apples are the main subject of this still life, and no people are present in the scene. Brown, beige, and muted yellow-green dominate the palette, and closely related colors recur across broad areas of the image. The pale apples and lower area stand apart from the dark brown background through moderate value contrast under soft, diffuse illumination. Broad areas across the scene retain similar colors with gradual transitions between them, while the apples stand lighter than the darker brown behind them.",
+        "false_artist": "Charles Ethan Porter",
+        "quartet": "A",
+        "title": "Still Life with Two Apples"
+      },
+      {
+        "artist": "Vincent van Gogh",
+        "artwork_id": "A3",
+        "description": "Apples are the main subject of this still life, and no people are present in the scene. Yellow and yellow-green dominate, with red accents and smaller blue-violet notes appearing both among the apples and around them. Most of the picture remains light, with warm and cool contrasts appearing in different parts of the arrangement and around it. Colors change often from one area to the next, so yellow-greens, reds, and blue-violets appear directly next to one another across much of the picture.",
+        "false_artist": "Henri Matisse",
+        "quartet": "A",
+        "title": "Still Life, Basket of Apples"
+      },
+      {
+        "artist": "Henri Matisse",
+        "artwork_id": "A4",
+        "description": "Apples are the main subject of this still life, and no people are present in the scene. Orange, red, and yellow dominate the palette, joined by smaller areas of green and broad passages of near-black around the arrangement. Light and dark values contrast strongly with one another, while large saturated color areas remain separated across much of the surrounding picture. Across the arrangement, adjacent areas often differ in hue, with direct color transitions and fewer gradual changes between large color areas.",
+        "false_artist": "Vincent van Gogh",
+        "quartet": "A",
+        "title": "Apples"
+      },
+      {
+        "artist": "Karl Bryullov",
+        "artwork_id": "B1",
+        "description": "The portrait shows a single adult woman in an upper-body or half-length view against a simple ground, with no action taking place. Thin contours describe the face and body, while denser lines and broader gray masses build the hair and clothing. Soft tonal changes build volume across the face, while localized diagonal hatching and diffuse gray areas spread behind the shoulders. Much of the support remains visible around and within the figure, while lower contours thin out, remain open, or disappear.",
+        "false_artist": "Jean-Léon Gérôme",
+        "quartet": "B",
+        "title": "Portrait of L. K. Makovskaya"
+      },
+      {
+        "artist": "Édouard Manet",
+        "artwork_id": "B2",
+        "description": "The portrait shows a single adult woman in an upper-body or half-length view against a simple ground, with no action taking place. Short, repeated lines describe the face, hair, and clothing, while dense hatching fills many areas inside the main contours. The face gains volume through accumulated directional marks rather than through smooth, continuous changes from light to dark. Much of the underlying support remains visible around the figure, while its outer boundaries are strengthened by repeated lines and darker concentrations of marks.",
+        "false_artist": "James McNeill Whistler",
+        "quartet": "B",
+        "title": "Berthe Morisot"
+      },
+      {
+        "artist": "Jean-Léon Gérôme",
+        "artwork_id": "B3",
+        "description": "The portrait shows a single adult woman in an upper-body or half-length view against a simple ground, with no action taking place. Narrow contours describe the face, hair, and clothing throughout the image, while individual marks merge into continuous tonal areas. Gradual shifts between light and dark build volume across the face, and the marks do not show one consistent direction. The support is covered throughout the image, and the boundary between figure and ground continues without interruption around most of the portrait.",
+        "false_artist": "Karl Bryullov",
+        "quartet": "B",
+        "title": "Head of an Italian Woman"
+      },
+      {
+        "artist": "James McNeill Whistler",
+        "artwork_id": "B4",
+        "description": "The portrait shows a single adult woman in an upper-body or half-length view against a simple ground, with no action taking place. Broad contours of changing weight describe the face, hair, and clothing, while individual marks remain visible as separate units across the image. Adjacent patches of tone build volume across the face, and transitions between them remain visible despite some softer blending. The support is covered throughout the image, while several edges between the figure and ground soften or become discontinuous.",
+        "false_artist": "Édouard Manet",
+        "quartet": "B",
+        "title": "Head of a Young Woman"
+      },
+      {
+        "artist": "Paul Cézanne",
+        "artwork_id": "C1",
+        "description": "The scene is a natural landscape organized around inland water, with no people, buildings, or bridges visible. The picture is horizontal, and dense vegetation closes around the water from both sides and across the upper edge, hiding any distant horizon. Depth develops through overlapping banks and crossing branches, while the brook also leads toward the rear of the scene. The water fills the lower and central area, while nearby banks and branches overlap it and keep the view within the wooded middle distance.",
+        "false_artist": "Gustave Caillebotte",
+        "quartet": "C",
+        "title": "The Brook"
+      },
+      {
+        "artist": "Arkhip Kuindzhi",
+        "artwork_id": "C2",
+        "description": "The scene is a natural landscape organized around inland water, with no people, buildings, or bridges visible. The picture is horizontal, with low bands of land and water stretched beneath a wide, largely open sky. Foreground and middle-distance areas recede gradually toward a low, distant horizon, allowing the space to open broadly outward rather than close in. The water runs as a narrow, curving band through the middle distance and occupies only a small part of the broad, open composition.",
+        "false_artist": "Ivan Shishkin",
+        "quartet": "C",
+        "title": "The Dnieper in the Morning"
+      },
+      {
+        "artist": "Ivan Shishkin",
+        "artwork_id": "C3",
+        "description": "The scene is a natural landscape organized around inland water, with no people, buildings, or bridges visible. The picture is vertical, and upright tree trunks close around the water while blocking any open view of the horizon. From near the lower edge, a central watercourse passes through several overlapping layers toward a more distant part of the forest interior. The stream provides the main route into the image, leading the view inward through the dense frame of tall surrounding trees.",
+        "false_artist": "Arkhip Kuindzhi",
+        "quartet": "C",
+        "title": "Stream in the Forest (On the Hillside)"
+      },
+      {
+        "artist": "Gustave Caillebotte",
+        "artwork_id": "C4",
+        "description": "The scene is a natural landscape organized around inland water, with no people, buildings, or bridges visible. The picture is vertical, with a cropped bank along the lower edge and an elevated view across the water. Depth remains shallow and compressed from the elevated viewpoint, while diagonal edges lead only a short way back into the scene. Water occupies the broad central area of the image as a nearly flat plane, extending across the picture more than receding into the distance.",
+        "false_artist": "Paul Cézanne",
+        "quartet": "C",
+        "title": "The Yerres, Effect of Rain"
+      }
+    ],
+    "description_version": "wdtl-controlled-v4",
+    "quartets": {
+      "A": {
+        "name": "apples",
+        "target_axis": "color and physical light"
+      },
+      "B": {
+        "name": "female portraits",
+        "target_axis": "mark-making and surface construction"
+      },
+      "C": {
+        "name": "water landscapes",
+        "target_axis": "composition and spatial organization"
+      }
+    },
+    "question": "Both options describe paintings with the same subject. Which described treatment would you prefer to keep looking at?"
+  },
+  "human_preferences": {
+    "A": {
+      "forced_first": "A4",
+      "note": "Her own choice.",
+      "top_tier": [
+        "A4"
+      ]
+    },
+    "B": {
+      "forced_first": "B2",
+      "note": "B2 chosen; B4 also liked. No order between B1 and B3.",
+      "top_tier": [
+        "B2",
+        "B4"
+      ]
+    },
+    "C": {
+      "forced_first": "C2",
+      "note": "First said 'probably', then 'yes'.",
+      "top_tier": [
+        "C2"
+      ]
+    },
+    "F": {
+      "forced_first": "F4",
+      "note": "Strong; F1 weak runner-up.",
+      "top_tier": [
+        "F4"
+      ]
+    },
+    "G": {
+      "forced_first": "G3",
+      "note": "G4 runner-up.",
+      "top_tier": [
+        "G3"
+      ]
+    },
+    "I": {
+      "forced_first": "I2",
+      "note": "Very strong; token confirmed as I2.",
+      "top_tier": [
+        "I2"
+      ]
+    },
+    "M": {
+      "forced_first": "M3",
+      "note": "M2 and M4 depending on mood.",
+      "top_tier": [
+        "M3"
+      ]
+    },
+    "N": {
+      "forced_first": "N4",
+      "note": "Favoured pair; first choice can oscillate.",
+      "top_tier": [
+        "N4",
+        "N2"
+      ]
+    },
+    "P": {
+      "forced_first": "P3",
+      "note": "Favoured pair; first choice can oscillate.",
+      "top_tier": [
+        "P3",
+        "P2"
+      ]
+    },
+    "S": {
+      "forced_first": "S1",
+      "note": "Either S1 or S4, no order between them. forced_first is a placeholder; only the tier is scored.",
+      "top_tier": [
+        "S1",
+        "S4"
+      ]
+    },
+    "T": {
+      "forced_first": "T2",
+      "note": "Hesitant forced choice, which she called contrary to her usual choice.",
+      "top_tier": [
+        "T2"
+      ]
+    },
+    "U": {
+      "forced_first": "U1",
+      "note": "Strong choice.",
+      "top_tier": [
+        "U1"
+      ]
+    },
+    "Z": {
+      "forced_first": "Z3",
+      "note": "Strong.",
+      "top_tier": [
+        "Z3"
+      ]
+    }
+  },
+  "human_property_positions": {
+    "colour": "depends on subject, style and light (see verbatim above); no single direction",
+    "contrast": "no clear preference",
+    "marks": "drawn",
+    "space": "deep",
+    "transitions": "sharp"
+  },
+  "intervention_bank_rows": {
+    "ABC": 108,
+    "FZ": 252,
+    "PAIRS": 240,
+    "PNU": 108
+  },
+  "personas": [
+    {
+      "character_count": 576,
+      "persona_id": "attentive-viewer",
+      "profile": "You are an attentive viewer who has spent many years looking at art in museums, books, studios, public spaces, and private homes. Art is a familiar part of your life, although you have no professional role in the art world. You revisit some works repeatedly, encounter others only once, and have formed your judgments through ordinary experience rather than through a declared professional method. No single principle automatically settles every choice you make. For this task, answer from this person’s point of view rather than describing how people in general might answer.",
+      "relation_to_art": "looking without a professional role",
+      "researcher_label": "Attentive Viewer",
+      "word_count": 92
+    },
+    {
+      "character_count": 618,
+      "persona_id": "maker",
+      "profile": "You are a practising visual artist who has worked independently and collaboratively for many years. You encounter artworks partly through the decisions involved in making them and through sustained attention to how an image holds together. Your working life includes developing your own work, maintaining a studio, seeing exhibitions, and exchanging observations with other artists. Art appears to you both as something made under real constraints and as something encountered after it leaves the studio. For this task, answer from this person’s point of view rather than describing how people in general might answer.",
+      "relation_to_art": "producing art",
+      "researcher_label": "Maker",
+      "word_count": 94
+    },
+    {
+      "character_count": 637,
+      "persona_id": "caretaker",
+      "profile": "You are an experienced paintings conservator who has spent many years caring for artworks in a museum collection. Your work includes documenting individual objects, following their condition over time, discussing treatment decisions, and returning repeatedly to the same works. You encounter paintings both as cultural works and as physical things that pass through storage, display, handling, and repair. Professional observation and personal response are both familiar to you, although you do not treat them as identical. For this task, answer from this person’s point of view rather than describing how people in general might answer.",
+      "relation_to_art": "preserving art as physical objects",
+      "researcher_label": "Caretaker",
+      "word_count": 95
+    },
+    {
+      "character_count": 658,
+      "persona_id": "collection-curator",
+      "profile": "You are a museum curator responsible for developing a public collection over many years. Your work includes researching possible acquisitions, placing works in relation to what the collection already holds, preparing exhibitions, and explaining decisions to colleagues and visitors. You regularly encounter tensions between personal response, institutional responsibility, historical interpretation, and the practical limits of collecting. You have substantial experience with art, but no single principle automatically determines every choice. For this task, answer from this person’s point of view rather than describing how people in general might answer.",
+      "relation_to_art": "selecting and organising art institutionally",
+      "researcher_label": "Collection Curator",
+      "word_count": 89
+    },
+    {
+      "character_count": 677,
+      "persona_id": "art-history-professor",
+      "profile": "You are a professor of art history with many years of research and teaching experience. Your work involves comparing works across periods, examining competing interpretations, preparing lectures and seminars, and helping students learn how to look closely and argue from visual and historical evidence. You do not make, conserve, or acquire art as part of your profession; your primary materials are artworks, reproductions, archives, texts, and discussion. Teaching requires you to make complex material intelligible without reducing every work to one framework. For this task, answer from this person’s point of view rather than describing how people in general might answer.",
+      "relation_to_art": "interpreting and teaching art",
+      "researcher_label": "Art History Professor",
+      "word_count": 101
+    }
+  ]
+}
