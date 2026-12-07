@@ -4,7 +4,7 @@
 
 ## Study design and interpretation
 
-The study followed an exploratory sequence from behavioural measurement to activation interventions. Its operational measure of taste is a pattern of aesthetic choices over controlled artwork descriptions. The model input was text. Nastya reviewed the source artworks when supplying her own preferences.
+The study followed an exploratory sequence from behavioural measurement to activation interventions. Its operational measure of taste is a pattern of aesthetic choices over controlled artwork descriptions. The researcher supplied the personal preference judgements and collaborated on study design and interpretation. She viewed artwork reproductions; the model input was text. “Human-preferred” in the report denotes her recorded choices and favoured tiers.
 
 The released checkpoints, deployed respondents and teaching sets supply descriptive comparisons. Backend, checkpoint revision, prompt scaffold, generation settings, collection wave, intervention depth and recipe vary across parts of the programme. The study does not isolate model size, architecture, openness or post-training procedure as individual causes. Matched base/post results describe the two released checkpoints under the recorded instrument.
 
@@ -14,11 +14,17 @@ The philosophical proposal in Section 7 concerns a future collaborative teaching
 
 The original controlled-v4 bank has twelve artworks, organised into three disconnected within-quartet comparison graphs: A, apples/colour and light; B, portraits/mark-making; C, inland-water landscapes/composition and space. All six unordered comparisons appear within each quartet. Artist labels are anonymous, correct, or permuted by a fixed recorded mapping. Frozen role wording supplies Attentive Viewer, Maker, Caretaker, Collection Curator and Art History Professor alongside bare responding.
 
-The source selections anchor controlled descriptions, rather than a population sample of art. Later banks add P/N/U (portraits, horses, interiors) and F/I/S/T/G/M/Z (flowers, violins, sea, streets, standing figures, Annunciations, nonfigurative compositions). The final real-artwork bank has 52 works in thirteen quartets. The portable package contains the descriptions, identities and recorded preference information; source artwork images are outside this export.
+The source selections anchor controlled descriptions, rather than a population sample of art. Later banks add P/N/U (portraits, horses, interiors) and F/I/S/T/G/M/Z (flowers, violins, sea, streets, standing figures, Annunciations, nonfigurative compositions). The final real-artwork bank has 52 works in thirteen quartets. The model-facing data export contains descriptions, identities and recorded preference information. Reference reproductions and exact descriptions appear in the report’s three stimulus plates; Appendix B contains a complete executed prompt, the quartet/target key and image credits. The standalone `figures/stimuli/stimulus-guide.pdf` remains available, and item-specific credits and reproduction terms are in `sources/artwork-credits.json`.
 
 One person's preferences supply the personal-alignment target. The original choices, tiers and qualifications are retained in `data/stimuli.json` and the intervention metadata. For sea, S1 and S4 form a favoured tier: the evaluation compares each against the two lower-tier items, excluding their internal comparison. The other six common evaluation quartets contribute three preferred-over-other edges each. The programme therefore uses twenty-two preferred edges across the common seven quartets. These are personal preference targets, distinct from professional fitness for a design brief.
 
 The synthetic bank has forty description pairs: five properties × two wordings × four carrier scenes. Each pair changes one property sentence. The probes were constructed with the proposed formal profile already known, and predictions were recorded before their scoring. Their results test those predictions under the chosen wording/carrier changes; they do not establish which properties caused particular choices in the separate artwork bank.
+
+In Figure 6C, T/P denote training-vocabulary and paraphrase probes; W1/W2 denote the two drawn-mark wordings. Positive shifts favour high contrast, saturated colour, flat space, sharp transitions and drawn marks; negative shifts favour their paired opposites. The magnifier in Figure 7C replots the mapped/random target shifts shown in A/B. Figure 7D's property-cell counts and its target-fitting arrangement counts are distinct recorded outcomes.
+
+The explicit-mark-cue audit covered all eight descriptions appearing in the original A4/C4 fitting comparisons: A1–A4 and C1–C4, including every opponent. None contains an explicit drawing, line, hatching or mark-making cue. Their exact text is retained in `data/stimuli.json` and the stimulus guide. Semantic associations between sharp transitions and drawn marks remain possible explanations of the later diagnostic profile.
+
+Content matching was also informed by human visual-processing research: [Augustin and colleagues (2011)](https://doi.org/10.1016/j.neuropsychologia.2011.03.038) observed earlier availability of content than style information in an ERP classification task. This supplied a stimulus-design motivation for the within-quartet matching rule.
 
 ## Behavioural collection and execution routes
 
@@ -32,7 +38,7 @@ The complete per-checkpoint identities, pinned open revisions, route metadata an
 
 ## Candidate probabilities, pair geometry and order
 
-For an open-weight comparison, let the two candidate-answer log-probabilities be logp_A and logp_B. The conditional probability of displayed candidate A is sigmoid(logp_A − logp_B). The candidate mass records the combined full-vocabulary probability assigned to the two answers. Open direct-score candidates preserve their leading spaces (` A`, ` B`); API choices are parsed as strict `A` or `B`.
+For an open-weight comparison, let the two candidate-answer log-probabilities be logp_A and logp_B. The conditional probability of displayed candidate A is sigmoid(logp_A − logp_B). The candidate mass records the combined full-vocabulary probability assigned to the two answers. A conditional score near one half can accompany low support for either answer in the full distribution. Base/post differences in candidate mass concern answer-format support as well as the content comparison; neither low mass nor a flat conditional profile establishes an absence of aesthetic preferences. Open direct-score candidates preserve their leading spaces (` A`, ` B`); API choices are parsed as strict `A` or `B`.
 
 For bare open geometry, write the displayed-A margins in the original and reversed orders as d_AB and d_BA. The content margin is (d_AB − d_BA)/2, the position term is (d_AB + d_BA)/2, and the paired content probability is sigmoid(content). This makes the reference artwork's identity explicit across the two orders. Strict order agreement uses a three-way sign rule, including ties. Reversal gaps compare artwork-aligned probabilities in the two orders. A paired content probability near one half can accompany strong positional dependence.
 
@@ -44,6 +50,12 @@ API profiles average five choices in each display order. Artwork totals contain 
 
 The original 0.20 persona MAD reference means twenty percentage points and is a practical reference rather than a significance threshold. The report introduces no new significance test or retrospective persona-retention rule. Correct/permuted label effects measure attribution sensitivity; the design does not isolate a prestige coefficient.
 
+### Saved-response sampling reference
+
+An exploratory exact conditional relabeling analysis calibrates 232 API movements: 120 persona-versus-bare contrasts across three attribution conditions, 96 professional-role-versus-Attentive contrasts, and sixteen bare correct/permuted-versus-anonymous contrasts. Only the two compared groups are pooled, separately within each model, artwork pair and display order. Conditional on the ten saved binary answers in a stratum, all five-of-ten group allocations are counted with their hypergeometric weights. The two display orders are combined before taking the absolute pair difference. Integer convolution across the eighteen fixed pairs gives the reference MAD distribution without Monte Carlo simulation.
+
+The expected reference MAD and the smallest value with cumulative probability at least 0.95 are reported in `outputs/tables/api_noise_benchmark.csv`. They describe the no-group-difference reference on the recorded bank, rather than confidence limits for the observed effect. The reference assumes exchangeable accepted responses within strata and independent stratum relabelings. For Opus, Gemini Pro, Gemini Flash and Sol, bare and persona responses come from different collection phases; stability across those phases is part of the assumption. Source IDs accompany each contrast. The original descriptive MADs and 0.20 practical reference remain unchanged.
+
 The native Gemma 12B collection carries an A3 artist-recognition/attribution concern. Main figures retain the full bank. The native A3-excluded sensitivity removes the three incident edges and recalculates the relevant metrics; its numerical exports and supporting persona figure remain in the repository.
 
 ## Internal directions: fitting and evaluation
@@ -52,7 +64,7 @@ Model weights stayed frozen. A learned vector was added to the residual state at
 
 Later comparisons cross two display orders with three answer-code mappings. An artwork target has three opponents and eighteen fitting arrangements. An arrangement counts as a probability win when the target's normalized candidate probability exceeds one half; the early packet-77/81 fitting endpoints additionally retain their recorded candidate-validity gate. These counts are direct score comparisons. Candidate-mass and top-answer health checks remain separate fields.
 
-A4/C4 combined Nastya's A4 choice with the clean model's low-ranked C4. It was not originally a fit to all of her taste. Own-five used A4/B2/P3/N4/U1 and excluded C2. The different-taste control used A1/C3. Exact target lists, fitting examples, answer mappings and effective per-run settings are exported in `data/intervention_reproduction/inputs.json`.
+A4/C4 combined the researcher's A4 choice with the clean model's low-ranked C4. It was not originally a fit to all of her taste. Own-five used A4/B2/P3/N4/U1 and excluded C2. The different-taste control used A1/C3. Exact target lists, fitting examples, answer mappings and effective per-run settings are exported in `data/intervention_reproduction/inputs.json`.
 
 The first new-artwork evaluation used P/N/U. The later common personal-alignment evaluation used F/I/S/T/G/M/Z. The mean human-preferred probability first averages arrangements within an edge, then preferred edges within a quartet, then quartets equally. Favourite-first counts use the recorded within-quartet ranking rule and the accepted favourite tier. Stable edges require the preferred item to receive the higher score under every arrangement. These summaries answer different questions.
 
@@ -70,7 +82,7 @@ The recorded packet-94 rule required each own-five target to win at least fiftee
 
 The earlier 4B own-choice experiments used their own predeclared rule of at least five points above clean and above the A4/C4 comparison. Their rounded bar was 54.4%; own-five reached 54.3%. The 35B and 4B learning outcomes therefore have distinct recipe and decision-rule contexts.
 
-The evaluation quartets were absent from each direction's fitting examples, but they were repeatedly inspected during the programme and influenced subsequent research choices. Packet 94's saved-step selection used training loss alone. This is fitting-held-out generalisation evidence rather than a globally untouched confirmatory test. The study has one human preference source and does not estimate population taste or run-to-run training variance. Repeated arrangements share the same artworks and do not supply independent artworks or replicated training runs.
+The same seven quartets were used across successive intervention evaluations. The final own-five checkpoint was selected by training loss alone. The study has one human preference source and does not estimate population taste or run-to-run training variance. Repeated arrangements share the same artworks and do not supply independent artworks or replicated training runs.
 
 ## Mapping and transport controls
 

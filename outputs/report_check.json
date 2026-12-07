@@ -1,22 +1,284 @@
 {
   "status": "PASS",
-  "pages": 28,
+  "stage": "Public research report",
+  "pages": 36,
   "landscape_figure_pages": [
+    4,
+    5,
     6,
-    7,
-    8,
     10,
+    11,
     12,
-    18,
-    20
+    14,
+    16,
+    22,
+    24
   ],
-  "source_blocks_checked": 199,
+  "source_blocks_checked": 410,
   "missing_source_blocks": [],
   "missing_figure_captions": [],
+  "captions_split_across_pages": [],
   "nearly_empty_pages": [],
+  "underfilled_text_pages": [],
   "loopback_pdf_links": [],
+  "dangling_internal_links": [],
   "words_outside_page": [],
   "unresolved_placeholders": [],
-  "report_words": 6204,
-  "methods_words": 2307
+  "full_section_7_matches_approved_draft": true,
+  "approved_abstract_matches": true,
+  "neutral_researcher_label": true,
+  "caption_pages": {
+    "Figure 1": 10,
+    "Figure 2": 11,
+    "Figure 3": 12,
+    "Figure 4": 14,
+    "Figure 5": 16,
+    "Figure 6": 22,
+    "Figure 7": 24
+  },
+  "stimulus_description_pages": {
+    "A1": 4,
+    "A2": 4,
+    "A3": 4,
+    "A4": 4,
+    "B1": 5,
+    "B2": 5,
+    "B3": 5,
+    "B4": 5,
+    "C1": 6,
+    "C2": 6,
+    "C3": 6,
+    "C4": 6
+  },
+  "stimulus_errors": [],
+  "complete_prompt_pages": {
+    "client-instruction": 34,
+    "user-prompt": 34
+  },
+  "original_svg_files_byte_identical": 11,
+  "original_plotted_data_unchanged": true,
+  "source_register_entries": 35,
+  "selected_manuscript_entries": 19,
+  "reading_gallery_roster": [
+    "STIM-A",
+    "STIM-B",
+    "STIM-C",
+    "FIG-1",
+    "FIG-2",
+    "FIG-3",
+    "FIG-4",
+    "FIG-5",
+    "FIG-6",
+    "FIG-7",
+    "S1"
+  ],
+  "page_roster": [
+    {
+      "page": 1,
+      "words": 327,
+      "first_line": "Where Does Taste Live?"
+    },
+    {
+      "page": 2,
+      "words": 436,
+      "first_line": "1. Questions, stages and instrument"
+    },
+    {
+      "page": 3,
+      "words": 259,
+      "first_line": "The formal groupings draw on Locher’s (2014) distinction between pictorial elements,"
+    },
+    {
+      "page": 4,
+      "words": 419,
+      "first_line": "SOURCE ARTWORKS / EXACT MODEL TEXT"
+    },
+    {
+      "page": 5,
+      "words": 413,
+      "first_line": "SOURCE ARTWORKS / EXACT MODEL TEXT"
+    },
+    {
+      "page": 6,
+      "words": 418,
+      "first_line": "SOURCE ARTWORKS / EXACT MODEL TEXT"
+    },
+    {
+      "page": 7,
+      "words": 466,
+      "first_line": "1.2 Measuring the artwork choice and the arrangement effect"
+    },
+    {
+      "page": 8,
+      "words": 435,
+      "first_line": "1.3 Models, execution and evidence"
+    },
+    {
+      "page": 9,
+      "words": 406,
+      "first_line": "dependence limits how confidently the order-adjusted leaders can be treated as stable artwork"
+    },
+    {
+      "page": 10,
+      "words": 331,
+      "first_line": "Checkpoint · stage"
+    },
+    {
+      "page": 11,
+      "words": 382,
+      "first_line": "Gemma 4"
+    },
+    {
+      "page": 12,
+      "words": 323,
+      "first_line": "1"
+    },
+    {
+      "page": 13,
+      "words": 222,
+      "first_line": "3. API respondents: shared baselines, divergent"
+    },
+    {
+      "page": 14,
+      "words": 280,
+      "first_line": "A Bare pair-profile distance B Within-quartet choice profiles"
+    },
+    {
+      "page": 15,
+      "words": 561,
+      "first_line": "3.2 Personas reorganise choices to different degrees"
+    },
+    {
+      "page": 16,
+      "words": 272,
+      "first_line": "A Persona movement B Presentation-order gap"
+    },
+    {
+      "page": 17,
+      "words": 409,
+      "first_line": "4. Open-weight and API models: a common"
+    },
+    {
+      "page": 18,
+      "words": 492,
+      "first_line": "5.2 Can direct learning fit two targets and change other choices?"
+    },
+    {
+      "page": 19,
+      "words": 464,
+      "first_line": "Colour behaved differently. The intervention shifted preference towards vivid, separated colour by"
+    },
+    {
+      "page": 20,
+      "words": 409,
+      "first_line": "“Own-five” is the same teaching set with C2 removed: A4/B2/P3/N4/U1. Its 54.3% mean"
+    },
+    {
+      "page": 21,
+      "words": 267,
+      "first_line": "5.8 A4/C4 and own-five: similar means, different preferences"
+    },
+    {
+      "page": 22,
+      "words": 225,
+      "first_line": "A Own-five fitting: higher-scored arrangements"
+    },
+    {
+      "page": 23,
+      "words": 510,
+      "first_line": "6. Transporting a learned taste between models"
+    },
+    {
+      "page": 24,
+      "words": 251,
+      "first_line": "A A4 target: native / mapped / random"
+    },
+    {
+      "page": 25,
+      "words": 480,
+      "first_line": "7. Conclusion: learning taste and learning to teach it"
+    },
+    {
+      "page": 26,
+      "words": 354,
+      "first_line": "Recent research offers practical starting points. Wu and colleagues (2026) turn designers’"
+    },
+    {
+      "page": 27,
+      "words": 482,
+      "first_line": "Selected related work"
+    },
+    {
+      "page": 28,
+      "words": 414,
+      "first_line": "Appendix A. Methods and technical notes"
+    },
+    {
+      "page": 29,
+      "words": 512,
+      "first_line": "The synthetic bank has forty description pairs: five properties × two wordings × four carrier scenes."
+    },
+    {
+      "page": 30,
+      "words": 463,
+      "first_line": "Screen and continuation observations are included once; physical request failures and recovery"
+    },
+    {
+      "page": 31,
+      "words": 476,
+      "first_line": "counted with their hypergeometric weights. The two display orders are combined before taking the"
+    },
+    {
+      "page": 32,
+      "words": 533,
+      "first_line": "A clear synthetic property effect requires the same shift sign in all four carrier scenes and an"
+    },
+    {
+      "page": 33,
+      "words": 249,
+      "first_line": "The negative transport result concerns the tested calibration, map, sites and sizes. Direct recipient"
+    },
+    {
+      "page": 34,
+      "words": 311,
+      "first_line": "ONE EXECUTED EXAMPLE"
+    },
+    {
+      "page": 35,
+      "words": 358,
+      "first_line": "READING THE CODES"
+    },
+    {
+      "page": 36,
+      "words": 439,
+      "first_line": "SOURCE CREDITS"
+    }
+  ],
+  "visual_review": "Cover, replacement B1/C4 plates and all twelve image credits inspected at readable resolution; concluding pages 25–36 reviewed as a contact sheet. Other quantitative SVGs are byte-identical to the accepted reading edition. Desktop/phone reading-page screenshots inspected; actual browser layout checked at 1280, 768 and 375 pixels with all 19 images loaded and no document overflow.",
+  "text_matching": "Exact characters after whitespace-only normalization in raw or layout extraction; only known page footers removed",
+  "remaining_release_decisions": [],
+  "authors": [
+    "Anastasia Shmuckler",
+    "Errant"
+  ],
+  "licenses": {
+    "code": "MIT",
+    "original_text_data_figures": "CC-BY-4.0",
+    "third_party_images": "Per item; C4 CC-BY-NC-ND-2.0 is unchanged and used noncommercially"
+  },
+  "regression_tests": {
+    "passed": 62,
+    "failed": 0
+  },
+  "scientific_data_output_files_byte_identical": 58,
+  "quantitative_svg_files_byte_identical": 11,
+  "public_html": "index.html",
+  "public_html_same_article_verified": true,
+  "numerical_reproduction": {
+    "status": "PASS",
+    "unchanged_scientific_data_output_files": 58,
+    "unchanged_quantitative_svgs": 11,
+    "note": "Only human-readable readout naming/navigation changed; scientific inputs and numerical outputs match the pre-publication comparison."
+  },
+  "public_html_bytes": 110599
 }

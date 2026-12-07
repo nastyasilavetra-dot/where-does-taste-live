@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "figures": [
+    {
+      "id": "STIM-A",
+      "width": 1031.796875,
+      "height": 702.984375,
+      "outside": [],
+      "overlaps": [],
+      "descriptions": [
+        {
+          "id": "A1",
+          "bottom": 633.46875,
+          "height": 262.5
+        },
+        {
+          "id": "A2",
+          "bottom": 633.46875,
+          "height": 262.5
+        },
+        {
+          "id": "A3",
+          "bottom": 633.46875,
+          "height": 262.5
+        },
+        {
+          "id": "A4",
+          "bottom": 633.46875,
+          "height": 262.5
+        }
+      ],
+      "note_top": 663.25
+    },
+    {
+      "id": "STIM-B",
+      "width": 1031.796875,
+      "height": 702.984375,
+      "outside": [],
+      "overlaps": [],
+      "descriptions": [
+        {
+          "id": "B1",
+          "bottom": 633.46875,
+          "height": 262.5
+        },
+        {
+          "id": "B2",
+          "bottom": 670.96875,
+          "height": 300
+        },
+        {
+          "id": "B3",
+          "bottom": 652.21875,
+          "height": 281.25
+        },
+        {
+          "id": "B4",
+          "bottom": 652.21875,
+          "height": 281.25
+        }
+      ],
+      "note_top": 678.84375
+    },
+    {
+      "id": "STIM-C",
+      "width": 1031.796875,
+      "height": 702.984375,
+      "outside": [],
+      "overlaps": [],
+      "descriptions": [
+        {
+          "id": "C1",
+          "bottom": 633.46875,
+          "height": 262.5
+        },
+        {
+          "id": "C2",
+          "bottom": 633.46875,
+          "height": 262.5
+        },
+        {
+          "id": "C3",
+          "bottom": 633.46875,
+          "height": 262.5
+        },
+        {
+          "id": "C4",
+          "bottom": 614.71875,
+          "height": 243.75
+        }
+      ],
+      "note_top": 663.25
+    },
+    {
+      "id": "PROMPT",
+      "width": 702.984375,
+      "height": 1031.796875,
+      "outside": [],
+      "overlaps": [],
+      "descriptions": [],
+      "note_top": null
+    },
+    {
+      "id": "KEY",
+      "width": 702.984375,
+      "height": 1031.796875,
+      "outside": [],
+      "overlaps": [],
+      "descriptions": [],
+      "note_top": null
+    },
+    {
+      "id": "CREDITS",
+      "width": 702.984375,
+      "height": 1031.796875,
+      "outside": [],
+      "overlaps": [],
+      "descriptions": [],
+      "note_top": null
+    }
+  ],
+  "external_services": false,
+  "renderer": "Existing local Chrome; loopback HTML only",
+  "pdf": "stimulus-guide.pdf",
+  "png_previews": 6
+}

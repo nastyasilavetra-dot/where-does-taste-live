@@ -52,6 +52,39 @@ class FigureExportTests(unittest.TestCase):
             self.assertIn('0/510', (Path(temp)/'f5.svg').read_text())
             self.assertIn('outputs/tables/curator_calibration_settings.csv', records['F5']['source_tables'])
 
+    def test_property_panel_defines_model_wordings_and_positive_sides(self):
+        with tempfile.TemporaryDirectory() as temp:
+            records={r['id']:r for r in figures.run(ROOT,Path(temp))['figures']}
+            svg=ET.parse(Path(temp)/'f5.svg').getroot()
+            text=' '.join(t.text or '' for t in svg.findall('.//s:text',NS))
+            for label in ('Four directions agree; colour reverses', 'Qwen3.5-4B',
+                          'training vocabulary / paraphrase', 'Positive:', 'Saturated',
+                          'High', 'transitions', 'W1/W2', 'Violins', 'Standing figures',
+                          'Annunciations', 'Nonfigurative'):
+                self.assertIn(label,text)
+            actual=json.loads((ROOT/'outputs/results.json').read_text())
+            self.assertEqual(records['F5']['data']['property_cells'],
+                             actual['interventions']['groups']['p84']['pair_cells'])
+
+    def test_transport_magnifier_is_connected_to_both_source_panels(self):
+        with tempfile.TemporaryDirectory() as temp:
+            records={r['id']:r for r in figures.run(ROOT,Path(temp))['figures']}
+            svg=ET.parse(Path(temp)/'f6.svg').getroot()
+            for panel,target in (('A','A4'),('B','C4')):
+                group=svg.find("s:g[@id='transport-zoom-source-"+panel+"']",NS)
+                self.assertIsNotNone(group)
+                self.assertEqual(group.attrib['data-target'],target)
+                self.assertEqual(group.attrib['data-inset'],'C')
+                self.assertIsNotNone(group.find('s:rect',NS))
+                self.assertIsNotNone(group.find('s:polyline',NS))
+            inset=svg.find("s:g[@id='transport-zoom-inset']",NS)
+            self.assertIsNotNone(inset)
+            self.assertEqual((inset.attrib['data-min-pp'],inset.attrib['data-max-pp']),('-1','2'))
+            self.assertIsNotNone(inset.find('s:rect',NS))
+            self.assertEqual([r['native_cells'] for r in records['F6']['data']['property_recovery']],[8,6,3])
+            self.assertEqual([r['mapped_cells'] for r in records['F6']['data']['property_recovery']],[0,0,0])
+            self.assertIn('same mapped/random values',records['F6']['caption'])
+
     def test_heatmap_text_contrast(self):
         for value in range(101):
             bg=figure_draw.heat_color(value,100);fg=figure_draw.heat_text_color(value,100)

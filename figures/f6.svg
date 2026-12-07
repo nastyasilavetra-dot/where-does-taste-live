@@ -71,13 +71,26 @@
 <text x="1315.714" y="391" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">60</text>
 <text x="1180" y="422" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Change vs clean (pp)</text>
 <circle cx="150" cy="444" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
-<text x="168" y="451" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Native learning</text>
+<text x="168" y="451" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Direct 35B learning</text>
 <circle cx="465" cy="444" r="6" fill="#a56f48" stroke="#a56f48" stroke-width="2"/>
-<text x="483" y="451" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Mapped direction</text>
+<text x="483" y="451" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Mapped 4B direction</text>
 <circle cx="850" cy="444" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
-<text x="868" y="451" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Untrained random controls</text>
+<text x="868" y="451" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Mapped random controls</text>
+<text x="295" y="95" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">Mapped/random points</text>
+<g id="transport-zoom-source-A" data-target="A4" data-inset="C">
+<rect x="285" y="105" width="30" height="235" fill="none" stroke="#89959f" stroke-width="1.5"/>
+<polyline points="315,340 315,350 720,350 720,505 715,520" fill="none" stroke="#89959f" stroke-width="2.2"/>
+</g>
+<text x="990" y="95" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">Mapped/random points</text>
+<g id="transport-zoom-source-B" data-target="C4" data-inset="C">
+<rect x="980" y="105" width="30" height="235" fill="none" stroke="#89959f" stroke-width="1.5"/>
+<polyline points="1010,340 1010,350 720,350 720,505 715,520" fill="none" stroke="#89959f" stroke-width="2.2"/>
+</g>
+<g id="transport-zoom-inset" data-min-pp="-1" data-max-pp="2">
+<rect x="65" y="520" width="650" height="322" fill="#ffffff" stroke="#89959f" stroke-width="1.5"/>
+</g>
 <text x="60" y="505" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">C</text>
-<text x="96" y="505" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Mapped and random effects — zoomed scale</text>
+<text x="96" y="505" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Magnified mapped/random effects from A/B</text>
 <line x1="315" y1="530" x2="315" y2="765" stroke="#dce2e7" stroke-width="1.5"/>
 <line x1="435" y1="530" x2="435" y2="765" stroke="#89959f" stroke-width="1.5"/>
 <line x1="555" y1="530" x2="555" y2="765" stroke="#dce2e7" stroke-width="1.5"/>
@@ -119,7 +132,8 @@
 <text x="675" y="802" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">2</text>
 <text x="495" y="833" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Change vs clean (pp)</text>
 <text x="755" y="505" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">D</text>
-<text x="791" y="505" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Recovery of the eight expected property cells</text>
+<text x="791" y="505" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Recovery: 4 properties × 2 wordings</text>
+<text x="785" y="548" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Contrast · space · transitions · marks</text>
 <text x="790" y="587" font-size="22" fill="#202830" text-anchor="start" font-weight="normal">L19 ×1</text>
 <line x1="1050" y1="580" x2="1290" y2="580" stroke="#dce2e7" stroke-width="3"/>
 <circle cx="1290" cy="575" r="7" fill="#376b91" stroke="#376b91" stroke-width="2"/>
@@ -144,5 +158,5 @@
 <line x1="1290" y1="738" x2="1290" y2="744" stroke="#52616d" stroke-width="1.5"/>
 <text x="1290" y="766" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">8</text>
 <text x="1170" y="797" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Passing property cells / 8</text>
-<text x="785" y="823" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">All three revised native fits: 18/18 for A4 and for C4.</text>
+<text x="785" y="823" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Target fitting: 18/18 arrangements per target (all 3 native runs).</text>
 </svg>

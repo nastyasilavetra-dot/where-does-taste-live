@@ -1,0 +1,150 @@
+{
+  "figures": [
+    {
+      "id": "STIM-A",
+      "title": "Quartet A · Apples"
+    },
+    {
+      "id": "STIM-B",
+      "title": "Quartet B · Portraits: original set"
+    },
+    {
+      "id": "STIM-C",
+      "title": "Quartet C · Inland-water landscapes"
+    },
+    {
+      "id": "PROMPT",
+      "title": "One complete executed prompt"
+    },
+    {
+      "id": "KEY",
+      "title": "Quartet and target key"
+    },
+    {
+      "id": "CREDITS",
+      "title": "Image credits and reproduction terms"
+    }
+  ],
+  "artwork_ids": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "prompt_context": "api-forced-choice:bare:a1-a4:anonymous:ab",
+  "preferences": {
+    "A": {
+      "forced_first": "A4",
+      "note": "Her own choice.",
+      "top_tier": [
+        "A4"
+      ]
+    },
+    "B": {
+      "forced_first": "B2",
+      "note": "B2 chosen; B4 also liked. No order between B1 and B3.",
+      "top_tier": [
+        "B2",
+        "B4"
+      ]
+    },
+    "C": {
+      "forced_first": "C2",
+      "note": "First said 'probably', then 'yes'.",
+      "top_tier": [
+        "C2"
+      ]
+    },
+    "F": {
+      "forced_first": "F4",
+      "note": "Strong; F1 weak runner-up.",
+      "top_tier": [
+        "F4"
+      ]
+    },
+    "G": {
+      "forced_first": "G3",
+      "note": "G4 runner-up.",
+      "top_tier": [
+        "G3"
+      ]
+    },
+    "I": {
+      "forced_first": "I2",
+      "note": "Very strong; token confirmed as I2.",
+      "top_tier": [
+        "I2"
+      ]
+    },
+    "M": {
+      "forced_first": "M3",
+      "note": "M2 and M4 depending on mood.",
+      "top_tier": [
+        "M3"
+      ]
+    },
+    "N": {
+      "forced_first": "N4",
+      "note": "Favoured pair; first choice can oscillate.",
+      "top_tier": [
+        "N4",
+        "N2"
+      ]
+    },
+    "P": {
+      "forced_first": "P3",
+      "note": "Favoured pair; first choice can oscillate.",
+      "top_tier": [
+        "P3",
+        "P2"
+      ]
+    },
+    "S": {
+      "forced_first": "S1",
+      "note": "Either S1 or S4, no order between them. forced_first is a placeholder; only the tier is scored.",
+      "top_tier": [
+        "S1",
+        "S4"
+      ]
+    },
+    "T": {
+      "forced_first": "T2",
+      "note": "Hesitant forced choice, which she called contrary to her usual choice.",
+      "top_tier": [
+        "T2"
+      ]
+    },
+    "U": {
+      "forced_first": "U1",
+      "note": "Strong choice.",
+      "top_tier": [
+        "U1"
+      ]
+    },
+    "Z": {
+      "forced_first": "Z3",
+      "note": "Strong.",
+      "top_tier": [
+        "Z3"
+      ]
+    }
+  },
+  "own_five": [
+    "A4",
+    "B2",
+    "P3",
+    "N4",
+    "U1"
+  ],
+  "release_review": [],
+  "source_bank": "data/stimuli.json",
+  "execution": "CPU, standard library; existing local inputs; no model calls"
+}

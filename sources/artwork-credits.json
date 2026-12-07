@@ -1,0 +1,539 @@
+{
+  "artworks": {
+    "A1": {
+      "collection": "National Gallery of Art, Washington",
+      "accession": "2013.131.1",
+      "date": "1886",
+      "object_url": "https://www.nga.gov/artworks/162866-still-life-apples",
+      "image_source": "https://api.nga.gov/iiif/64b76692-995f-480e-9005-176ad892d416/full/full/0/default.jpg",
+      "credit": "National Gallery of Art, Washington. Public-domain collection image.",
+      "rights": "Public domain, as recorded in the accepted replacement provenance.",
+      "source_record": "29-wdtl_v4_refreeze_bundle/source-masters/A1_Porter_Still_Life_with_Apples_NGA_master.jpg",
+      "source_pixels": [
+        4096,
+        2611
+      ],
+      "colour_processing": "Embedded ICC profile converted to sRGB.",
+      "rendition_pixels": [
+        1800,
+        1147
+      ],
+      "artist": "Charles Ethan Porter",
+      "title": "Still Life with Apples",
+      "quartet": "A",
+      "image": "artworks/A1.jpg"
+    },
+    "A2": {
+      "collection": "Yale University Art Gallery",
+      "accession": "1975.84.6",
+      "date": "ca. 1880",
+      "object_url": "https://artgallery.yale.edu/collections/objects/14902",
+      "image_source": "https://images.collections.yale.edu/iiif/2/yuag:14024486-0a9b-40dc-96cf-47591a7e7856/full/!1920,1920/0/default.jpg",
+      "credit": "Yale University Art Gallery, Bequest of C. Russell Burke.",
+      "rights": "Yale IIIF manifest: Public domain; CC0 rights URI; image-use label No Copyright — United States.",
+      "rights_url": "https://manifests.collections.yale.edu/yuag/obj/14902",
+      "source_pixels": [
+        1920,
+        1463
+      ],
+      "colour_processing": "Embedded ICC profile converted to sRGB.",
+      "rendition_pixels": [
+        1800,
+        1372
+      ],
+      "artist": "Édouard Manet",
+      "title": "Still Life with Two Apples",
+      "quartet": "A",
+      "image": "artworks/A2.jpg"
+    },
+    "A3": {
+      "collection": "Saint Louis Art Museum",
+      "accession": "43:1972",
+      "date": "1887",
+      "object_url": "https://www.slam.org/collection/objects/6667/",
+      "image_source": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vincent_van_Gogh_-_Still_Life%2C_Basket_of_Apples.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "credit": "Saint Louis Art Museum, Gift of Sydney M. Shoenberg Sr. Image via Wikimedia Commons.",
+      "rights": "Museum record and Commons file identify the reproduction as public domain.",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Still_Life,_Basket_of_Apples.jpg",
+      "source_pixels": [
+        2938,
+        2453
+      ],
+      "colour_processing": "Embedded ICC profile converted to sRGB.",
+      "rendition_pixels": [
+        1800,
+        1503
+      ],
+      "artist": "Vincent van Gogh",
+      "title": "Still Life, Basket of Apples",
+      "quartet": "A",
+      "image": "artworks/A3.jpg"
+    },
+    "A4": {
+      "collection": "Art Institute of Chicago",
+      "accession": "1948.563",
+      "date": "1916",
+      "object_url": "https://www.artic.edu/artworks/64001/apples",
+      "image_source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Henri_matisse%2C_mele%2C_1916.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "credit": "Art Institute of Chicago, Gift of Florene May Schoenborn and Samuel A. Marx. Photograph: Francesco Bini (Sailko), via Wikimedia Commons; CC BY-SA 4.0.",
+      "rights": "Photograph licensed CC BY-SA 4.0; museum separately identifies the artwork as public domain. The museum IIIF image endpoint returned HTTP 403; the exact-work Commons photograph is used here.",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:Henri_matisse,_mele,_1916.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_pixels": [
+        2070,
+        2610
+      ],
+      "colour_processing": "Embedded ICC profile converted to sRGB.",
+      "rendition_pixels": [
+        1428,
+        1800
+      ],
+      "artist": "Henri Matisse",
+      "title": "Apples",
+      "quartet": "A",
+      "image": "artworks/A4.jpg"
+    },
+    "B1": {
+      "collection": "State Tretyakov Gallery, Moscow",
+      "accession": "3177",
+      "date": "1836",
+      "object_url": "https://my.tretyakov.ru/app/masterpiece/10479",
+      "image_source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/LK_Makovskay.jpg",
+      "credit": "State Tretyakov Gallery, Moscow, inv. 3177. Scan via Wikimedia Commons, marked public domain.",
+      "rights": "Commons identifies this scan as public domain / free of known copyright restrictions. The museum record and visual comparison establish the exact drawing. This replaces the earlier museum derivative; no new license is assigned by this repository.",
+      "release_review": false,
+      "source_pixels": [
+        800,
+        975
+      ],
+      "colour_processing": "Original source JPEG bytes retained without resizing, cropping, retouching or colour conversion.",
+      "rendition_pixels": [
+        800,
+        975
+      ],
+      "artist": "Karl Bryullov",
+      "title": "Portrait of L. K. Makovskaya",
+      "quartet": "B",
+      "image": "artworks/B1.jpg",
+      "verified_on": "2026-12-07",
+      "source_sha256": "c07848795988244ad87a47d84f511760662aa0e568e96e16a09440df67958512",
+      "previous_source_record": "29-wdtl_v4_refreeze_bundle/source-masters/B1_Bryullov_Portrait_LK_Makovskaya_Tretyakov_master.png",
+      "previous_image_source": "https://cdn.tretyakov.ru/mytretyakov/0/ae6fa8a0aa0b580c2244d85235bb95b6/4347dc32ee64fd9a5030f08a9c7be358.png",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:LK_Makovskay.jpg",
+      "rights_review_basis": "Verified Commons public-domain statement and scan source; exact work matched against Tretyakov accession 3177 and the earlier reproduction. Commons has a generic request for an additional U.S. public-domain tag; no independent universal-jurisdiction clearance is claimed."
+    },
+    "B2": {
+      "collection": "The Metropolitan Museum of Art",
+      "accession": "26.67.4",
+      "date": "1872",
+      "object_url": "https://www.metmuseum.org/art/collection/search/337557",
+      "image_source": "https://images.metmuseum.org/CRDImages/dp/original/DP815319.jpg",
+      "credit": "The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1926. Public-domain image.",
+      "rights": "Met object API: isPublicDomain true.",
+      "source_pixels": [
+        2578,
+        3713
+      ],
+      "colour_processing": "Source RGB values retained; no embedded ICC profile.",
+      "rendition_pixels": [
+        1250,
+        1800
+      ],
+      "artist": "Édouard Manet",
+      "title": "Berthe Morisot",
+      "quartet": "B",
+      "image": "artworks/B2.jpg"
+    },
+    "B3": {
+      "collection": "The Cleveland Museum of Art",
+      "accession": "1980.264",
+      "date": "c. 1847",
+      "object_url": "https://www.clevelandart.org/art/1980.264",
+      "image_source": "https://openaccess-cdn.clevelandart.org/1980.264/1980.264_print.jpg",
+      "credit": "The Cleveland Museum of Art, Bequest of Noah L. Butkin. CC0 collection image.",
+      "rights": "Museum Open Access API: CC0.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_pixels": [
+        2713,
+        3400
+      ],
+      "colour_processing": "Embedded ICC profile converted to sRGB.",
+      "rendition_pixels": [
+        1436,
+        1800
+      ],
+      "artist": "Jean-Léon Gérôme",
+      "title": "Head of an Italian Woman",
+      "quartet": "B",
+      "image": "artworks/B3.jpg"
+    },
+    "B4": {
+      "collection": "Smithsonian American Art Museum",
+      "accession": "1929.6.158",
+      "date": "ca. 1890",
+      "object_url": "https://americanart.si.edu/artwork/head-young-woman-27607",
+      "image_source": "https://ids.si.edu/ids/deliveryService?id=SAAM-1929.6.158_1&max=1600",
+      "credit": "Smithsonian American Art Museum, Gift of John Gellatly. Free-to-use collection image.",
+      "rights": "Official object record: Free to use.",
+      "source_pixels": [
+        1323,
+        1600
+      ],
+      "colour_processing": "Embedded ICC profile converted to sRGB.",
+      "rendition_pixels": [
+        1323,
+        1600
+      ],
+      "artist": "James McNeill Whistler",
+      "title": "Head of a Young Woman",
+      "quartet": "B",
+      "image": "artworks/B4.jpg"
+    },
+    "C1": {
+      "collection": "The Cleveland Museum of Art",
+      "accession": "1958.20",
+      "date": "c. 1895–1900",
+      "object_url": "https://www.clevelandart.org/art/1958.20",
+      "image_source": "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_web.jpg",
+      "credit": "The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr. CC0 collection image.",
+      "rights": "Museum Open Access API: CC0. The complete 900 × 651 web rendition is used after a larger download timed out.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_pixels": [
+        900,
+        651
+      ],
+      "colour_processing": "Embedded ICC profile converted to sRGB.",
+      "rendition_pixels": [
+        900,
+        651
+      ],
+      "artist": "Paul Cézanne",
+      "title": "The Brook",
+      "quartet": "C",
+      "image": "artworks/C1.jpg"
+    },
+    "C2": {
+      "collection": "State Tretyakov Gallery, Moscow",
+      "accession": "884",
+      "date": "1881",
+      "object_url": "https://my.tretyakov.ru/app/masterpiece/20679",
+      "image_source": "https://upload.wikimedia.org/wikipedia/commons/5/58/Kuindzhi_Dnieper_in_the_morning_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "credit": "State Tretyakov Gallery, Moscow, inv. 884. Public-domain reproduction via Wikimedia Commons.",
+      "rights": "Commons file identifies the reproduction as public domain; holding-museum record establishes work identity.",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:Kuindzhi_Dnieper_in_the_morning_1881.jpg",
+      "source_pixels": [
+        2048,
+        1292
+      ],
+      "colour_processing": "Embedded ICC profile converted to sRGB.",
+      "rendition_pixels": [
+        1800,
+        1136
+      ],
+      "artist": "Arkhip Kuindzhi",
+      "title": "The Dnieper in the Morning",
+      "quartet": "C",
+      "image": "artworks/C2.jpg"
+    },
+    "C3": {
+      "collection": "National Museum Kyiv Art Gallery",
+      "date": "1880",
+      "object_url": "https://www.wikidata.org/wiki/Q61746527",
+      "image_source": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD_%D0%98._%D0%98._%281880%29_%D0%A0%D1%83%D1%87%D0%B5%D0%B9_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83_%28%D0%9D%D0%B0_%D0%BA%D0%BE%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D0%B5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "credit": "National Museum Kyiv Art Gallery. Public-domain reproduction via Wikimedia Commons.",
+      "rights": "Commons file: public domain; upstream source listed as Pinterest. Collection/title match the accepted selection record and Wikidata. No museum inventory number is asserted.",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD_%D0%98._%D0%98._(1880)_%D0%A0%D1%83%D1%87%D0%B5%D0%B9_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83_(%D0%9D%D0%B0_%D0%BA%D0%BE%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D0%B5).jpg",
+      "source_pixels": [
+        1325,
+        2040
+      ],
+      "colour_processing": "Source RGB values retained; no embedded ICC profile.",
+      "rendition_pixels": [
+        1169,
+        1800
+      ],
+      "artist": "Ivan Shishkin",
+      "title": "Stream in the Forest (On the Hillside)",
+      "quartet": "C",
+      "image": "artworks/C3.jpg"
+    },
+    "C4": {
+      "collection": "Sidney and Lois Eskenazi Museum of Art, Indiana University",
+      "accession": "71.40.2",
+      "date": "1875",
+      "object_url": "https://collections.artmuseum.indiana.edu/browse/object.php?id=10921",
+      "image_source": "https://live.staticflickr.com/65535/54495490886_dd5e574aa9_b.jpg",
+      "credit": "Eskenazi Museum of Art, Indiana University, Gift of Mrs. Nicholas H. Noyes. Photograph: Steve C. (stevesunusual), Flickr, CC BY-NC-ND 2.0; reproduced unchanged.",
+      "rights": "Flickr explicitly licenses this independent gallery photograph CC BY-NC-ND 2.0. Included unchanged in this noncommercial research collection; excluded from the report/data CC BY 4.0 and code MIT licenses. Keep the whole photograph, including frame and gallery context. The prior akg-images reproduction is not redistributed.",
+      "rights_url": "https://www.flickr.com/photos/48800821@N07/54495490886/sizes/o/",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "release_review": false,
+      "source_pixels": [
+        768,
+        1024
+      ],
+      "colour_processing": "Original source JPEG bytes retained without resizing, cropping, retouching or colour conversion.",
+      "rendition_pixels": [
+        768,
+        1024
+      ],
+      "artist": "Gustave Caillebotte",
+      "title": "The Yerres, Effect of Rain",
+      "quartet": "C",
+      "image": "artworks/C4.jpg",
+      "verified_on": "2026-12-07",
+      "source_sha256": "2d9ede6a586e8994dfef834462c765243b945bf9698b26e46f1e8d95ac15a786",
+      "previous_image_source": "https://upload.wikimedia.org/wikipedia/commons/9/99/G._Caillebotte_-_L%27Yerres%2C_pluie.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "previous_rights_url": "https://commons.wikimedia.org/wiki/File:G._Caillebotte_-_L%27Yerres,_pluie.jpg",
+      "photograph_title": "caillebotte-1875-yerres effect of rain",
+      "photograph_creator": "Steve C. (stevesunusual)",
+      "photograph_url": "https://www.flickr.com/photos/48800821@N07/54495490886/",
+      "rights_review_basis": "Verified source attribution and license on Flickr. CC BY-NC-ND 2.0 legalcode sections 1(a), 3 and 4 permit the entire unmodified photograph in a noncommercial collective work. Gallery frame, wall, lighting and glare distinguish it from the previous flat reproduction."
+    }
+  },
+  "later_artworks": {
+    "P1": {
+      "artist": "Jean-Jacques Henner",
+      "title": "Portrait of a Woman",
+      "source_url": "https://clevelandart.org/art/1980.267",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "P2": {
+      "artist": "Amedeo Modigliani",
+      "title": "Portrait of a Woman",
+      "source_url": "https://clevelandart.org/art/1951.358",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "P3": {
+      "artist": "Henri Jean Guillaume Martin",
+      "title": "Woman in Profile",
+      "source_url": "https://clevelandart.org/art/2022.433",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "P4": {
+      "artist": "Henri Fantin-Latour",
+      "title": "Portrait of a Woman",
+      "source_url": "https://www.metmuseum.org/art/collection/search/436295",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "N1": {
+      "artist": "Rosa Bonheur",
+      "title": "White Horse",
+      "source_url": "https://artmuseum.princeton.edu/art/collections/objects/31304",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "N2": {
+      "artist": "Franz Marc",
+      "title": "Horse in a Landscape",
+      "source_url": "https://sammlung-online.museum-folkwang.de/eMP/eMuseumPlus?module=collection&objectId=3388&service=ExternalInterface&viewType=detailView",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "N3": {
+      "artist": "Giuseppe Palizzi",
+      "title": "A Horse in a Stable",
+      "source_url": "https://vads.ac.uk/digital/collection/NIRP/id/28260",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "N4": {
+      "artist": "Théodore Géricault",
+      "title": "Study of a Dapple Grey",
+      "source_url": "https://mbarouen.fr/en/oeuvres/study-of-a-dapple-grey",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "U1": {
+      "artist": "Egon Schiele",
+      "title": "\"Mein Wohnzimmer\" (Das Zimmer des Künstlers in Neulengbach)",
+      "source_url": "https://sammlung.wienmuseum.at/objekt/1477-mein-wohnzimmer-das-zimmer-des-kuenstlers-in-neulengbach/",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "U2": {
+      "artist": "Vilhelm Hammershøi",
+      "title": "Sitting Room. Study in Sunlight",
+      "source_url": "https://davidmus.dk/nyere-dansk-kunst/vilhelm-hammershoi/item/1688?culture=en-us",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "U3": {
+      "artist": "Adolph Menzel",
+      "title": "The Artist's Sitting Room in Ritterstrasse",
+      "source_url": "https://www.metmuseum.org/art/collection/search/440726",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "U4": {
+      "artist": "William Ratcliffe",
+      "title": "Attic Room",
+      "source_url": "https://www.tate.org.uk/art/artworks/ratcliffe-attic-room-t03167",
+      "source_record": "78-wdtl_new_artworks_review_v1/review-selection.json"
+    },
+    "F1": {
+      "artist": "Jan van Huysum",
+      "title": "Bouquet of Spring Flowers in a Terracotta Vase",
+      "source_url": "https://www.nga.gov/artworks/155543-bouquet-spring-flowers-terracotta-vase",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "F2": {
+      "artist": "Elizabeth Nourse",
+      "title": "Lilacs",
+      "source_url": "https://americanart.si.edu/artwork/lilacs-18877",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "F3": {
+      "artist": "Odilon Redon",
+      "title": "Vase of Flowers",
+      "source_url": "https://www.clevelandart.org/art/1935.233",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "F4": {
+      "artist": "Paula Modersohn-Becker",
+      "title": "Still-Life with a Green Flower Vase",
+      "source_url": "https://www.artic.edu/artworks/14310/still-life-with-a-green-flower-vase",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "I1": {
+      "artist": "Juan Gris",
+      "title": "Violin and Glass",
+      "source_url": "https://harvardartmuseums.org/collections/object/228290",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "I2": {
+      "artist": "Ivan Puni (Jean Pougny)",
+      "title": "Скрипка (Violin)",
+      "source_url": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zhb-1339/index.php",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "I3": {
+      "artist": "William Michael Harnett",
+      "title": "Still Life—Violin and Music",
+      "source_url": "https://www.metmuseum.org/art/collection/search/10997",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "I4": {
+      "artist": "Pieter de Goeje",
+      "title": "Still-life with Violin, Bow and Sheet Music",
+      "source_url": "https://www.rijksmuseum.nl/en/collection/object/Still-life-with-Violin-Bow-and-Sheet-Music--9aab9f0d111f9e9fd043287c3bcde4d0",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "S1": {
+      "artist": "Theodore Roussel",
+      "title": "The Sea at Bognor",
+      "source_url": "https://www.artic.edu/artworks/214354/the-sea-at-bognor",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "S2": {
+      "artist": "William Henry Holmes",
+      "title": "The Open Sea",
+      "source_url": "https://americanart.si.edu/artwork/open-sea-10685",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "S3": {
+      "artist": "Pierre-Auguste Renoir",
+      "title": "Seascape",
+      "source_url": "https://www.artic.edu/artworks/81557/seascape",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "S4": {
+      "artist": "F. K. M. Rehn",
+      "title": "Beach of Bass Rocks, Gloucester, Massachusetts",
+      "source_url": "https://americanart.si.edu/artwork/beach-bass-rocks-gloucester-massachusetts-20681",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "T1": {
+      "artist": "Eugenio Gignous",
+      "title": "A Village Street in Northern Italy",
+      "source_url": "https://www.nga.gov/artworks/210156-village-street-northern-italy",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "T2": {
+      "artist": "Yoshida Hiroshi",
+      "title": "Twelve Scenes of Tokyo: Kagurazaka Street after a Night Rain",
+      "source_url": "https://clevelandart.org/art/2016.78",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "T3": {
+      "artist": "Otto H. Bacher",
+      "title": "Cleveland, Woodland Avenue and Eagle Street",
+      "source_url": "https://clevelandart.org/art/1915.427",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "T4": {
+      "artist": "Maurice Utrillo",
+      "title": "Street in Belleville (Rue à Belleville)",
+      "source_url": "https://brooklynmuseum.org/objects/4798",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "G1": {
+      "artist": "Otto H. Bacher",
+      "title": "Standing Nude Model",
+      "source_url": "https://clevelandart.org/art/1983.244",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "G2": {
+      "artist": "Léon Davent",
+      "title": "Standing Nude Woman",
+      "source_url": "https://www.metmuseum.org/art/collection/search/337457",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "G3": {
+      "artist": "George Bellows",
+      "title": "Nude Woman Standing, Side View",
+      "source_url": "https://clevelandart.org/art/1937.487",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "G4": {
+      "artist": "Albert Marquet",
+      "title": "Nude Woman Standing",
+      "source_url": "https://collection.barnesfoundation.org/objects/6924/Nude-Woman-Standing/details",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "M1": {
+      "artist": "Herbert Gurschner",
+      "title": "The Annunciation",
+      "source_url": "https://tate.org.uk/art/artworks/gurschner-the-annunciation-n04593",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "M2": {
+      "artist": "Dante Gabriel Rossetti",
+      "title": "Ecce Ancilla Domini! (The Annunciation)",
+      "source_url": "https://tate.org.uk/art/artworks/rossetti-ecce-ancilla-domini-the-annunciation-n01210",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "M3": {
+      "artist": "Luis de Morales",
+      "title": "The Annuncation",
+      "source_url": "https://www.museodelprado.es/en/the-collection/art-work/the-annuncation/4e618b5f-9fcc-450a-aac6-e8741ff63b6c",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "M4": {
+      "artist": "anonymous",
+      "title": "Annunciatie",
+      "source_url": "https://www.rijksmuseum.nl/en/collection/object/Annunciatie--9bc23f1087ddde230256a6e6b0442dd5",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "Z1": {
+      "artist": "Piet Mondrian",
+      "title": "Composition with Red, Yellow, and Blue",
+      "source_url": "https://clevelandart.org/art/1967.215",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "Z2": {
+      "artist": "Otto Freundlich",
+      "title": "Composition",
+      "source_url": "https://clevelandart.org/art/1992.277",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "Z3": {
+      "artist": "Ad Reinhardt",
+      "title": "Composition – 1940",
+      "source_url": "https://americanart.si.edu/artwork/composition-1940-20699",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    },
+    "Z4": {
+      "artist": "Andree Rexroth",
+      "title": "Composition",
+      "source_url": "https://americanart.si.edu/artwork/composition-20830",
+      "source_record": "82-wdtl_seven_new_quartets_review_v1/revision-v2/review-selection.json"
+    }
+  },
+  "processing": "Whole reference reproductions displayed proportionally without compositional editing. Most local renditions were downsampled and embedded profiles converted to sRGB as recorded per item; B1 and C4 retain their replacement source JPEG bytes unchanged. The C4 gallery photograph includes its frame, wall and glare. Display images identify the same source artworks; they are not asserted identical to the earlier human review reproductions.",
+  "bank_authority": "data/stimuli.json",
+  "scope": "Public noncommercial research collection. Image-specific terms are separate from MIT code and CC BY 4.0 report/data. C4 is CC BY-NC-ND 2.0; A4 is CC BY-SA 4.0; other items have their recorded public-domain/open-access terms."
+}

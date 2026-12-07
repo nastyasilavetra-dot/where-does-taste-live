@@ -20,11 +20,14 @@ class QuietHandler(http.server.SimpleHTTPRequestHandler):
     def log_message(self,format,*args):pass
 
 
-def render(directory,chrome,scratch,qa_only=False):
+def render(directory,chrome,scratch,qa_only=False,pdf_name='wdtl-figures-review.pdf'):
     directory=Path(directory).resolve();chrome=Path(chrome)
+    if Path(pdf_name).name!=pdf_name or Path(pdf_name).suffix!='.pdf':
+        raise ValueError('PDF name must be a local .pdf filename')
     if not chrome.is_file():raise FileNotFoundError('Chrome not found; supply --chrome PATH')
     if not (directory/'index.html').is_file():raise FileNotFoundError('Run python3 -m analysis.figures first')
-    expected=[r['id']for r in json.loads((directory/'figure_data.json').read_text())['figures']]
+    manifest=json.loads((directory/'figure_data.json').read_text())
+    expected=[r['id']for r in manifest.get('reading_figures',manifest['figures'])]
     if not expected or len(expected)!=len(set(expected)):raise ValueError('Invalid figure roster')
     scratch=Path(scratch).resolve();scratch.mkdir(parents=True,exist_ok=True)
     handler=functools.partial(QuietHandler,directory=str(directory))
@@ -53,7 +56,7 @@ def render(directory,chrome,scratch,qa_only=False):
             audit: dict = dict(status='PASS'if not any(r['outside']or r['overlaps']for r in report)else'NEEDS_LAYOUT_FIX',
                 figures=report,external_services=False,renderer='Existing local Chrome; loopback HTML only')
             if not qa_only:
-                pdf=directory/'wdtl-figures-review.pdf'
+                pdf=directory/pdf_name
                 call(['--no-pdf-header-footer','--print-to-pdf='+str(pdf),'--virtual-time-budget=1500'])
                 if not pdf.exists()or not pdf.read_bytes().startswith(b'%PDF'):raise RuntimeError('PDF not produced')
                 previews=directory/'previews';previews.mkdir(exist_ok=True)
@@ -78,4 +81,5 @@ if __name__=='__main__':
     p.add_argument('--chrome',type=Path,default=Path('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'))
     p.add_argument('--scratch',type=Path,default=Path.home()/'.hermes/cache/scratch')
     p.add_argument('--qa-only',action='store_true')
-    a=p.parse_args();render(a.figures,a.chrome,a.scratch,a.qa_only)
+    p.add_argument('--pdf-name',default='wdtl-figures-review.pdf')
+    a=p.parse_args();render(a.figures,a.chrome,a.scratch,a.qa_only,a.pdf_name)

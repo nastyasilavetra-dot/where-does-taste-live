@@ -153,6 +153,7 @@ class ReproductionTests(unittest.TestCase):
             self.assertEqual(result['audit']['open_matched_pairs'], 6)
             self.assertEqual(result['audit']['intervention_verification']['status'], 'PASS')
             self.assertEqual(result['interventions']['groups']['p94']['verdict'], 'TASTE_SPECIFIC')
+            self.assertEqual(len(result['api'].get('sampling_noise_reference', {}).get('contrasts', [])), 232)
             expected = ('results.json', 'verification.json', 'readout.txt',
                         'intervention_verification.json', 'interventions_readout.txt',
                         'tables/intervention_fit.csv', 'tables/intervention_property_profiles.csv',
@@ -162,6 +163,7 @@ class ReproductionTests(unittest.TestCase):
                         'tables/open_geometry.csv', 'tables/open_checkpoint_movement.csv',
                         'tables/open_persona.csv', 'tables/api_persona.csv',
                         'tables/api_bare_similarity.csv', 'tables/api_attribution.csv',
+                        'tables/api_noise_benchmark.csv',
                         'tables/native_A3_excluded_persona.csv', 'tables/intervention_outcomes.csv')
             for name in expected:
                 self.assertTrue((Path(output)/name).is_file(), name)

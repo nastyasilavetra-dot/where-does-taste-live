@@ -1,14 +1,27 @@
 {
   "status": "PASS",
+  "stage": "Integrated version-two reading gallery",
   "pdf": "wdtl-figures-review.pdf",
-  "pages": 8,
-  "expected_figure_order": ["F1", "F2", "F3", "F4", "F5", "F6", "S1", "S2"],
-  "complete_extracted_captions": 8,
+  "pages": 11,
+  "expected_figure_order": [
+    "STIM-A",
+    "STIM-B",
+    "STIM-C",
+    "FIG-1",
+    "FIG-2",
+    "FIG-3",
+    "FIG-4",
+    "FIG-5",
+    "FIG-6",
+    "FIG-7",
+    "S1"
+  ],
+  "complete_extracted_captions": 11,
+  "each_caption_on_its_expected_page": true,
   "browser_url_footer_present": false,
-  "source_previews_inspected": 8,
-  "actual_pdf_contact_sheet_pages_inspected": 8,
-  "repaired_pdf_pages_reinspected_at_full_size": ["F5", "F6"],
   "outside_svg_text": 0,
   "overlapping_svg_text_pairs": 0,
-  "review_status": "AWAITING_NASTYA_REVIEW"
+  "original_svg_files_byte_identical": 11,
+  "main_report_same_page_caption_check": "PASS for all seven result figures",
+  "review_status": "READY_FOR_READING_REVIEW"
 }

@@ -29,8 +29,21 @@ Packet 94 common seven-quartet mean probability / favourite-first count:
   own5: 68.7% / 4/7
   a4c4: 68.8% / 5/7
   a1c3: 44.0% / 2/7
-Packet 94 recorded verdict: TASTE_SPECIFIC
-A4/C4 was not an original human-taste training target: A4 was Nastya's pick; C4 was selected from the model's low ranking.
-Synthetic property probes were hypothesis-informed; repeated held-out evaluation is not fresh confirmation each time.
 
-NEXT: figures and the readable report. No public release, license or authorship decision is made by this package.
+API MAKER, ANONYMOUS: observed MAD / expected no-group-difference MAD / 95th reference percentile (pp):
+  claude-opus-4.6: 8.333 / 2.381 / 3.889 pp
+  claude-sonnet-4.5: 34.444 / 10.479 / 13.333 pp
+  deepseek-v4.1-flash-1017: 26.111 / 10.518 / 13.889 pp
+  gemini-3.1-pro-preview: 32.222 / 9.160 / 13.333 pp
+  gemini-3.7-flash: 32.778 / 11.290 / 15.000 pp
+  gpt-5.6-luna: 13.889 / 7.308 / 10.556 pp
+  gpt-5.6-sol: 28.333 / 7.899 / 10.556 pp
+  mistral-large-4-0: 29.444 / 13.234 / 17.222 pp
+Conditional relabeling reference assumes exchangeable accepted responses and independent strata, including cross-phase stability.
+The reference is fixed-bank sampling calibration; the original .20 practical movement reference remains unchanged.
+
+Packet 94 recorded verdict: TASTE_SPECIFIC
+A4/C4 was not an original human-taste training target: A4 was the researcher's pick; C4 was selected from the model's low ranking.
+Synthetic property probes were hypothesis-informed; the same seven quartets were used across successive intervention evaluations.
+
+Report, figure navigation and publication details: README.md. Code/text/data licenses and third-party image terms: NOTICE.md. Reproduction collects no new responses and trains no model.

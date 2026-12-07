@@ -1,6 +1,16 @@
-# Figure stage — review brief
+# Figure stage — integrated reading edition
 
-## Nastya’s review — revisions pending
+## Current status — step 6 complete
+
+The 36-page report integrates all twelve source artworks and exact descriptions before results, preserves the seven accepted result figures and incorporates the approved conclusion, and includes the complete prompt, code/target key and credits in Appendix B. Its same-page captions, 410 source blocks, image identities and proportions, exact prompt text and pagination have been checked. The consolidated eleven-page gallery follows that reading selection and adds supporting S1. Original F1/F2/S2 exports and training records remain reproducibility material, outside the reading-gallery selection.
+
+All 62 tests and saved-score reproduction pass; the 27 regenerated numerical files, eleven original SVGs and plotted numerical data remain unchanged. Current checks are in `outputs/report_check.json`, `figures/render_check.json` and `figures/pdf_check.json`. The literature reconciliation is complete in the existing source register. The public edition credits Anastasia Shmuckler & Errant. B1 and C4 now use sourced replacement reproductions; image-specific terms are separate from MIT code and CC BY 4.0 text/data. Public HTML is generated from the same report source.
+
+## Review history and original brief
+
+The notes below preserve earlier decisions and verification states. Their old “current”, “pending” and test-count labels refer to those historical passes; the status above supersedes them.
+
+**Stimulus component prepared for review:** `figures/stimuli/stimulus-guide.pdf` is a separate six-page booklet: three full quartet plates with exact descriptions, a complete saved API prompt, the quartet/target/preference key and image credits. All twelve identities match the executed bank, including the later A1/B1 replacements. Recovered whole-image reproductions were visually compared with the historical review sheets; no crop or geometry edits were applied. All twelve descriptions and the complete prompt were checked in PDF extraction; all six actual pages were inspected. The main report and legacy gallery remain unchanged pending integration. B1/C4 image-rights questions remain release checks. This status supersedes the pending source-image recovery in the F1 brief below; the other figure edits remain pending.
 
 **Caption rule implemented:** captions and in-figure notes state what was tested, how the marks/units are defined and what happened, using direct affirmative descriptions. Remove rhetorical “not X / not Y” and caveat paragraphs from figures; retain methodological qualifications in `data/README.md` and the protocol material. This pass covers all eleven current main/supporting/candidate figures, including the legacy forms. Both PDFs were rebuilt, all eleven full captions were checked in extracted PDF text, plotted-data exports are unchanged and all 45 tests pass.
 

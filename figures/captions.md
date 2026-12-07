@@ -1,51 +1,69 @@
-# Where Does Taste Live? — figure captions
+# Where Does Taste Live? — reading figure captions
 
-Review draft. Figures describe the verified saved observations and intervention results.
+Current reading order; original plot metadata and historical alternatives remain in `figure_data.json` and the SVG exports.
 
-## F1 · Study design and measurement routes
+## STIM-A · Stimulus plate A · Apples
 
-Models chose between controlled artwork descriptions. A summarises the artwork banks, attribution labels, prompted roles and answer arrangements. B shows excerpts from an anonymous apples comparison. C identifies the execution routes for checkpoint scoring, API choices and internal interventions. Open checkpoints were measured through candidate probabilities; API respondents supplied repeated choices.
+Colour and physical light. Reference images above; exact anonymous model descriptions below.
 
-Sources: `data/models.json`, `data/stimuli.json`, `data/intervention_reproduction/inputs.json`
+Source: `stimuli/index.html#STIM-A`
 
-## F2 · Matched base and post-trained open-checkpoint content profiles
+## STIM-B · Stimulus plate B · Portraits: original set
 
-Each panel compares base and post-trained content probabilities for 54 matched cells: 18 artwork pairs under three attribution conditions. Each dot tracks the same artwork within its pair on both axes; the dashed equality line marks identical probabilities. Content probability is sigmoid((ABmargin−BAmargin)/2). Paired RMSE summarises base/post probability differences in percentage points. The adjacent diagnostics give the post-trained anonymous stable-pair count and median absolute reversal gap.
+Mark-making and surface construction. Reference images above; exact anonymous model descriptions below.
 
-Sources: `outputs/tables/open_bare_pairs.csv`, `outputs/tables/open_checkpoint_movement.csv`, `outputs/tables/open_geometry.csv`
+Source: `stimuli/index.html#STIM-B`
 
-## F3 · API baseline distances and within-quartet choices
+## STIM-C · Stimulus plate C · Inland-water landscapes
 
-Bare, anonymous API profiles are compared by mean absolute distance over 18 artwork-aligned, order-balanced pair probabilities (pp). The symmetric matrix has zero diagonal and a fixed 0–25 pp scale. Adjacent win rates use 30 comparisons per artwork within its own quartet. C4 bare win counts are 0 across all models.
+Composition and spatial organisation. Reference images above; exact anonymous model descriptions below.
 
-Sources: `outputs/tables/api_bare_similarity.csv`, `outputs/tables/api_artwork_wins.csv`
+Source: `stimuli/index.html#STIM-C`
 
-## F4 · API persona, order and artist-label sensitivity
+## FIG-1 · Open-weight artwork profiles
 
-A shows each persona’s mean absolute probability change from bare; B shows the mean absolute gap between the two display orders, AB and BA. Both upper panels use order-aligned artwork probabilities, the same respondent roster and a shared magnitude scale. Outlines mark the original practical 20 pp reference. C counts C4 landscape wins under Maker against the bare reference. D shows mean absolute changes from anonymous labels to correct and permuted artist labels under bare prompts.
+Figure 1. Open-weight artwork profiles. Each cell averages the artwork's paired-logit content probabilities against its three quartet opponents. Base and Post rows are adjacent within family. The right-hand columns show stable-pair counts and median absolute reversal gaps.
 
-Sources: `outputs/tables/api_persona.csv`, `outputs/tables/api_orientation.csv`, `outputs/tables/api_artwork_wins.csv`, `outputs/tables/api_attribution.csv`
+Source: `open-review/o2.svg`
 
-## F5 · Learning preference patterns—and their limits
+## FIG-2 · Matched base/post comparisons
 
-A compares own-five fitting for A4/B2/P3/N4/U1 in Qwen3.5-4B and 35B-A3B, using 18 arrangements per target. B averages human-preferred probability equally over seven evaluation quartets. C shows the 4B A4/C4 direction’s property shifts under two wordings: contrast, flat space, sharp transitions and drawn marks retain their direction; colour reverses. D gives the 35B own-five and A4/C4 results by quartet. Curator calibration yielded 0 qualifying settings out of 510.
+Figure 2. Matched base/post comparisons. Each row names an artwork pair, and each cell gives the probability assigned to its left-named artwork. Adjacent columns show the same comparison before and after post-training.
 
-Sources: `outputs/tables/intervention_fit.csv`, `outputs/tables/intervention_held_out.csv`, `outputs/tables/intervention_property_profiles.csv`, `outputs/tables/intervention_quartets.csv`, `outputs/tables/curator_calibration_settings.csv`
+Source: `open-review/f2r.svg`
 
-## F6 · Native learning shifts preferences; mapped effects stay near zero
+## FIG-3 · Open-weight baseline distances
 
-A and B show A4/C4 target-probability changes in the 35B recipient relative to clean scoring. Native directions were fitted in the recipient; mapped directions originated in the 4B model. C enlarges the mapped and random effects near zero. D counts recovery of contrast, flat space, sharp transitions and drawn marks in two wordings each. A cell passes when all four scenes shift in the expected direction, the mean reaches 3 pp, and the gain exceeds the random control by at least 3 pp. L19/L29 give the intervention layer; ×1/×3 give its size limit.
+Figure 3. Open-weight baseline distances. Each cell gives the mean absolute difference between two checkpoint profiles over eighteen anonymous pairs, in percentage points. The matrix follows the same family order as the artwork profiles.
 
-Sources: `outputs/tables/intervention_fit.csv`, `outputs/tables/intervention_property_profiles.csv`, `outputs/tables/transport_settings.csv`
+Source: `open-review/o1.svg`
+
+## FIG-4 · API baselines
+
+Figure 4. API baselines. Left: mean absolute distances over eighteen anonymous, order-balanced pair profiles. Right: within-quartet artwork win rates from thirty comparisons per item.
+
+Source: `f3.svg`
+
+## FIG-5 · API context effects
+
+Figure 5. API context effects. A shows persona MAD relative to bare; B shows the mean absolute display-order gap. C counts C4 wins under Maker against the bare reference. D shows bare-profile movement under correct and permuted artist labels.
+
+Source: `f4.svg`
+
+## FIG-6 · A compares own-five fitting in Qwen3.5-4B and 35B-A3B (18 arrangements per target)
+
+Figure 6. A compares own-five fitting in Qwen3.5-4B and 35B-A3B (18 arrangements per target). B averages human-preferred probability over seven quartets. C shows 4B A4/C4 shifts vs clean: positive favours the labelled side, negative its opposite. T/P denote training vocabulary/paraphrase; W1/W2 are marks wordings. Four directions agree across the two tested wordings; colour reverses. D separates the 35B quartets. Curator calibration yielded 0/510 qualifying settings.
+
+Source: `f5.svg`
+
+## FIG-7 · A/B show target-probability shifts in 35B
+
+Figure 7. A/B show target-probability shifts in 35B. Native learning fits a direction in 35B; the 4B direction and random source vectors are mapped into 35B. Boxed A/B points connect to magnifier C: the same mapped/random values on a −1 to 2 pp scale. D counts eight cells: contrast/space/transitions/marks × two wordings. A cell passes with all four scenes shifting as expected, mean shift ≥3 pp, and gain over random ≥3 pp. L19/L29 are layers; ×1/×3 are usual/triple norm limits.
+
+Source: `f6.svg`
 
 ## S1 · Anonymous open-checkpoint persona effects and order sensitivity
 
-Anonymous persona profiles for all 12 checkpoints, grouped by family with adjacent base/post rows. Left: mean absolute change from bare in arithmetic artwork-aligned AB/BA probabilities across 18 pairs. Right: mean absolute AB–BA probability gap under each persona. Units are percentage points (pp). Outlines mark the original 20 pp practical reference. The bottom section compares Maker MAD over all 18 pairs with the 15 pairs excluding A3 for post-trained Gemma 12B and Qwen 4B.
+Supporting figure S1. Anonymous persona profiles for all 12 checkpoints, grouped by family with adjacent base/post rows. Left: mean absolute change from bare in arithmetic artwork-aligned AB/BA probabilities across 18 pairs. Right: mean absolute AB–BA probability gap under each persona. Units are percentage points (pp). Outlines mark the original 20 pp practical reference. The bottom section compares Maker MAD over all 18 pairs with the 15 pairs excluding A3 for post-trained Gemma 12B and Qwen 4B.
 
-Sources: `outputs/tables/open_persona.csv`, `outputs/tables/native_A3_excluded_persona.csv`
-
-## S2 · Saving the final training step can discard a better-fitting direction
-
-Recorded own-five training-loss trajectories for packets 92–94. Hollow circles mark the minimum recorded training loss; filled centres mark the saved vector. Packets 92/93 saved the final step. Packet 94 saved the checkpoint with the lowest recorded training loss. The vertical axis uses a logarithmic scale.
-
-Sources: `outputs/tables/intervention_training_curves.csv`, `outputs/tables/intervention_fit.csv`
+Source: `s1.svg`

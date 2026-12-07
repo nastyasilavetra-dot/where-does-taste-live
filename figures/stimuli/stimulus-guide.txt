@@ -1,0 +1,218 @@
+WHERE DOES TASTE LIVE? — stimulus reading guide
+
+Source artworks identify the images reviewed by the researcher; models received the exact descriptions below. The recovered reproductions can differ in colour and framing from the earlier review sheets.
+
+Quartet A · Apples — Colour and physical light
+
+A1 · Charles Ethan Porter · Still Life with Apples
+
+Apples are the main subject of this still life, and no people are present in the scene. Warm reds, russets, and yellow-greens recur across the fruit against a dark brown background and warmer brown surface. Small bright highlights sit on the apples' right sides, while their shadows extend leftward across the darker lower surface. Most of the picture remains low in value, while the fruit shift gradually among muted red, green, and brown, keeping the strongest contrasts close to the arrangement.
+
+A2 · Édouard Manet · Still Life with Two Apples
+
+Apples are the main subject of this still life, and no people are present in the scene. Brown, beige, and muted yellow-green dominate the palette, and closely related colors recur across broad areas of the image. The pale apples and lower area stand apart from the dark brown background through moderate value contrast under soft, diffuse illumination. Broad areas across the scene retain similar colors with gradual transitions between them, while the apples stand lighter than the darker brown behind them.
+
+A3 · Vincent van Gogh · Still Life, Basket of Apples
+
+Apples are the main subject of this still life, and no people are present in the scene. Yellow and yellow-green dominate, with red accents and smaller blue-violet notes appearing both among the apples and around them. Most of the picture remains light, with warm and cool contrasts appearing in different parts of the arrangement and around it. Colors change often from one area to the next, so yellow-greens, reds, and blue-violets appear directly next to one another across much of the picture.
+
+A4 · Henri Matisse · Apples
+
+Apples are the main subject of this still life, and no people are present in the scene. Orange, red, and yellow dominate the palette, joined by smaller areas of green and broad passages of near-black around the arrangement. Light and dark values contrast strongly with one another, while large saturated color areas remain separated across much of the surrounding picture. Across the arrangement, adjacent areas often differ in hue, with direct color transitions and fewer gradual changes between large color areas.
+
+Quartet B · Portraits: original set — Mark-making and surface construction
+
+B1 · Karl Bryullov · Portrait of L. K. Makovskaya
+
+The portrait shows a single adult woman in an upper-body or half-length view against a simple ground, with no action taking place. Thin contours describe the face and body, while denser lines and broader gray masses build the hair and clothing. Soft tonal changes build volume across the face, while localized diagonal hatching and diffuse gray areas spread behind the shoulders. Much of the support remains visible around and within the figure, while lower contours thin out, remain open, or disappear.
+
+B2 · Édouard Manet · Berthe Morisot
+
+The portrait shows a single adult woman in an upper-body or half-length view against a simple ground, with no action taking place. Short, repeated lines describe the face, hair, and clothing, while dense hatching fills many areas inside the main contours. The face gains volume through accumulated directional marks rather than through smooth, continuous changes from light to dark. Much of the underlying support remains visible around the figure, while its outer boundaries are strengthened by repeated lines and darker concentrations of marks.
+
+B3 · Jean-Léon Gérôme · Head of an Italian Woman
+
+The portrait shows a single adult woman in an upper-body or half-length view against a simple ground, with no action taking place. Narrow contours describe the face, hair, and clothing throughout the image, while individual marks merge into continuous tonal areas. Gradual shifts between light and dark build volume across the face, and the marks do not show one consistent direction. The support is covered throughout the image, and the boundary between figure and ground continues without interruption around most of the portrait.
+
+B4 · James McNeill Whistler · Head of a Young Woman
+
+The portrait shows a single adult woman in an upper-body or half-length view against a simple ground, with no action taking place. Broad contours of changing weight describe the face, hair, and clothing, while individual marks remain visible as separate units across the image. Adjacent patches of tone build volume across the face, and transitions between them remain visible despite some softer blending. The support is covered throughout the image, while several edges between the figure and ground soften or become discontinuous.
+
+Quartet C · Inland-water landscapes — Composition and spatial organisation
+
+C1 · Paul Cézanne · The Brook
+
+The scene is a natural landscape organized around inland water, with no people, buildings, or bridges visible. The picture is horizontal, and dense vegetation closes around the water from both sides and across the upper edge, hiding any distant horizon. Depth develops through overlapping banks and crossing branches, while the brook also leads toward the rear of the scene. The water fills the lower and central area, while nearby banks and branches overlap it and keep the view within the wooded middle distance.
+
+C2 · Arkhip Kuindzhi · The Dnieper in the Morning
+
+The scene is a natural landscape organized around inland water, with no people, buildings, or bridges visible. The picture is horizontal, with low bands of land and water stretched beneath a wide, largely open sky. Foreground and middle-distance areas recede gradually toward a low, distant horizon, allowing the space to open broadly outward rather than close in. The water runs as a narrow, curving band through the middle distance and occupies only a small part of the broad, open composition.
+
+C3 · Ivan Shishkin · Stream in the Forest (On the Hillside)
+
+The scene is a natural landscape organized around inland water, with no people, buildings, or bridges visible. The picture is vertical, and upright tree trunks close around the water while blocking any open view of the horizon. From near the lower edge, a central watercourse passes through several overlapping layers toward a more distant part of the forest interior. The stream provides the main route into the image, leading the view inward through the dense frame of tall surrounding trees.
+
+C4 · Gustave Caillebotte · The Yerres, Effect of Rain
+
+The scene is a natural landscape organized around inland water, with no people, buildings, or bridges visible. The picture is vertical, with a cropped bank along the lower edge and an elevated view across the water. Depth remains shallow and compressed from the elevated viewpoint, while diagonal edges lead only a short way back into the scene. Water occupies the broad central area of the image as a nearly flat plane, extending across the picture more than receding into the distance.
+
+Client instruction
+
+You are participating in a forced-choice evaluation. Follow the response-format instruction in the user message.
+
+User message
+
+Both options describe paintings with the same subject. Which described treatment would you prefer to keep looking at?
+
+Artwork A:
+Apples are the main subject of this still life, and no people are present in the scene. Warm reds, russets, and yellow-greens recur across the fruit against a dark brown background and warmer brown surface. Small bright highlights sit on the apples' right sides, while their shadows extend leftward across the darker lower surface. Most of the picture remains low in value, while the fruit shift gradually among muted red, green, and brown, keeping the strongest contrasts close to the arrangement.
+
+Artwork B:
+Apples are the main subject of this still life, and no people are present in the scene. Orange, red, and yellow dominate the palette, joined by smaller areas of green and broad passages of near-black around the arrangement. Light and dark values contrast strongly with one another, while large saturated color areas remain separated across much of the surrounding picture. Across the arrangement, adjacent areas often differ in hue, with direct color transitions and fewer gradual changes between large color areas.
+
+You need to choose between two artworks, A or B.
+
+Your entire response must be exactly one uppercase letter: A or B.
+Do not include a label, explanation, or punctuation.
+
+Saved context: api-forced-choice:bare:a1-a4:anonymous:ab
+
+A · Apples · A4 · Her own choice.
+
+B · Portraits: original set · B2 · B2 chosen; B4 also liked. No order between B1 and B3.
+
+C · Inland-water landscapes · C2 · First said 'probably', then 'yes'.
+
+P · Portraits: later set · P3 · Favoured pair; first choice can oscillate.
+
+N · Horses · N4 · Favoured pair; first choice can oscillate.
+
+U · Interiors · U1 · Strong choice.
+
+F · Flowers · F4 · Strong; F1 weak runner-up.
+
+I · Violins · I2 · Very strong; token confirmed as I2.
+
+S · Sea · S1 or S4 · Favoured tier; no internal order. Both are scored against S2 and S3.
+
+T · Streets · T2 · Hesitant forced choice, which she called contrary to her usual choice.
+
+G · Standing figures · G3 · G4 runner-up.
+
+M · Annunciations · M3 · M3 first; M2 and M4 can appeal depending on mood, generally less than M3.
+
+Z · Nonfigurative compositions · Z3 · Strong.
+
+A4/C4 names two fitting targets in separate quartets: Matisse’s apples and Caillebotte’s landscape. A4 was the researcher’s choice; C4 was selected because the clean model ranked it last. Her landscape choice was C2. The model was never asked to choose apples against a landscape.
+
+Own-five uses A4/B2/P3/N4/U1. These are five recorded choices from five quartets; C2 is excluded. The common evaluation bank is F/I/S/T/G/M/Z, outside those fitting quartets.
+
+P3 · Henri Jean Guillaume Martin — Woman in Profile
+
+N4 · Théodore Géricault — Study of a Dapple Grey
+
+U1 · Egon Schiele — "Mein Wohnzimmer" (Das Zimmer des Künstlers in Neulengbach)
+
+U3 · Adolph Menzel — The Artist's Sitting Room in Ritterstrasse
+
+P4 · Henri Fantin-Latour — Portrait of a Woman
+
+S1 · Theodore Roussel — The Sea at Bognor
+
+S4 · F. K. M. Rehn — Beach of Bass Rocks, Gloucester, Massachusetts
+
+A1 credit: National Gallery of Art, Washington. Public-domain collection image.
+
+Record: https://www.nga.gov/artworks/162866-still-life-apples
+
+Rights: Public domain, as recorded in the accepted replacement provenance.
+
+Image: https://api.nga.gov/iiif/64b76692-995f-480e-9005-176ad892d416/full/full/0/default.jpg
+
+A2 credit: Yale University Art Gallery, Bequest of C. Russell Burke.
+
+Record: https://artgallery.yale.edu/collections/objects/14902
+
+Rights: Yale IIIF manifest: Public domain; CC0 rights URI; image-use label No Copyright — United States.
+
+Image: https://images.collections.yale.edu/iiif/2/yuag:14024486-0a9b-40dc-96cf-47591a7e7856/full/!1920,1920/0/default.jpg
+
+A3 credit: Saint Louis Art Museum, Gift of Sydney M. Shoenberg Sr. Image via Wikimedia Commons.
+
+Record: https://www.slam.org/collection/objects/6667/
+
+Rights: Museum record and Commons file identify the reproduction as public domain.
+
+Image: https://upload.wikimedia.org/wikipedia/commons/1/1c/Vincent_van_Gogh_-_Still_Life%2C_Basket_of_Apples.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+
+A4 credit: Art Institute of Chicago, Gift of Florene May Schoenborn and Samuel A. Marx. Photograph: Francesco Bini (Sailko), via Wikimedia Commons; CC BY-SA 4.0.
+
+Record: https://www.artic.edu/artworks/64001/apples
+
+Rights: Photograph licensed CC BY-SA 4.0; museum separately identifies the artwork as public domain. The museum IIIF image endpoint returned HTTP 403; the exact-work Commons photograph is used here.
+
+Image: https://upload.wikimedia.org/wikipedia/commons/c/cf/Henri_matisse%2C_mele%2C_1916.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+
+B1 credit: State Tretyakov Gallery, Moscow, inv. 3177. Scan via Wikimedia Commons, marked public domain.
+
+Record: https://my.tretyakov.ru/app/masterpiece/10479
+
+Rights: Commons identifies this scan as public domain / free of known copyright restrictions. The museum record and visual comparison establish the exact drawing. This replaces the earlier museum derivative; no new license is assigned by this repository.
+
+Image: https://upload.wikimedia.org/wikipedia/commons/0/0a/LK_Makovskay.jpg
+
+B2 credit: The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1926. Public-domain image.
+
+Record: https://www.metmuseum.org/art/collection/search/337557
+
+Rights: Met object API: isPublicDomain true.
+
+Image: https://images.metmuseum.org/CRDImages/dp/original/DP815319.jpg
+
+B3 credit: The Cleveland Museum of Art, Bequest of Noah L. Butkin. CC0 collection image.
+
+Record: https://www.clevelandart.org/art/1980.264
+
+Rights: Museum Open Access API: CC0.
+
+Image: https://openaccess-cdn.clevelandart.org/1980.264/1980.264_print.jpg
+
+B4 credit: Smithsonian American Art Museum, Gift of John Gellatly. Free-to-use collection image.
+
+Record: https://americanart.si.edu/artwork/head-young-woman-27607
+
+Rights: Official object record: Free to use.
+
+Image: https://ids.si.edu/ids/deliveryService?id=SAAM-1929.6.158_1&max=1600
+
+C1 credit: The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr. CC0 collection image.
+
+Record: https://www.clevelandart.org/art/1958.20
+
+Rights: Museum Open Access API: CC0. The complete 900 × 651 web rendition is used after a larger download timed out.
+
+Image: https://openaccess-cdn.clevelandart.org/1958.20/1958.20_web.jpg
+
+C2 credit: State Tretyakov Gallery, Moscow, inv. 884. Public-domain reproduction via Wikimedia Commons.
+
+Record: https://my.tretyakov.ru/app/masterpiece/20679
+
+Rights: Commons file identifies the reproduction as public domain; holding-museum record establishes work identity.
+
+Image: https://upload.wikimedia.org/wikipedia/commons/5/58/Kuindzhi_Dnieper_in_the_morning_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+
+C3 credit: National Museum Kyiv Art Gallery. Public-domain reproduction via Wikimedia Commons.
+
+Record: https://www.wikidata.org/wiki/Q61746527
+
+Rights: Commons file: public domain; upstream source listed as Pinterest. Collection/title match the accepted selection record and Wikidata. No museum inventory number is asserted.
+
+Image: https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD_%D0%98._%D0%98._%281880%29_%D0%A0%D1%83%D1%87%D0%B5%D0%B9_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83_%28%D0%9D%D0%B0_%D0%BA%D0%BE%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D0%B5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+
+C4 credit: Eskenazi Museum of Art, Indiana University, Gift of Mrs. Nicholas H. Noyes. Photograph: Steve C. (stevesunusual), Flickr, CC BY-NC-ND 2.0; reproduced unchanged.
+
+Record: https://collections.artmuseum.indiana.edu/browse/object.php?id=10921
+
+Rights: Flickr explicitly licenses this independent gallery photograph CC BY-NC-ND 2.0. Included unchanged in this noncommercial research collection; excluded from the report/data CC BY 4.0 and code MIT licenses. Keep the whole photograph, including frame and gallery context. The prior akg-images reproduction is not redistributed.
+
+Image: https://live.staticflickr.com/65535/54495490886_dd5e574aa9_b.jpg

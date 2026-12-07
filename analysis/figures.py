@@ -53,7 +53,7 @@ def html(records):
     sections=[]
     for r in records:
         sections.append('<section class="sheet" id="'+r['id']+'"><h1>'+r['id']+' · '+escape(r['title'])+'</h1><div class="art">'+r['svg']+'</div><p class="caption">'+escape(r['caption'])+'</p></section>')
-    nav='<nav><strong>Where Does Taste Live? · Figure review</strong><p>Six main figures and two supporting figures. White-background review draft; figures await Nastya’s review.</p>'+''.join('<a href="#'+r['id']+'">'+r['id']+'</a>'for r in records)+'</nav>'
+    nav='<nav><strong>Where Does Taste Live? · Figure review</strong><p>Six main figures and two supporting figures. Original white-background figure-export selection; the final reading gallery is assembled by tools/render_report.py.</p>'+''.join('<a href="#'+r['id']+'">'+r['id']+'</a>'for r in records)+'</nav>'
     return '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Where Does Taste Live? — figures</title><style>'+CSS+'</style></head><body><main>'+nav+''.join(sections)+'</main><script>'+QA_SCRIPT+'</script></body></html>\n'
 
 

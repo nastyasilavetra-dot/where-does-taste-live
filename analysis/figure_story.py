@@ -85,7 +85,7 @@ def learning(results):
     marker(c,440,412,'filled',BLUE);c.text(456,419,'35B own-five',size=20)
     calibration=results['interventions']['calibration']
     data['calibration']={k:calibration[k]for k in ('forwards','qualifying_settings','settings_count','status')}
-    c.text(80,455,'Curator calibration: %d/%d usable settings.'%(calibration['qualifying_settings'],calibration['settings_count']),size=20,fill=SECONDARY)
+    c.text(80,447,'Curator calibration: %d/%d usable settings.'%(calibration['qualifying_settings'],calibration['settings_count']),size=20,fill=SECONDARY)
     c.panel(755,50,'B','Shared seven-quartet evaluation')
     c.text(1370,87,'4B / 35B (%)',size=20,fill=SECONDARY,anchor='end')
     means=[];labels=[('Clean','clean','clean'),('A4/C4','A4/C4','a4c4'),('Own-five','own5_no_c2','own5'),('A1/C3','A1/C3','a1c3')]
@@ -99,14 +99,17 @@ def learning(results):
     c.haxis(930,326,310,0,100,(0,50,100),'Mean human-preferred probability (%)')
     c.text(775,418,'Seven evaluation quartets · equal quartet weights',size=20,fill=SECONDARY)
     data['common_seven']=means
-    c.panel(60,480,'C','A4/C4 formal profile depends on wording')
+    c.panel(60,488,'C','Four directions agree; colour reverses')
     cells=g['p84']['pair_cells'];data['property_cells']=cells
-    px,py,pw,ph=140,530,520,195;lo,hi=-20,30
+    c.text(80,522,'Qwen3.5-4B · A4/C4 direction vs clean',size=20,fill=SECONDARY)
+    px,py,pw,ph=140,570,520,150;lo,hi=-20,30
     for tick in (-20,0,20):
         yy=linear(tick,lo,hi,py+ph,py);c.line(px,yy,px+pw,yy,stroke=GRAY if tick==0 else GRID,width=2 if tick==0 else 1)
     c.vaxis(px,py,ph,lo,hi,(-20,0,20))
-    c.text(px,518,'Shift toward first property side (pp)',size=20,fill=SECONDARY)
-    properties=[('contrast','Contrast'),('colour','Colour'),('space','Flat space'),('transitions','Sharp edges'),('marks','Drawn marks')]
+    c.text(px,551,'Mean shift vs clean (pp)',size=20,fill=SECONDARY)
+    properties=[('contrast',['High','contrast']),('colour',['Saturated','colour']),
+                ('space',['Flat','space']),('transitions',['Sharp','transitions']),
+                ('marks',['Drawn','marks'])]
     index={(r['property'],r['version']):r for r in cells}
     for i,(prop,label)in enumerate(properties):
         xc=px+(i+.5)*pw/5;versions=('W1','W2')if prop=='marks'else('T','P')
@@ -115,12 +118,14 @@ def learning(results):
             zero=linear(0,lo,hi,py+ph,py);yy=linear(value,lo,hi,py+ph,py)
             c.rect(xx-10,min(zero,yy),20,abs(zero-yy),fill=GRAY if j==0 else BLUE)
             c.text(xx,yy-9 if value>=0 else yy+23,version,size=20,anchor='middle',fill=SECONDARY)
-        c.multiline(xc,758,textwrap.wrap(label,9),size=20,line_height=23,anchor='middle')
-    c.text(80,810,'T/P: vocabulary / paraphrase; marks use W1/W2. Hypothesis-informed probes.',size=20,fill=SECONDARY)
-    c.panel(755,480,'D','35B: similar averages, different quartets')
+        c.multiline(xc,758,label,size=20,line_height=23,anchor='middle')
+    c.text(80,810,'T/P: training vocabulary / paraphrase. W1/W2: marks wordings.',size=20,fill=SECONDARY)
+    c.text(80,836,'Positive: labelled side; negative: its opposite.',size=20,fill=SECONDARY)
+    c.panel(755,488,'D','35B: similar averages, different quartets')
     marker(c,1005,515,'filled',BLUE);c.text(1021,522,'Own-five',size=20)
     marker(c,1200,515,'open',GRAY);c.text(1216,522,'A4/C4',size=20)
-    subjects=[('F','Flowers'),('I','Violin'),('S','Sea'),('T','Streets'),('G','Figures'),('M','Annunciation'),('Z','Abstract')]
+    subjects=[('F','Flowers'),('I','Violins'),('S','Sea'),('T','Streets'),
+              ('G','Standing figures'),('M','Annunciations'),('Z','Nonfigurative')]
     qr={(r['quartet'],r['arm']):r for r in g['p94']['quartets']};perq=[]
     for i,(q,label)in enumerate(subjects):
         y=557+i*27;own=qr[q,'own5']['mean_p_preferred_pct'];a4=qr[q,'a4c4']['mean_p_preferred_pct']
@@ -132,7 +137,7 @@ def learning(results):
     data['per_quartet']=perq
     return dict(id='F5',title='Learning preference patterns—and their limits',svg=c.finish(),data=data,
         source_tables=['outputs/tables/intervention_fit.csv','outputs/tables/intervention_held_out.csv','outputs/tables/intervention_property_profiles.csv','outputs/tables/intervention_quartets.csv','outputs/tables/curator_calibration_settings.csv'],
-        caption='A compares own-five fitting for A4/B2/P3/N4/U1 in Qwen3.5-4B and 35B-A3B, using 18 arrangements per target. B averages human-preferred probability equally over seven evaluation quartets. C shows the 4B A4/C4 direction’s property shifts under two wordings: contrast, flat space, sharp transitions and drawn marks retain their direction; colour reverses. D gives the 35B own-five and A4/C4 results by quartet. Curator calibration yielded 0 qualifying settings out of 510.')
+        caption='A compares own-five fitting in Qwen3.5-4B and 35B-A3B (18 arrangements per target). B averages human-preferred probability over seven quartets. C shows 4B A4/C4 shifts vs clean: positive favours the labelled side, negative its opposite. T/P denote training vocabulary/paraphrase; W1/W2 are marks wordings. Four directions agree across the two tested wordings; colour reverses. D separates the 35B quartets. Curator calibration yielded 0/510 qualifying settings.')
 
 
 def transport(results):
@@ -161,9 +166,18 @@ def transport(results):
             marker(c,linear(vals['mapped'],0,70,x0,x1),y+3,'filled',ORANGE,r=5)
             for j,value in enumerate(vals['random']):marker(c,linear(value,0,70,x0,x1),y+13+j*8,'open',GRAY,r=5)
         c.haxis(x0,363,x1-x0,0,70,(0,20,40,60),'Change vs clean (pp)')
-    for x,label,color,kind in [(150,'Native learning',BLUE,'filled'),(465,'Mapped direction',ORANGE,'filled'),(850,'Untrained random controls',GRAY,'open')]:
+    for x,label,color,kind in [(150,'Direct 35B learning',BLUE,'filled'),(465,'Mapped 4B direction',ORANGE,'filled'),(850,'Mapped random controls',GRAY,'open')]:
         marker(c,x,444,kind,color);c.text(x+18,451,label,size=21)
-    c.panel(60,505,'C','Mapped and random effects — zoomed scale')
+    for panel,target,x0 in (('A','A4',295),('B','C4',990)):
+        c.text(x0,95,'Mapped/random points',size=20,fill=SECONDARY,anchor='middle')
+        c.parts.append('<g id="transport-zoom-source-'+panel+'" data-target="'+target+'" data-inset="C">')
+        c.rect(x0-10,105,30,235,fill='none',stroke=GRAY,sw=1.5)
+        c.polyline([(x0+20,340),(x0+20,350),(720,350),(720,505),(715,520)],stroke=GRAY,width=2.2)
+        c.parts.append('</g>')
+    c.parts.append('<g id="transport-zoom-inset" data-min-pp="-1" data-max-pp="2">')
+    c.rect(65,520,650,322,fill=WHITE,stroke=GRAY,sw=1.5)
+    c.parts.append('</g>')
+    c.panel(60,505,'C','Magnified mapped/random effects from A/B')
     x0,x1=315,675
     for tick in (-1,0,1,2):c.line(linear(tick,-1,2,x0,x1),530,linear(tick,-1,2,x0,x1),765,stroke=GRAY if tick==0 else GRID)
     for i,e in enumerate(entries):
@@ -173,7 +187,8 @@ def transport(results):
             marker(c,linear(v['mapped'],-1,2,x0,x1),y-8,'filled',ORANGE,r=5)
             for k,value in enumerate(v['random']):marker(c,linear(value,-1,2,x0,x1),y+3+k*10,'open',GRAY,r=4)
     c.haxis(x0,774,x1-x0,-1,2,(-1,0,1,2),'Change vs clean (pp)')
-    c.panel(755,505,'D','Recovery of the eight expected property cells')
+    c.panel(755,505,'D','Recovery: 4 properties × 2 wordings')
+    c.text(785,548,'Contrast · space · transitions · marks',size=20,fill=SECONDARY)
     settings=g['p91']['settings'];profile=[]
     for i,(name,record)in enumerate(settings.items()):
         native=len(record['native_profile_cells']);mapped=len(record['profile_cells_passing']);y=580+i*60
@@ -184,11 +199,11 @@ def transport(results):
         c.text(1385,y+7,'%d / %d'%(native,mapped),size=20,anchor='end')
     c.text(1385,548,'Native / mapped',size=20,fill=SECONDARY,anchor='end')
     c.haxis(1050,738,240,0,8,(0,4,8),'Passing property cells / 8')
-    c.text(785,823,'All three revised native fits: 18/18 for A4 and for C4.',size=20,fill=SECONDARY)
+    c.text(785,823,'Target fitting: 18/18 arrangements per target (all 3 native runs).',size=20,fill=SECONDARY)
     return dict(id='F6',title='Native learning shifts preferences; mapped effects stay near zero',svg=c.finish(),
         data=dict(conditions=entries,property_recovery=profile),
         source_tables=['outputs/tables/intervention_fit.csv','outputs/tables/intervention_property_profiles.csv','outputs/tables/transport_settings.csv'],
-        caption='A and B show A4/C4 target-probability changes in the 35B recipient relative to clean scoring. Native directions were fitted in the recipient; mapped directions originated in the 4B model. C enlarges the mapped and random effects near zero. D counts recovery of contrast, flat space, sharp transitions and drawn marks in two wordings each. A cell passes when all four scenes shift in the expected direction, the mean reaches 3 pp, and the gain exceeds the random control by at least 3 pp. L19/L29 give the intervention layer; ×1/×3 give its size limit.')
+        caption='A/B show target-probability shifts in 35B. Native learning fits a direction in 35B; the 4B direction and random source vectors are mapped into 35B. Boxed A/B points connect to magnifier C: the same mapped/random values on a −1 to 2 pp scale. D counts eight cells: contrast/space/transitions/marks × two wordings. A cell passes with all four scenes shifting as expected, mean shift ≥3 pp, and gain over random ≥3 pp. L19/L29 are layers; ×1/×3 are usual/triple norm limits.')
 
 
 def training(results,inputs):

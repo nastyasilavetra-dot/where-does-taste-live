@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "pages": 6,
+  "landscape_quartet_pages": [1, 2, 3],
+  "portrait_prompt_key_credit_pages": [4, 5, 6],
+  "complete_descriptions_in_pdf": ["A1", "A2", "A3", "A4", "B1", "B2", "B3", "B4", "C1", "C2", "C3", "C4"],
+  "complete_saved_client_instruction": true,
+  "complete_saved_user_prompt": true,
+  "comparison": "PDF word coordinates reconstructed within each description column; whitespace and line-wrapped hyphen spacing normalized; source descriptions unchanged.",
+  "words_outside_page": [],
+  "loopback_footer": false,
+  "actual_pdf_pages_visually_inspected": [1, 2, 3, 4, 5, 6],
+  "guide_clean_copy_generated_files_matched": 3,
+  "analysis_tests_passed": 48,
+  "saved_score_reproduction": "PASS; all 26 regenerated outputs byte-identical to retained outputs",
+  "release_rights_review": ["B1", "C4"],
+  "main_report_integration": "Pending; original report and scientific inputs unchanged"
+}

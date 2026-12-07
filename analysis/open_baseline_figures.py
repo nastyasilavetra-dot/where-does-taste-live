@@ -153,7 +153,7 @@ def run(root,output) -> dict:
     output.mkdir(parents=True,exist_ok=True)
     for r in records:
         r['filename']=r['id'].lower()+'.svg';(output/r['filename']).write_text(r['svg'])
-    page=html(records).replace('Six main figures and two supporting figures. White-background review draft; figures await Nastya’s review.','Open-weight revision candidates: labelled F2, baseline distances and within-quartet probabilities. The first reviewed gallery remains intact.')
+    page=html(records).replace('Six main figures and two supporting figures. Original white-background figure-export selection; the final reading gallery is assembled by tools/render_report.py.','Open-weight revision candidates: labelled F2, baseline distances and within-quartet probabilities. The first reviewed gallery remains intact.')
     (output/'index.html').write_text(page)
     for filename,rows in [('pair_probabilities.csv',data['profiles']),('baseline_distances.csv',data['distances']),('artwork_probabilities.csv',data['artworks'])]:
         with (output/filename).open('w',newline='')as f:

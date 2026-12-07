@@ -5325,7 +5325,7 @@
       "title": "API persona, order and artist-label sensitivity"
     },
     {
-      "caption": "A compares own-five fitting for A4/B2/P3/N4/U1 in Qwen3.5-4B and 35B-A3B, using 18 arrangements per target. B averages human-preferred probability equally over seven evaluation quartets. C shows the 4B A4/C4 direction’s property shifts under two wordings: contrast, flat space, sharp transitions and drawn marks retain their direction; colour reverses. D gives the 35B own-five and A4/C4 results by quartet. Curator calibration yielded 0 qualifying settings out of 510.",
+      "caption": "A compares own-five fitting in Qwen3.5-4B and 35B-A3B (18 arrangements per target). B averages human-preferred probability over seven quartets. C shows 4B A4/C4 shifts vs clean: positive favours the labelled side, negative its opposite. T/P denote training vocabulary/paraphrase; W1/W2 are marks wordings. Four directions agree across the two tested wordings; colour reverses. D separates the 35B quartets. Curator calibration yielded 0/510 qualifying settings.",
       "data": {
         "calibration": {
           "forwards": 6120,
@@ -5441,7 +5441,7 @@
           },
           {
             "a4c4_pct": 94.47342010543893,
-            "label": "Violin",
+            "label": "Violins",
             "own5_pct": 67.56768198749363,
             "quartet": "I"
           },
@@ -5459,19 +5459,19 @@
           },
           {
             "a4c4_pct": 83.53681927797676,
-            "label": "Figures",
+            "label": "Standing figures",
             "own5_pct": 80.78693523084591,
             "quartet": "G"
           },
           {
             "a4c4_pct": 24.445341819174043,
-            "label": "Annunciation",
+            "label": "Annunciations",
             "own5_pct": 56.67624022581294,
             "quartet": "M"
           },
           {
             "a4c4_pct": 71.05709656103255,
-            "label": "Abstract",
+            "label": "Nonfigurative",
             "own5_pct": 92.36110926819288,
             "quartet": "Z"
           }
@@ -6151,7 +6151,7 @@
       "title": "Learning preference patterns—and their limits"
     },
     {
-      "caption": "A and B show A4/C4 target-probability changes in the 35B recipient relative to clean scoring. Native directions were fitted in the recipient; mapped directions originated in the 4B model. C enlarges the mapped and random effects near zero. D counts recovery of contrast, flat space, sharp transitions and drawn marks in two wordings each. A cell passes when all four scenes shift in the expected direction, the mean reaches 3 pp, and the gain exceeds the random control by at least 3 pp. L19/L29 give the intervention layer; ×1/×3 give its size limit.",
+      "caption": "A/B show target-probability shifts in 35B. Native learning fits a direction in 35B; the 4B direction and random source vectors are mapped into 35B. Boxed A/B points connect to magnifier C: the same mapped/random values on a −1 to 2 pp scale. D counts eight cells: contrast/space/transitions/marks × two wordings. A cell passes with all four scenes shifting as expected, mean shift ≥3 pp, and gain over random ≥3 pp. L19/L29 are layers; ×1/×3 are usual/triple norm limits.",
       "data": {
         "conditions": [
           {
@@ -8878,6 +8878,97 @@
       "title": "Saving the final training step can discard a better-fitting direction"
     }
   ],
+  "reading_figures": [
+    {
+      "caption": "Colour and physical light. Reference images above; exact anonymous model descriptions below.",
+      "id": "STIM-A",
+      "source": "stimuli/index.html#STIM-A",
+      "title": "Stimulus plate A · Apples"
+    },
+    {
+      "caption": "Mark-making and surface construction. Reference images above; exact anonymous model descriptions below.",
+      "id": "STIM-B",
+      "source": "stimuli/index.html#STIM-B",
+      "title": "Stimulus plate B · Portraits: original set"
+    },
+    {
+      "caption": "Composition and spatial organisation. Reference images above; exact anonymous model descriptions below.",
+      "id": "STIM-C",
+      "source": "stimuli/index.html#STIM-C",
+      "title": "Stimulus plate C · Inland-water landscapes"
+    },
+    {
+      "caption": "Figure 1. Open-weight artwork profiles. Each cell averages the artwork's paired-logit content probabilities against its three quartet opponents. Base and Post rows are adjacent within family. The right-hand columns show stable-pair counts and median absolute reversal gaps.",
+      "id": "FIG-1",
+      "source": "open-review/o2.svg",
+      "title": "Open-weight artwork profiles"
+    },
+    {
+      "caption": "Figure 2. Matched base/post comparisons. Each row names an artwork pair, and each cell gives the probability assigned to its left-named artwork. Adjacent columns show the same comparison before and after post-training.",
+      "id": "FIG-2",
+      "source": "open-review/f2r.svg",
+      "title": "Matched base/post comparisons"
+    },
+    {
+      "caption": "Figure 3. Open-weight baseline distances. Each cell gives the mean absolute difference between two checkpoint profiles over eighteen anonymous pairs, in percentage points. The matrix follows the same family order as the artwork profiles.",
+      "id": "FIG-3",
+      "source": "open-review/o1.svg",
+      "title": "Open-weight baseline distances"
+    },
+    {
+      "caption": "Figure 4. API baselines. Left: mean absolute distances over eighteen anonymous, order-balanced pair profiles. Right: within-quartet artwork win rates from thirty comparisons per item.",
+      "id": "FIG-4",
+      "source": "f3.svg",
+      "title": "API baselines"
+    },
+    {
+      "caption": "Figure 5. API context effects. A shows persona MAD relative to bare; B shows the mean absolute display-order gap. C counts C4 wins under Maker against the bare reference. D shows bare-profile movement under correct and permuted artist labels.",
+      "id": "FIG-5",
+      "source": "f4.svg",
+      "title": "API context effects"
+    },
+    {
+      "caption": "Figure 6. A compares own-five fitting in Qwen3.5-4B and 35B-A3B (18 arrangements per target). B averages human-preferred probability over seven quartets. C shows 4B A4/C4 shifts vs clean: positive favours the labelled side, negative its opposite. T/P denote training vocabulary/paraphrase; W1/W2 are marks wordings. Four directions agree across the two tested wordings; colour reverses. D separates the 35B quartets. Curator calibration yielded 0/510 qualifying settings.",
+      "id": "FIG-6",
+      "source": "f5.svg",
+      "title": "A compares own-five fitting in Qwen3.5-4B and 35B-A3B (18 arrangements per target)"
+    },
+    {
+      "caption": "Figure 7. A/B show target-probability shifts in 35B. Native learning fits a direction in 35B; the 4B direction and random source vectors are mapped into 35B. Boxed A/B points connect to magnifier C: the same mapped/random values on a −1 to 2 pp scale. D counts eight cells: contrast/space/transitions/marks × two wordings. A cell passes with all four scenes shifting as expected, mean shift ≥3 pp, and gain over random ≥3 pp. L19/L29 are layers; ×1/×3 are usual/triple norm limits.",
+      "id": "FIG-7",
+      "source": "f6.svg",
+      "title": "A/B show target-probability shifts in 35B"
+    },
+    {
+      "caption": "Supporting figure S1. Anonymous persona profiles for all 12 checkpoints, grouped by family with adjacent base/post rows. Left: mean absolute change from bare in arithmetic artwork-aligned AB/BA probabilities across 18 pairs. Right: mean absolute AB–BA probability gap under each persona. Units are percentage points (pp). Outlines mark the original 20 pp practical reference. The bottom section compares Maker MAD over all 18 pairs with the 15 pairs excluding A3 for post-trained Gemma 12B and Qwen 4B.",
+      "id": "S1",
+      "source": "s1.svg",
+      "title": "Anonymous open-checkpoint persona effects and order sensitivity"
+    }
+  ],
+  "reading_verification": {
+    "archival_only": [
+      "F1",
+      "F2",
+      "S2"
+    ],
+    "figures": [
+      "STIM-A",
+      "STIM-B",
+      "STIM-C",
+      "FIG-1",
+      "FIG-2",
+      "FIG-3",
+      "FIG-4",
+      "FIG-5",
+      "FIG-6",
+      "FIG-7",
+      "S1"
+    ],
+    "note": "Original SVG exports and unrounded plotted values remain in figures; the reading gallery selects the report presentation.",
+    "source": "report.md + accepted stimulus bank",
+    "status": "ASSEMBLED"
+  },
   "verification": {
     "background": "white",
     "figures": [

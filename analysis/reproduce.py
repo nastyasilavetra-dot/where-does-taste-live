@@ -10,7 +10,7 @@ import json
 import math
 from pathlib import Path
 import statistics as st
-from . import api_models, open_weights
+from . import api_models, api_noise, open_weights
 
 
 TOLERANCE = 1e-10
@@ -166,6 +166,7 @@ def run(root, output) -> dict:
     native_ids = {m['model_id'] for m in native_models}
     excluded: dict = open_weights.analyze([r for r in open_rows if r['model_id'] in native_ids], native_models, ('A3',))
     api['attribution_movement'] = api_attribution(api['cells'])
+    api['sampling_noise_reference'] = api_noise.analyze(api_rows, models)
     checks = verify_references(root, models, open_rows, opened, api, excluded)
     intervention_results = interventions.analyze(root)
     sources = load(root, 'sources/register.json')
@@ -182,7 +183,9 @@ def run(root, output) -> dict:
         open_models=len(opened['geometry']), api_models=len({r['system_id'] for r in api['cells']}),
         open_matched_pairs=len(opened['checkpoint_movement']), api_unordered_comparisons=len(api['bare_similarities'])//4,
         contexts=len(contexts), source_files_checked_unchanged_at_export=sources['source_files_checked_unchanged'],
-        reference_checks=checks, new_reductions=['native base/post paired geometry', 'all 28 API bare model-pair comparisons'],
+        reference_checks=checks, new_reductions=['native base/post paired geometry', 'all 28 API bare model-pair comparisons',
+                                               'exact pair/order-stratified API noise references'],
+        api_noise_contrasts=len(api['sampling_noise_reference']['contrasts']),
         intervention_status='Headline intervention/transport outcomes recomputed from saved scores; auxiliary vector/map diagnostics retained only',
         intervention_verification=intervention_results['verification'],
         execution='Python standard library; CPU; no network, credentials, inference or archive access')
@@ -200,6 +203,7 @@ def run(root, output) -> dict:
         'api_cells': api['cells'], 'api_persona': api['persona_summaries'],
         'api_orientation': api['orientation_diagnostics'], 'api_artwork_wins': api['artwork_win_counts'],
         'api_bare_similarity': api['bare_similarities'], 'api_attribution': api['attribution_movement'],
+        'api_noise_benchmark': api['sampling_noise_reference']['contrasts'],
         'native_A3_excluded_persona': excluded['persona_summaries'],
         'native_A3_excluded_checkpoint_movement': [v[c] for v in excluded['checkpoint_movement'].values() for c in (*open_weights.CONDITIONS, 'blocked_54_edges')],
         'intervention_outcomes': intervention_tables.numeric_index(intervention_results),
@@ -228,10 +232,18 @@ def run(root, output) -> dict:
     for arm in ('clean', 'own5', 'a4c4', 'a1c3'):
         r = p94['held_out'][arm]
         lines.append('  %s: %.1f%% / %d/7' % (arm, r['mean_p_pct'], r['favourite_first']))
-    lines += ['Packet 94 recorded verdict: '+p94['verdict'],
-        'A4/C4 was not an original human-taste training target: A4 was Nastya\'s pick; C4 was selected from the model\'s low ranking.',
-        'Synthetic property probes were hypothesis-informed; repeated held-out evaluation is not fresh confirmation each time.', '',
-        'NEXT: figures and the readable report. No public release, license or authorship decision is made by this package.']
+    lines += ['', 'API MAKER, ANONYMOUS: observed MAD / expected no-group-difference MAD / 95th reference percentile (pp):']
+    for row in api['sampling_noise_reference']['contrasts']:
+        if (row['contrast_kind'] == 'persona_vs_bare' and row['comparison_profile'] == 'maker'
+                and row['comparison_condition'] == 'anonymous'):
+            lines.append('  %s: %.3f / %.3f / %.3f pp' % (row['system_id'], 100*row['observed_mad'],
+                100*row['reference_mean_mad'], 100*row['reference_p95_mad']))
+    lines += ['Conditional relabeling reference assumes exchangeable accepted responses and independent strata, including cross-phase stability.',
+        'The reference is fixed-bank sampling calibration; the original .20 practical movement reference remains unchanged.', '',
+        'Packet 94 recorded verdict: '+p94['verdict'],
+        'A4/C4 was not an original human-taste training target: A4 was the researcher\'s pick; C4 was selected from the model\'s low ranking.',
+        'Synthetic property probes were hypothesis-informed; the same seven quartets were used across successive intervention evaluations.', '',
+        'Report, figure navigation and publication details: README.md. Code/text/data licenses and third-party image terms: NOTICE.md. Reproduction collects no new responses and trains no model.']
     (output/'readout.txt').write_text('\n'.join(lines)+'\n', encoding='utf-8')
     (output/'interventions_readout.txt').write_text(intervention_tables.readout(intervention_results), encoding='utf-8')
     return results

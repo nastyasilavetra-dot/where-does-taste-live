@@ -48,7 +48,7 @@
 <text x="256" y="419" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">4B own-five</text>
 <circle cx="440" cy="412" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
 <text x="456" y="419" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">35B own-five</text>
-<text x="80" y="455" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Curator calibration: 0/510 usable settings.</text>
+<text x="80" y="447" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Curator calibration: 0/510 usable settings.</text>
 <text x="755" y="50" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">B</text>
 <text x="791" y="50" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Shared seven-quartet evaluation</text>
 <text x="1370" y="87" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">4B / 35B (%)</text>
@@ -81,50 +81,54 @@
 <text x="1240" y="354" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">100</text>
 <text x="1085" y="385" font-size="21" fill="#52616d" text-anchor="middle" font-weight="normal">Mean human-preferred probability (%)</text>
 <text x="775" y="418" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Seven evaluation quartets · equal quartet weights</text>
-<text x="60" y="480" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">C</text>
-<text x="96" y="480" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">A4/C4 formal profile depends on wording</text>
-<line x1="140" y1="725" x2="660" y2="725" stroke="#dce2e7" stroke-width="1"/>
-<line x1="140" y1="647" x2="660" y2="647" stroke="#89959f" stroke-width="2"/>
-<line x1="140" y1="569" x2="660" y2="569" stroke="#dce2e7" stroke-width="1"/>
-<line x1="140" y1="530" x2="140" y2="725" stroke="#52616d" stroke-width="1.5"/>
-<line x1="134" y1="725" x2="140" y2="725" stroke="#52616d" stroke-width="1.5"/>
-<text x="127" y="732" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">-20</text>
-<line x1="134" y1="647" x2="140" y2="647" stroke="#52616d" stroke-width="1.5"/>
-<text x="127" y="654" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">0</text>
-<line x1="134" y1="569" x2="140" y2="569" stroke="#52616d" stroke-width="1.5"/>
-<text x="127" y="576" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">20</text>
-<text x="140" y="518" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Shift toward first property side (pp)</text>
-<rect x="161" y="565.502" width="20" height="81.498" fill="#89959f"/>
-<text x="171" y="556.502" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
-<rect x="203" y="603.749" width="20" height="43.251" fill="#376b91"/>
-<text x="213" y="594.749" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
-<text x="192" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Contrast</text>
-<rect x="265" y="574.817" width="20" height="72.183" fill="#89959f"/>
-<text x="275" y="565.817" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
-<rect x="307" y="647" width="20" height="40.232" fill="#376b91"/>
-<text x="317" y="710.232" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
-<text x="296" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Colour</text>
-<rect x="369" y="606.956" width="20" height="40.044" fill="#89959f"/>
-<text x="379" y="597.956" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
-<rect x="411" y="596.233" width="20" height="50.767" fill="#376b91"/>
-<text x="421" y="587.233" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
+<text x="60" y="488" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">C</text>
+<text x="96" y="488" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">Four directions agree; colour reverses</text>
+<text x="80" y="522" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Qwen3.5-4B · A4/C4 direction vs clean</text>
+<line x1="140" y1="720" x2="660" y2="720" stroke="#dce2e7" stroke-width="1"/>
+<line x1="140" y1="660" x2="660" y2="660" stroke="#89959f" stroke-width="2"/>
+<line x1="140" y1="600" x2="660" y2="600" stroke="#dce2e7" stroke-width="1"/>
+<line x1="140" y1="570" x2="140" y2="720" stroke="#52616d" stroke-width="1.5"/>
+<line x1="134" y1="720" x2="140" y2="720" stroke="#52616d" stroke-width="1.5"/>
+<text x="127" y="727" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">-20</text>
+<line x1="134" y1="660" x2="140" y2="660" stroke="#52616d" stroke-width="1.5"/>
+<text x="127" y="667" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">0</text>
+<line x1="134" y1="600" x2="140" y2="600" stroke="#52616d" stroke-width="1.5"/>
+<text x="127" y="607" font-size="20" fill="#52616d" text-anchor="end" font-weight="normal">20</text>
+<text x="140" y="551" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Mean shift vs clean (pp)</text>
+<rect x="161" y="597.309" width="20" height="62.691" fill="#89959f"/>
+<text x="171" y="588.309" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
+<rect x="203" y="626.73" width="20" height="33.27" fill="#376b91"/>
+<text x="213" y="617.73" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
+<text x="192" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">High</text>
+<text x="192" y="781" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">contrast</text>
+<rect x="265" y="604.474" width="20" height="55.526" fill="#89959f"/>
+<text x="275" y="595.474" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
+<rect x="307" y="660" width="20" height="30.947" fill="#376b91"/>
+<text x="317" y="713.947" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
+<text x="296" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Saturated</text>
+<text x="296" y="781" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">colour</text>
+<rect x="369" y="629.197" width="20" height="30.803" fill="#89959f"/>
+<text x="379" y="620.197" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
+<rect x="411" y="620.949" width="20" height="39.051" fill="#376b91"/>
+<text x="421" y="611.949" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
 <text x="400" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Flat</text>
 <text x="400" y="781" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">space</text>
-<rect x="473" y="555.718" width="20" height="91.282" fill="#89959f"/>
-<text x="483" y="546.718" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
-<rect x="515" y="540.859" width="20" height="106.141" fill="#376b91"/>
-<text x="525" y="531.859" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
+<rect x="473" y="589.783" width="20" height="70.217" fill="#89959f"/>
+<text x="483" y="580.783" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">T</text>
+<rect x="515" y="578.353" width="20" height="81.647" fill="#376b91"/>
+<text x="525" y="569.353" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">P</text>
 <text x="504" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Sharp</text>
-<text x="504" y="781" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">edges</text>
-<rect x="577" y="588.015" width="20" height="58.985" fill="#89959f"/>
-<text x="587" y="579.015" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">W1</text>
-<rect x="619" y="603.079" width="20" height="43.921" fill="#376b91"/>
-<text x="629" y="594.079" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">W2</text>
+<text x="504" y="781" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">transitions</text>
+<rect x="577" y="614.627" width="20" height="45.373" fill="#89959f"/>
+<text x="587" y="605.627" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">W1</text>
+<rect x="619" y="626.215" width="20" height="33.785" fill="#376b91"/>
+<text x="629" y="617.215" font-size="20" fill="#52616d" text-anchor="middle" font-weight="normal">W2</text>
 <text x="608" y="758" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">Drawn</text>
 <text x="608" y="781" font-size="20" fill="#202830" text-anchor="middle" font-weight="normal">marks</text>
-<text x="80" y="810" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">T/P: vocabulary / paraphrase; marks use W1/W2. Hypothesis-informed probes.</text>
-<text x="755" y="480" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">D</text>
-<text x="791" y="480" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">35B: similar averages, different quartets</text>
+<text x="80" y="810" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">T/P: training vocabulary / paraphrase. W1/W2: marks wordings.</text>
+<text x="80" y="836" font-size="20" fill="#52616d" text-anchor="start" font-weight="normal">Positive: labelled side; negative: its opposite.</text>
+<text x="755" y="488" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">D</text>
+<text x="791" y="488" font-size="24" fill="#202830" text-anchor="start" font-weight="bold">35B: similar averages, different quartets</text>
 <circle cx="1005" cy="515" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
 <text x="1021" y="522" font-size="20" fill="#202830" text-anchor="start" font-weight="normal">Own-five</text>
 <circle cx="1200" cy="515" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
@@ -133,7 +137,7 @@
 <line x1="1324.476" y1="557" x2="1305.939" y2="557" stroke="#dce2e7" stroke-width="3"/>
 <circle cx="1324.476" cy="557" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
 <circle cx="1305.939" cy="557" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
-<text x="785" y="590" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Violin</text>
+<text x="785" y="590" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Violins</text>
 <line x1="1340.657" y1="584" x2="1246.487" y2="584" stroke="#dce2e7" stroke-width="3"/>
 <circle cx="1340.657" cy="584" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
 <circle cx="1246.487" cy="584" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
@@ -145,15 +149,15 @@
 <line x1="1303.736" y1="638" x2="1290.183" y2="638" stroke="#dce2e7" stroke-width="3"/>
 <circle cx="1303.736" cy="638" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
 <circle cx="1290.183" cy="638" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
-<text x="785" y="671" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Figures</text>
+<text x="785" y="671" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Standing figures</text>
 <line x1="1302.379" y1="665" x2="1292.754" y2="665" stroke="#dce2e7" stroke-width="3"/>
 <circle cx="1302.379" cy="665" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
 <circle cx="1292.754" cy="665" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
-<text x="785" y="698" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Annunciation</text>
+<text x="785" y="698" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Annunciations</text>
 <line x1="1095.559" y1="692" x2="1208.367" y2="692" stroke="#dce2e7" stroke-width="3"/>
 <circle cx="1095.559" cy="692" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
 <circle cx="1208.367" cy="692" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>
-<text x="785" y="725" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Abstract</text>
+<text x="785" y="725" font-size="21" fill="#202830" text-anchor="start" font-weight="normal">Nonfigurative</text>
 <line x1="1258.7" y1="719" x2="1333.264" y2="719" stroke="#dce2e7" stroke-width="3"/>
 <circle cx="1258.7" cy="719" r="6" fill="#ffffff" stroke="#89959f" stroke-width="2"/>
 <circle cx="1333.264" cy="719" r="6" fill="#376b91" stroke="#376b91" stroke-width="2"/>

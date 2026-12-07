@@ -1,4 +1,6 @@
-# Analytical foundation — current scope
+# Analytical foundation — historical stage contract
+
+This document records the original analysis-only stage; its authorization boundaries and completion counts are historical. The current research release, authorship, licenses and publication navigation are described in `README.md` and `NOTICE.md`. The numerical/data contracts below remain in force; publication adds no new collection or training.
 
 The approved argument-to-evidence map is the editorial contract. This stage prepares a portable CPU-only analysis package, not the finished report or figures. Historical source files and the old code checkout remain unchanged. No model endpoints, GPU launches, training, credential resolution, publishing or automatic Git commit is authorized here.
 
@@ -24,6 +26,10 @@ All code uses Python standard library only (Python >=3.9). No installation, netw
 - `analysis/open_weights.py`: `analyze(rows, models, excluded_artworks=()) -> dict`. Validate duplicates, probability finiteness/range, logits/probability agreement, exact per-model geometry and display/canonical mapping. Return `bare_pairs`, `geometry`, `checkpoint_movement`, `attribution_movement`, `persona_summaries`. Bare content=(AB margin-BA margin)/2, position=(AB margin+BA margin)/2; paired probability=sigmoid(content). Strict order consistency uses three-way sign including ties. Primary persona MAD uses arithmetic artwork-aligned probability averages, NOT paired logits. Retain all measured profile/condition coverage and both full and optional A3-excluded native sensitivity. Checkpoint comparisons stay within `pair_group`; no cross-cohort pooling. No new bootstrap/significance rules.
 - `analysis/api_models.py`: `analyze(rows, models) -> dict`. Validate exact five valid distinct trials per model/profile/condition/pair/orientation, all expected cells, no duplicate model/trial, and actual display geometry. Return `cells` (canonical mean probabilities/counts), `persona_summaries` (all 120 with original field meanings), `orientation_diagnostics`, `bare_similarities` (every within-API model pair, by condition and blocked54), `artwork_win_counts`. Preserve C-B primary and C-A/A-B secondary, order-gap diagnostics and .20 practical reference; no causal claims, new p-values or global cross-quartet ranking.
 - Parent-owned integration will export sources, compare reductions with retained references, and emit generated JSON/CSV plus a concise numerical readout via `python3 -m analysis.reproduce`. Tests run with `python3 -m unittest discover -s tests -v`.
+
+## Approved saved-response extension
+
+The later reading-draft revision adds `analysis/api_noise.py` and its integration in `analysis.reproduce`: 232 exact conditional relabeling references for the recorded API bank, preserving pair and display order. Existing descriptive metrics and the 0.20 practical reference stay unchanged. The reference mean and 95th percentile are exploratory sampling calibration under the exchangeability/independent-strata assumptions recorded in methods, not new p-values or retention rules. Tests cover independent labelled-allocation enumeration, order preservation, integer convolution, complete coverage and agreement with every original movement. No new model execution is involved.
 
 ## Acceptance
 
